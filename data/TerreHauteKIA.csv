@@ -1,7 +1,4 @@
 "Dealership Name",VIN,Year,Make,Model,Trim,"Vehicle Status","Stock Number","Date In stock","VDP URLs"
-"Terre Haute KIA",KNAG64J76V5543909,2027,Kia,K5,GT-Line,"At Dealership",P4134,2026-11-20,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j76v5543909/
-"Terre Haute KIA",KNAG64J76V5556322,2027,Kia,K5,GT-Line,"At Dealership",P4133,2026-11-20,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-k5-gt-line-fwd-4-door-sedan-knag64j76v5556322/
-"Terre Haute KIA",KNAG64J7XV5557277,2027,Kia,K5,GT-Line,"At Dealership",P4132,2026-11-20,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-k5-gt-line-fwd-4-door-sedan-knag64j7xv5557277/
 "Terre Haute KIA",KNDNC5KA9V6228244,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",P4149,2026-11-24,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka9v6228244/
 "Terre Haute KIA",KNDNC5KA9V6229572,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",P4156,2026-11-25,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka9v6229572/
 "Terre Haute KIA",3KPFT4DE4VE437660,2027,Kia,K4,LX,"At Dealership",P4104,2026-11-09,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-k4-lx-fwd-4-door-sedan-3kpft4de4ve437660/
@@ -29,8 +26,7 @@
 "Terre Haute KIA",5XYPLESA1VG073713,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",P4151,2026-11-24,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa1vg073713/
 "Terre Haute KIA",5XYPLESA5VG075058,2027,Kia,"Telluride Hybrid",SX-PRESTIGE,"At Dealership",P4147,2026-11-24,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-telluride-hybrid-sx-prestige-awd-5dr-sport-utility-5xyplesa5vg075058/
 "Terre Haute KIA",5XYPE5S13VG068281,2027,Kia,Telluride,S,"In Transit",P4150,2026-11-24,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-telluride-s-fwd-5dr-sport-utility-5xype5s13vg068281/
-"Terre Haute KIA",KNDELCD3XV5036873,2027,Kia,Seltos,S,"At Dealership",P4042,2026-10-14,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd3xv5036873/
-"Terre Haute KIA",KNDPVDDG3V7464610,2027,Kia,"Sportage Hybrid",EX,"At Dealership",P4060,2026-10-23,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-sportage-hybrid-ex-awd-5dr-sport-utility-kndpvddg3v7464610/
+"Terre Haute KIA",3KPFW4DE3VE453601,2027,Kia,K4,GT-Line,"At Dealership",P4158,2026-11-30,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-k4-gt-line-fwd-4d-sedan-3kpfw4de3ve453601/
 "Terre Haute KIA",KNDNE5KA9V6225631,2027,Kia,"Carnival MPV Hybrid","SX Prestige","At Dealership",P4065,2026-10-26,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-prestige-fwd-minivan-kndne5ka9v6225631/
 "Terre Haute KIA",3KPFT4DE2VE438273,2027,Kia,K4,LXS,"At Dealership",P4055,2026-10-22,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4de2ve438273/
 "Terre Haute KIA",5XYK33DF0VG481353,2027,Kia,Sportage,EX,"At Dealership",P4034,2026-10-13,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33df0vg481353/
@@ -79,8 +75,8 @@
 "Terre Haute KIA",KNDNC5KAXV6230939,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",P4135,2026-11-20,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5kaxv6230939/
 "Terre Haute KIA",KNAG64J71V5557331,2027,Kia,K5,GT-Line,"At Dealership",P4141,2026-11-24,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-k5-gt-line-fwd-4-door-sedan-knag64j71v5557331/
 "Terre Haute KIA",KNAG64J73V5557542,2027,Kia,K5,GT-Line,"At Dealership",P4137,2026-11-20,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-k5-gt-line-fwd-4-door-sedan-knag64j73v5557542/
-"Terre Haute KIA",KNDNE5K31V6656725,2027,Kia,"Carnival MPV","SX Prestige","At Dealership",P3906,2026-08-25,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-carnival-mpv-sx-prestige-fwd-minivan-kndne5k31v6656725/
-"Terre Haute KIA",5XYPLES12VG046293,2027,Kia,Telluride,"X-Line SX Prestige","At Dealership",P3861,2026-08-14,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-telluride-x-line-sx-prestige-awd-5dr-sport-utility-5xyples12vg046293/
+"Terre Haute KIA",KNAG64J76V5543909,2027,Kia,K5,GT-Line,"At Dealership",P4134,2026-11-20,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j76v5543909/
+"Terre Haute KIA",KNAG64J7XV5557277,2027,Kia,K5,GT-Line,"At Dealership",P4132,2026-11-20,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-k5-gt-line-fwd-4-door-sedan-knag64j7xv5557277/
 "Terre Haute KIA",KNDNE5KA8V6202812,2027,Kia,"Carnival MPV Hybrid",SX,"At Dealership",P3913,2026-08-25,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-fwd-minivan-kndne5ka8v6202812/
 "Terre Haute KIA",KNDEDCD33V5015781,2027,Kia,Seltos,"X-Line S","At Dealership",P3915,2026-08-26,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-seltos-x-line-s-awd-5dr-sport-utility-kndedcd33v5015781/
 "Terre Haute KIA",KNDNC5K35V6663537,2027,Kia,"Carnival MPV",EX,"At Dealership",P3936,2026-09-08,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k35v6663537/
@@ -129,10 +125,11 @@
 "Terre Haute KIA",KNDPUDDG5V7464790,2027,Kia,"Sportage Hybrid",S,"At Dealership",P4059,2026-10-23,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-sportage-hybrid-s-awd-5dr-sport-utility-kndpuddg5v7464790/
 "Terre Haute KIA",KNDPV3DG5V7465767,2027,Kia,"Sportage Hybrid",EX,"At Dealership",P4044,2026-10-14,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-sportage-hybrid-ex-fwd-5dr-sport-utility-kndpv3dg5v7465767/
 "Terre Haute KIA",KNDPVDDGXV7464524,2027,Kia,"Sportage Hybrid",EX,"At Dealership",P4045,2026-10-14,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-sportage-hybrid-ex-awd-5dr-sport-utility-kndpvddgxv7464524/
+"Terre Haute KIA",KNDELCD3XV5036873,2027,Kia,Seltos,S,"At Dealership",P4042,2026-10-14,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd3xv5036873/
+"Terre Haute KIA",KNDPVDDG3V7464610,2027,Kia,"Sportage Hybrid",EX,"At Dealership",P4060,2026-10-23,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-sportage-hybrid-ex-awd-5dr-sport-utility-kndpvddg3v7464610/
 "Terre Haute KIA",KNDNB5K38T6618415,2026,Kia,"Carnival MPV",LX,"At Dealership",P3354,2026-02-06,https://www.loufuszkiaterrehaute.com/inventory/new-2026-kia-carnival-mpv-lx-fwd-minivan-kndnb5k38t6618415/
 "Terre Haute KIA",KNDRHDJG3T5476415,2026,Kia,"Sorento Hybrid",EX,"At Dealership",P3376,2026-02-16,https://www.loufuszkiaterrehaute.com/inventory/new-2026-kia-sorento-hybrid-ex-awd-4dr-sport-utility-kndrhdjg3t5476415/
 "Terre Haute KIA",KNDNE5KA2T6133192,2026,Kia,"Carnival MPV Hybrid","SX Prestige","At Dealership",P3423,2026-03-05,https://www.loufuszkiaterrehaute.com/inventory/new-2026-kia-carnival-mpv-hybrid-sx-prestige-fwd-minivan-kndne5ka2t6133192/
-"Terre Haute KIA",KNDRHDJG0T5489512,2026,Kia,"Sorento Hybrid",EX,"At Dealership",P3481,2026-03-24,https://www.loufuszkiaterrehaute.com/inventory/new-2026-kia-sorento-hybrid-ex-awd-4dr-sport-utility-kndrhdjg0t5489512/
 "Terre Haute KIA",KNDNE5K38T6632273,2026,Kia,"Carnival MPV","SX Prestige","At Dealership",P3503,2026-04-01,https://www.loufuszkiaterrehaute.com/inventory/new-2026-kia-carnival-mpv-sx-prestige-fwd-minivan-kndne5k38t6632273/
 "Terre Haute KIA",5XYK3CDF1TG434605,2026,Kia,Sportage,EX,"At Dealership",P3544,2026-04-13,https://www.loufuszkiaterrehaute.com/inventory/new-2026-kia-sportage-ex-awd-4dr-sport-utility-5xyk3cdf1tg434605/
 "Terre Haute KIA",5XYK3CDF3TG435044,2026,Kia,Sportage,EX,"At Dealership",P3532,2026-04-13,https://www.loufuszkiaterrehaute.com/inventory/new-2026-kia-sportage-ex-awd-4dr-sport-utility-5xyk3cdf3tg435044/
@@ -142,7 +139,6 @@
 "Terre Haute KIA",KNDPVCDF6T7509067,2026,Kia,Sportage,EX,"At Dealership",P3654,2026-05-22,https://www.loufuszkiaterrehaute.com/inventory/new-2026-kia-sportage-ex-awd-4dr-sport-utility-kndpvcdf6t7509067/
 "Terre Haute KIA",5XYK6CDF7TG444143,2026,Kia,Sportage,X-Line,"At Dealership",P3636,2026-05-15,https://www.loufuszkiaterrehaute.com/inventory/new-2026-kia-sportage-x-line-awd-4dr-sport-utility-5xyk6cdf7tg444143/
 "Terre Haute KIA",KNDNE5K39T6644089,2026,Kia,"Carnival MPV","SX Prestige","At Dealership",P3677,2026-06-01,https://www.loufuszkiaterrehaute.com/inventory/new-2026-kia-carnival-mpv-sx-prestige-fwd-minivan-kndne5k39t6644089/
-"Terre Haute KIA",5XYK23DF2TG451738,2026,Kia,Sportage,LX,"At Dealership",P3704,2026-06-11,https://www.loufuszkiaterrehaute.com/inventory/new-2026-kia-sportage-lx-fwd-4dr-sport-utility-5xyk23df2tg451738/
 "Terre Haute KIA",5XYK33DF1TG447659,2026,Kia,Sportage,EX,"At Dealership",P3693,2026-06-09,https://www.loufuszkiaterrehaute.com/inventory/new-2026-kia-sportage-ex-fwd-4dr-sport-utility-5xyk33df1tg447659/
 "Terre Haute KIA",5XYK33DF9TG448669,2026,Kia,Sportage,EX,"At Dealership",P3689,2026-06-09,https://www.loufuszkiaterrehaute.com/inventory/new-2026-kia-sportage-ex-fwd-4dr-sport-utility-5xyk33df9tg448669/
 "Terre Haute KIA",KNDNE5K34T6647739,2026,Kia,"Carnival MPV","SX Prestige","At Dealership",P3767,2026-07-02,https://www.loufuszkiaterrehaute.com/inventory/new-2026-kia-carnival-mpv-sx-prestige-fwd-minivan-kndne5k34t6647739/
@@ -179,3 +175,5 @@
 "Terre Haute KIA",KNDNE5K33V6665183,2027,Kia,"Carnival MPV",SX,"At Dealership",P3904,2026-08-25,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-carnival-mpv-sx-fwd-minivan-kndne5k33v6665183/
 "Terre Haute KIA",KNDEC3D35V5021455,2027,Kia,Seltos,EX,"At Dealership",P3910,2026-08-25,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-seltos-ex-fwd-5dr-sport-utility-kndec3d35v5021455/
 "Terre Haute KIA",KNDNC5K35V6662209,2027,Kia,"Carnival MPV",EX,"At Dealership",P3911,2026-08-25,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k35v6662209/
+"Terre Haute KIA",KNDNE5K31V6656725,2027,Kia,"Carnival MPV","SX Prestige","At Dealership",P3906,2026-08-25,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-carnival-mpv-sx-prestige-fwd-minivan-kndne5k31v6656725/
+"Terre Haute KIA",5XYPLES12VG046293,2027,Kia,Telluride,"X-Line SX Prestige","At Dealership",P3861,2026-08-14,https://www.loufuszkiaterrehaute.com/inventory/new-2027-kia-telluride-x-line-sx-prestige-awd-5dr-sport-utility-5xyples12vg046293/
