@@ -1,8 +1,8 @@
 "Dealership Name",VIN,Year,Make,Model,Trim,"Vehicle Status","Stock Number","Date In stock","VDP URLs"
-"Lou Fusz CDJR Vincennes",1C6SRFFP7VN650290,2027,RAM,1500,"Big Horn/Lone Star","At Dealership",Y273544,2026-11-30,https://www.loufuszcjdrvincennes.com/inventory/new-2027-ram-1500-big-hornlone-star-4x4-crew-cab-1c6srffp7vn650290/
 "Lou Fusz CDJR Vincennes",1C4RJHAG7V8192699,2027,Jeep,"Grand Cherokee","Laredo X","At Dealership",Y273549,2026-12-02,https://www.loufuszcjdrvincennes.com/inventory/new-2027-jeep-grand-cherokee-laredo-x-4x4-sport-utility-1c4rjhag7v8192699/
 "Lou Fusz CDJR Vincennes",1C4RJKERXV8186498,2027,Jeep,"Grand Cherokee L",Summit,"At Dealership",Y273550,2026-12-02,https://www.loufuszcjdrvincennes.com/inventory/new-2027-jeep-grand-cherokee-l-summit-4x4-sport-utility-1c4rjkerxv8186498/
 "Lou Fusz CDJR Vincennes",1C4RJHARXVC551817,2027,Jeep,"Grand Cherokee",Altitude,"At Dealership",Y273530,2026-10-27,https://www.loufuszcjdrvincennes.com/inventory/new-2027-jeep-grand-cherokee-altitude-4x4-sport-utility-1c4rjharxvc551817/
+"Lou Fusz CDJR Vincennes",1C6SRFFTXVN608516,2027,RAM,1500,"Big Horn/Lone Star","At Dealership",Y273551,2026-12-07,https://www.loufuszcjdrvincennes.com/inventory/new-2027-ram-1500-big-hornlone-star-4x4-crew-cab-1c6srfftxvn608516/
 "Lou Fusz CDJR Vincennes",3C6LRVBG5SE523719,2025,RAM,ProMaster,Base,"At Dealership",Y3165,2024-08-09,https://www.loufuszcjdrvincennes.com/inventory/new-2025-ram-promaster-base-4x2-cargo-van-3c6lrvbg5se523719/
 "Lou Fusz CDJR Vincennes",2C4RC1BG4TR157572,2026,Chrysler,Pacifica,Select,"At Dealership",Y263275,2025-08-26,https://www.loufuszcjdrvincennes.com/inventory/new-2026-chrysler-pacifica-select-fwd-passenger-van-2c4rc1bg4tr157572/
 "Lou Fusz CDJR Vincennes",2C4RC1CG4TR183846,2026,Chrysler,Voyager,LX,"At Dealership",Y263326,2025-10-17,https://www.loufuszcjdrvincennes.com/inventory/new-2026-chrysler-voyager-lx-fwd-passenger-van-2c4rc1cg4tr183846/
@@ -14,7 +14,6 @@
 "Lou Fusz CDJR Vincennes",2C4RC1CG3TR221891,2026,Chrysler,Voyager,LX,"At Dealership",Y263357,2025-12-12,https://www.loufuszcjdrvincennes.com/inventory/new-2026-chrysler-voyager-lx-fwd-passenger-van-2c4rc1cg3tr221891/
 "Lou Fusz CDJR Vincennes",1C4PJXDG3TW225753,2026,Jeep,Wrangler,"Sport S","At Dealership",Y263368,2025-12-26,https://www.loufuszcjdrvincennes.com/inventory/new-2026-jeep-wrangler-sport-s-4x4-4-door-1c4pjxdg3tw225753/
 "Lou Fusz CDJR Vincennes",2C4RC1BG3TR241107,2026,Chrysler,Pacifica,Select,"At Dealership",Y263396,2026-02-06,https://www.loufuszcjdrvincennes.com/inventory/new-2026-chrysler-pacifica-select-fwd-passenger-van-2c4rc1bg3tr241107/
-"Lou Fusz CDJR Vincennes",2C4RC1CG6TR241102,2026,Chrysler,Voyager,LX,"At Dealership",Y263395,2026-02-06,https://www.loufuszcjdrvincennes.com/inventory/new-2026-chrysler-voyager-lx-fwd-passenger-van-2c4rc1cg6tr241102/
 "Lou Fusz CDJR Vincennes",2C4RC1CG3TR241106,2026,Chrysler,Voyager,LX,"At Dealership",Y263397,2026-02-10,https://www.loufuszcjdrvincennes.com/inventory/new-2026-chrysler-voyager-lx-fwd-passenger-van-2c4rc1cg3tr241106/
 "Lou Fusz CDJR Vincennes",2C4RC1BG7TR238419,2026,Chrysler,Pacifica,Select,"At Dealership",Y263501,2026-02-12,https://www.loufuszcjdrvincennes.com/inventory/new-2026-chrysler-pacifica-select-fwd-passenger-van-2c4rc1bg7tr238419/
 "Lou Fusz CDJR Vincennes",1C4SJSAP5TS161532,2026,Jeep,"Grand Wagoneer",,"At Dealership",Y263402,2026-03-13,https://www.loufuszcjdrvincennes.com/inventory/new-2026-jeep-grand-wagoneer-4x4-sport-utility-1c4sjsap5ts161532/
@@ -53,3 +52,4 @@
 "Lou Fusz CDJR Vincennes",1C4PJXDG7VW612681,2027,Jeep,Wrangler,Willys,"At Dealership",Y273542,2026-11-30,https://www.loufuszcjdrvincennes.com/inventory/new-2027-jeep-wrangler-willys-4x4-4-door-1c4pjxdg7vw612681/
 "Lou Fusz CDJR Vincennes",1C4RJHBR0V8189997,2027,Jeep,"Grand Cherokee","Limited Reserve","At Dealership",Y273547,2026-11-30,https://www.loufuszcjdrvincennes.com/inventory/new-2027-jeep-grand-cherokee-limited-reserve-4x4-sport-utility-1c4rjhbr0v8189997/
 "Lou Fusz CDJR Vincennes",1C6SRFFP7VN650287,2027,RAM,1500,"Big Horn/Lone Star","At Dealership",Y273545,2026-11-30,https://www.loufuszcjdrvincennes.com/inventory/new-2027-ram-1500-big-hornlone-star-4x4-crew-cab-1c6srffp7vn650287/
+"Lou Fusz CDJR Vincennes",1C6SRFFP7VN650290,2027,RAM,1500,"Big Horn/Lone Star","At Dealership",Y273544,2026-11-30,https://www.loufuszcjdrvincennes.com/inventory/new-2027-ram-1500-big-hornlone-star-4x4-crew-cab-1c6srffp7vn650290/
