@@ -1,56 +1,54 @@
 "Dealership Name",VIN,Year,Make,Model,Trim,"Vehicle Status","Stock Number","Date In stock","VDP URLs"
-"Lou Fusz KIA",KNDNC5K30V6663834,2027,Kia,"Carnival MPV",EX,"At Dealership",K27M031,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k30v6663834/
-"Lou Fusz KIA",5XYK33DF9VG493792,2027,Kia,Sportage,EX,"At Dealership",K27F023,2026-10-27,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33df9vg493792/
-"Lou Fusz KIA",5XYK3CDF4VG493828,2027,Kia,Sportage,EX,"At Dealership",K27F022,2026-10-27,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-ex-awd-5dr-sport-utility-5xyk3cdf4vg493828/
-"Lou Fusz KIA",5XYPDES16VG060811,2027,Kia,Telluride,"X-Line SX","At Dealership",K27J102,2026-10-30,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-x-line-sx-awd-5dr-sport-utility-5xypdes16vg060811/
-"Lou Fusz KIA",5XYPLESA3VG069923,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",K27T108,2026-10-30,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa3vg069923/
-"Lou Fusz KIA",5XYRKDJF4VG498524,2027,Kia,Sorento,"X-Line SX AWD","At Dealership",K277000,2026-10-30,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-x-line-sx-awd-awd-5dr-sport-utility-5xyrkdjf4vg498524/
-"Lou Fusz KIA",KNAG64J70V5544005,2027,Kia,K5,GT-Line,"At Dealership",K27L007,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j70v5544005/
-"Lou Fusz KIA",5XYRKDJF6VG504436,2027,Kia,Sorento,"X-Line SX AWD","At Dealership",K277001,2026-10-30,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-x-line-sx-awd-awd-5dr-sport-utility-5xyrkdjf6vg504436/
-"Lou Fusz KIA",KNAG24J79V5550056,2027,Kia,K5,LXS,"At Dealership",K27L008,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-k5-lxs-fwd-4-door-sedan-knag24j79v5550056/
-"Lou Fusz KIA",KNDPUDDG7V7464791,2027,Kia,"Sportage Hybrid",S,"At Dealership",K27Y054,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-s-awd-5dr-sport-utility-kndpuddg7v7464791/
-"Lou Fusz KIA",KNDPXDDG5V7455840,2027,Kia,"Sportage Hybrid","SX Prestige","At Dealership",K27Y053,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-sx-prestige-awd-5dr-sport-utility-kndpxddg5v7455840/
-"Lou Fusz KIA",5XYPD5SA6VG066978,2027,Kia,"Telluride Hybrid",SX,"At Dealership",K27T110,2026-10-30,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-sx-fwd-5dr-sport-utility-5xypd5sa6vg066978/
-"Lou Fusz KIA",5XYPLESA1VG070150,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",K27T109,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa1vg070150/
-"Lou Fusz KIA",KNDPU3DG7V7465398,2027,Kia,"Sportage Hybrid",S,"At Dealership",K27Y055,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-s-fwd-5dr-sport-utility-kndpu3dg7v7465398/
-"Lou Fusz KIA",5XYPC5SA4VG068229,2027,Kia,"Telluride Hybrid",EX,"At Dealership",K27T111,2026-11-04,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-ex-fwd-5dr-sport-utility-5xypc5sa4vg068229/
-"Lou Fusz KIA",5XYPLES18VG061591,2027,Kia,Telluride,"X-Line SX Prestige","At Dealership",K27J103,2026-10-30,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-x-line-sx-prestige-awd-5dr-sport-utility-5xyples18vg061591/
-"Lou Fusz KIA",5XYK33DF1VG494774,2027,Kia,Sportage,EX,"At Dealership",K27F026,2026-11-02,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33df1vg494774/
-"Lou Fusz KIA",5XYK33DFXVG494935,2027,Kia,Sportage,EX,"At Dealership",K27F024,2026-10-30,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33dfxvg494935/
-"Lou Fusz KIA",KNDPU3DGXV7465508,2027,Kia,"Sportage Hybrid",S,"At Dealership",K27Y057,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-s-fwd-5dr-sport-utility-kndpu3dgxv7465508/
-"Lou Fusz KIA",KNAG64J79V5544648,2027,Kia,K5,GT-Line,"At Dealership",K27L010,2026-11-17,https://www.kia.fusz.com/inventory/new-2027-kia-k5-gt-line-fwd-4-door-sedan-knag64j79v5544648/
-"Lou Fusz KIA",KNDPUDDG2V7464584,2027,Kia,"Sportage Hybrid",S,"At Dealership",K27Y058,2026-11-17,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-s-awd-5dr-sport-utility-kndpuddg2v7464584/
-"Lou Fusz KIA",KNDPVDDG9V7465910,2027,Kia,"Sportage Hybrid",X-Line,"At Dealership",K27Y056,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-x-line-awd-5dr-sport-utility-kndpvddg9v7465910/
-"Lou Fusz KIA",KNDRKDJG0V5568988,2027,Kia,"Sorento Hybrid","X-Line SX Prestige AWD","At Dealership",K27H002,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-hybrid-x-line-sx-prestige-awd-awd-5dr-sport-utility-kndrkdjg0v5568988/
-"Lou Fusz KIA",KNDRKDJG9V5569783,2027,Kia,"Sorento Hybrid","X-Line SX Prestige AWD","At Dealership",K27H003,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-hybrid-x-line-sx-prestige-awd-awd-5dr-sport-utility-kndrkdjg9v5569783/
-"Lou Fusz KIA",KNDRKDJG9V5570447,2027,Kia,"Sorento Hybrid","X-Line SX Prestige AWD","At Dealership",K27H001,2026-11-17,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-hybrid-x-line-sx-prestige-awd-awd-5dr-sport-utility-kndrkdjg9v5570447/
-"Lou Fusz KIA",KNDRKDJGXV5569355,2027,Kia,"Sorento Hybrid","X-Line SX Prestige AWD","At Dealership",K27H000,2026-11-17,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-hybrid-x-line-sx-prestige-awd-awd-5dr-sport-utility-kndrkdjgxv5569355/
-"Lou Fusz KIA",7YAPCDDG5VY017513,2027,Kia,"Sportage Hybrid",EX,"At Dealership",K27Y061,2026-10-28,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-ex-awd-5dr-sport-utility-7yapcddg5vy017513/
-"Lou Fusz KIA",KNAG64J75V5545991,2027,Kia,K5,GT-Line,"At Dealership",K27L011,2026-11-16,https://www.kia.fusz.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j75v5545991/
-"Lou Fusz KIA",KNDNC5KA9V6223514,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",K27Q029,2026-11-17,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka9v6223514/
-"Lou Fusz KIA",KNDNE5KA5V6198606,2027,Kia,"Carnival MPV Hybrid","SX Prestige","At Dealership",KD7Q005,2026-10-28,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-prestige-fwd-minivan-kndne5ka5v6198606/
-"Lou Fusz KIA",5XYPCESA4VG072099,2027,Kia,"Telluride Hybrid",EX,"At Dealership",K27T113,2026-11-04,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-ex-awd-5dr-sport-utility-5xypcesa4vg072099/
-"Lou Fusz KIA",5XYK33DF0VG494734,2027,Kia,Sportage,EX,"At Dealership",K27F028,2026-11-04,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33df0vg494734/
-"Lou Fusz KIA",KNDNC5K38V6672037,2027,Kia,"Carnival MPV",EX,"At Dealership",K27M032,2026-11-17,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k38v6672037/
-"Lou Fusz KIA",5XYPEES16VG062698,2027,Kia,Telluride,S,"At Dealership",K27J106,2026-11-04,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-s-awd-5dr-sport-utility-5xypees16vg062698/
-"Lou Fusz KIA",KNDNE5KA2V6228046,2027,Kia,"Carnival MPV Hybrid","SX Prestige","At Dealership",K27Q030,2026-11-17,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-prestige-fwd-minivan-kndne5ka2v6228046/
-"Lou Fusz KIA",KNDPXDDG4V7455702,2027,Kia,"Sportage Hybrid","SX Prestige","At Dealership",K27Y063,2026-11-19,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-sx-prestige-awd-5dr-sport-utility-kndpxddg4v7455702/
-"Lou Fusz KIA",KNDEECD71V7024225,2027,Kia,Seltos,"X-Line SX","At Dealership",KD7K006,2026-11-02,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-x-line-sx-awd-5dr-sport-utility-kndeecd71v7024225/
-"Lou Fusz KIA",KNDNE5KA6V6228695,2027,Kia,"Carnival MPV Hybrid","SX Prestige","At Dealership",K27Q032,2026-11-19,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-prestige-fwd-minivan-kndne5ka6v6228695/
-"Lou Fusz KIA",KNAG64J78V5544155,2027,Kia,K5,GT-Line,"At Dealership",K27L012,2026-12-02,https://www.kia.fusz.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j78v5544155/
-"Lou Fusz KIA",5XYPLESA9VG073202,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",K27T115,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa9vg073202/
-"Lou Fusz KIA",7YAPB3DG8VY020998,2027,Kia,"Sportage Hybrid",S,"At Dealership",K27Y064,2026-11-06,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-s-fwd-5dr-sport-utility-7yapb3dg8vy020998/
-"Lou Fusz KIA",7YAPEDDGXVY020563,2027,Kia,"Sportage Hybrid","SX Prestige","At Dealership",K27Y066,2026-11-06,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-sx-prestige-awd-5dr-sport-utility-7yapeddgxvy020563/
-"Lou Fusz KIA",3KPFT4DE2VE450648,2027,Kia,K4,LXS,"At Dealership",K27C021,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4de2ve450648/
-"Lou Fusz KIA",3KPFT4DE3VE449038,2027,Kia,K4,LXS,"At Dealership",K27C024,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4de3ve449038/
-"Lou Fusz KIA",3KPFT4DE5VE451339,2027,Kia,K4,LXS,"At Dealership",K27C022,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4de5ve451339/
-"Lou Fusz KIA",3KPFT4DE7VE450953,2027,Kia,K4,LXS,"At Dealership",K27C025,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4de7ve450953/
-"Lou Fusz KIA",3KPFT4DE8VE449052,2027,Kia,K4,LX,"At Dealership",K27C026,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-k4-lx-fwd-4-door-sedan-3kpft4de8ve449052/
-"Lou Fusz KIA",3KPFU4DE2VE447603,2027,Kia,K4,EX,"At Dealership",K27C023,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-k4-ex-fwd-4-door-sedan-3kpfu4de2ve447603/
-"Lou Fusz KIA",5XYPLESA9VG074561,2027,Kia,"Telluride Hybrid",SX-PRESTIGE,"At Dealership",K27T116,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-sx-prestige-awd-5dr-sport-utility-5xyplesa9vg074561/
-"Lou Fusz KIA",KNDNC5KA1V6229940,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",K27Q034,2026-11-30,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka1v6229940/
-"Lou Fusz KIA",5XYPLES10VG051847,2027,Kia,Telluride,"X-Line SX Prestige","At Dealership",KD7T041,2026-09-30,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-x-line-sx-prestige-awd-5dr-sport-utility-5xyples10vg051847/
-"Lou Fusz KIA",5XYK33DF7VG481320,2027,Kia,Sportage,EX,"At Dealership",K27F015,2026-10-09,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33df7vg481320/
+"Lou Fusz KIA",KNDNE5K3XT6648345,2026,Kia,"Carnival MPV","SX Prestige","At Dealership",K26M440,2026-06-11,https://www.kia.fusz.com/inventory/new-2026-kia-carnival-mpv-sx-prestige-fwd-minivan-kndne5k3xt6648345/
+"Lou Fusz KIA",5XYPDES11VG035296,2027,Kia,Telluride,"X-PRO SX","At Dealership",K27J065,2026-06-15,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-x-pro-sx-awd-5dr-sport-utility-5xypdes11vg035296/
+"Lou Fusz KIA",5XYRL4JC2TG459267,2026,Kia,Sorento,S,"At Dealership",K267093,2026-06-15,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-s-fwd-4dr-sport-utility-5xyrl4jc2tg459267/
+"Lou Fusz KIA",KNDELCD33V7021538,2027,Kia,Seltos,S,"At Dealership",K27K011,2026-07-14,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd33v7021538/
+"Lou Fusz KIA",3KPFU5DC5TE284768,2026,Kia,"K4 Hatchback","GT-Line Turbo","At Dealership",KD26C019,2026-06-19,https://www.kia.fusz.com/inventory/new-2026-kia-k4-hatchback-gt-line-turbo-fwd-5-door-sedan-3kpfu5dc5te284768/
+"Lou Fusz KIA",KNDEC3D30V7025126,2027,Kia,Seltos,EX,"At Dealership",K27K015,2026-07-14,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-ex-fwd-5dr-sport-utility-kndec3d30v7025126/
+"Lou Fusz KIA",KNDEDCD32V7024086,2027,Kia,Seltos,"X-Line S","At Dealership",K27K016,2026-07-14,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-x-line-s-awd-5dr-sport-utility-kndedcd32v7024086/
+"Lou Fusz KIA",KNDELCD31V7030772,2027,Kia,Seltos,S,"At Dealership",K27K019,2026-07-27,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd31v7030772/
+"Lou Fusz KIA",5XYRL4JC9TG456396,2026,Kia,Sorento,S,"At Dealership",K267103,2026-07-02,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-s-fwd-4dr-sport-utility-5xyrl4jc9tg456396/
+"Lou Fusz KIA",5XYRLDJC6TG480848,2026,Kia,Sorento,S,"At Dealership",K267104,2026-07-08,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-s-awd-4dr-sport-utility-5xyrldjc6tg480848/
+"Lou Fusz KIA",5XYRLDJC8TG479992,2026,Kia,Sorento,S,"At Dealership",K267102,2026-07-08,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-s-awd-4dr-sport-utility-5xyrldjc8tg479992/
+"Lou Fusz KIA",KNDELCD31V7029461,2027,Kia,Seltos,S,"At Dealership",K27K023,2026-07-20,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd31v7029461/
+"Lou Fusz KIA",5XYRL4JC0TG460126,2026,Kia,Sorento,S,"At Dealership",K267107,2026-07-10,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-s-fwd-4dr-sport-utility-5xyrl4jc0tg460126/
+"Lou Fusz KIA",5XYRLDJC0TG483423,2026,Kia,Sorento,S,"At Dealership",K267110,2026-07-10,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-s-awd-4dr-sport-utility-5xyrldjc0tg483423/
+"Lou Fusz KIA",5XYRLDJCXTG485468,2026,Kia,Sorento,S,"At Dealership",K267115,2026-07-21,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-s-awd-4dr-sport-utility-5xyrldjcxtg485468/
+"Lou Fusz KIA",KNDNB5K32V6656161,2027,Kia,"Carnival MPV",LXS,"At Dealership",K27M000,2026-08-11,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-lxs-fwd-minivan-kndnb5k32v6656161/
+"Lou Fusz KIA",KNDELCD30V5014297,2027,Kia,Seltos,S,"At Dealership",K27K030,2026-09-01,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd30v5014297/
+"Lou Fusz KIA",KNDNC5K35V6653591,2027,Kia,"Carnival MPV",EX,"At Dealership",K27M002,2026-08-12,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k35v6653591/
+"Lou Fusz KIA",KNDNE5K35V6660907,2027,Kia,"Carnival MPV",SX,"At Dealership",K27M001,2026-08-12,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-sx-fwd-minivan-kndne5k35v6660907/
+"Lou Fusz KIA",KNDELCD3XV5012203,2027,Kia,Seltos,S,"At Dealership",K27K031,2026-07-27,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd3xv5012203/
+"Lou Fusz KIA",KNDELCD31V5012137,2027,Kia,Seltos,S,"At Dealership",K27K032,2026-08-12,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd31v5012137/
+"Lou Fusz KIA",KNDNB5K36V6653747,2027,Kia,"Carnival MPV",LXS,"At Dealership",K27M003,2026-08-17,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-lxs-fwd-minivan-kndnb5k36v6653747/
+"Lou Fusz KIA",KNDEDCD35V7041173,2027,Kia,Seltos,"X-Line S","At Dealership",K27K033,2026-09-03,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-x-line-s-awd-5dr-sport-utility-kndedcd35v7041173/
+"Lou Fusz KIA",KNDNB5K31V6654627,2027,Kia,"Carnival MPV",LXS,"At Dealership",K27M006,2026-08-08,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-lxs-fwd-minivan-kndnb5k31v6654627/
+"Lou Fusz KIA",KNDNC5K34V6655350,2027,Kia,"Carnival MPV",EX,"At Dealership",K27M007,2026-08-17,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k34v6655350/
+"Lou Fusz KIA",KNDELCD38V5009557,2027,Kia,Seltos,S,"At Dealership",K27K036,2026-09-01,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd38v5009557/
+"Lou Fusz KIA",KNDNB5K37V6658956,2027,Kia,"Carnival MPV",LX,"At Dealership",K27M011,2026-08-17,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-lx-fwd-minivan-kndnb5k37v6658956/
+"Lou Fusz KIA",KNDNC5K32V6653757,2027,Kia,"Carnival MPV",EX,"At Dealership",K27M009,2026-08-12,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k32v6653757/
+"Lou Fusz KIA",KNDNE5K34V6661434,2027,Kia,"Carnival MPV",SX,"At Dealership",K27M010,2026-08-17,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-sx-fwd-minivan-kndne5k34v6661434/
+"Lou Fusz KIA",5XYK6CDF0TG468638,2026,Kia,Sportage,X-Line,"At Dealership",K26F164,2026-08-03,https://www.kia.fusz.com/inventory/new-2026-kia-sportage-x-line-awd-4dr-sport-utility-5xyk6cdf0tg468638/
+"Lou Fusz KIA",KNDELCD36V5017012,2027,Kia,Seltos,S,"At Dealership",K27K040,2026-08-21,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd36v5017012/
+"Lou Fusz KIA",KNDNC5K31V6663549,2027,Kia,"Carnival MPV",EX,"At Dealership",K27M014,2026-08-21,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k31v6663549/
+"Lou Fusz KIA",KNDNC5K38V6661295,2027,Kia,"Carnival MPV",EX,"At Dealership",K27M013,2026-08-21,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k38v6661295/
+"Lou Fusz KIA",KNDELCD30V5014266,2027,Kia,Seltos,S,"At Dealership",K27K043,2026-08-19,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd30v5014266/
+"Lou Fusz KIA",KNDNB5K30V6660094,2027,Kia,"Carnival MPV",LXS,"At Dealership",K27M016,2026-08-28,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-lxs-fwd-minivan-kndnb5k30v6660094/
+"Lou Fusz KIA",KNDNE5K35V6654962,2027,Kia,"Carnival MPV","SX Prestige","At Dealership",K27M018,2026-08-28,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-sx-prestige-fwd-minivan-kndne5k35v6654962/
+"Lou Fusz KIA",KNDELCD34V5013718,2027,Kia,Seltos,S,"At Dealership",K27K044,2026-08-28,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd34v5013718/
+"Lou Fusz KIA",KNDEC3D34V5021687,2027,Kia,Seltos,EX,"At Dealership",K27K046,2026-08-28,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-ex-fwd-5dr-sport-utility-kndec3d34v5021687/
+"Lou Fusz KIA",KNDNC5KA6V6202829,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",K27Q004,2026-08-28,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka6v6202829/
+"Lou Fusz KIA",KNDNC5K35V6663781,2027,Kia,"Carnival MPV",EX,"At Dealership",K27M019,2026-08-28,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k35v6663781/
+"Lou Fusz KIA",KNDNE5KA1V6188798,2027,Kia,"Carnival MPV Hybrid",SX,"At Dealership",K27Q007,2026-09-24,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-fwd-minivan-kndne5ka1v6188798/
+"Lou Fusz KIA",KNDNE5KA1V6195668,2027,Kia,"Carnival MPV Hybrid",SX,"At Dealership",K27Q006,2026-09-09,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-fwd-minivan-kndne5ka1v6195668/
+"Lou Fusz KIA",KNDNC5K33V6663570,2027,Kia,"Carnival MPV",EX,"At Dealership",K27M020,2026-09-15,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k33v6663570/
+"Lou Fusz KIA",KNDNE5K32V6667104,2027,Kia,"Carnival MPV",SX,"At Dealership",K27M022,2026-09-08,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-sx-fwd-minivan-kndne5k32v6667104/
+"Lou Fusz KIA",KNDNE5K35V6665038,2027,Kia,"Carnival MPV",SX,"At Dealership",K27M023,2026-09-15,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-sx-fwd-minivan-kndne5k35v6665038/
+"Lou Fusz KIA",KNDNE5KAXV6199251,2027,Kia,"Carnival MPV Hybrid","SX Prestige","At Dealership",K27Q008,2026-09-08,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-prestige-fwd-minivan-kndne5kaxv6199251/
+"Lou Fusz KIA",KNDPXDDG1V7413309,2027,Kia,"Sportage Hybrid","SX Prestige","At Dealership",KD7Y001,2026-08-17,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-sx-prestige-awd-5dr-sport-utility-kndpxddg1v7413309/
+"Lou Fusz KIA",KNDPYDDH9V7437928,2027,Kia,"Sportage Plug-in Hybrid",X-Line,"At Dealership",K27Y021,2026-09-28,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-plug-in-hybrid-x-line-awd-5dr-sport-utility-kndpyddh9v7437928/
+"Lou Fusz KIA",5XYRL4JC8TG482097,2026,Kia,Sorento,S,"At Dealership",K267129,2026-08-20,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-s-fwd-4dr-sport-utility-5xyrl4jc8tg482097/
+"Lou Fusz KIA",KNDEECD7XV5019472,2027,Kia,Seltos,"X-Line SX","At Dealership",K27K051,2026-09-08,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-x-line-sx-awd-5dr-sport-utility-kndeecd7xv5019472/
 "Lou Fusz KIA",KNDNB5K39V6660174,2027,Kia,"Carnival MPV",LXS,"At Dealership",KD7M001,2026-10-02,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-lxs-fwd-minivan-kndnb5k39v6660174/
 "Lou Fusz KIA",5XYRKDJF7TG424723,2026,Kia,Sorento,"X-Line SX Prestige AWD","At Dealership",KD267010,2026-10-03,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-x-line-sx-prestige-awd-awd-4dr-sport-utility-5xyrkdjf7tg424723/
 "Lou Fusz KIA",3KPFT4DE4VE434970,2027,Kia,K4,LXS,"At Dealership",K27C004,2026-10-14,https://www.kia.fusz.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4de4ve434970/
@@ -99,57 +97,58 @@
 "Lou Fusz KIA",KNDPVDDGXV7424475,2027,Kia,"Sportage Hybrid",X-Line,"At Dealership",KD7Y020,2026-10-21,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-x-line-awd-5dr-sport-utility-kndpvddgxv7424475/
 "Lou Fusz KIA",3KPFW4DE3TE414973,2026,Kia,K4,GT-Line,"At Dealership",KD6C020,2026-10-21,https://www.kia.fusz.com/inventory/new-2026-kia-k4-gt-line-fwd-4-door-sedan-3kpfw4de3te414973/
 "Lou Fusz KIA",KNDCR3JE8V5396462,2027,Kia,Niro,EX,"At Dealership",K27G004,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-niro-ex-fwd-mpv-kndcr3je8v5396462/
-"Lou Fusz KIA",KNDNE5K3XT6648345,2026,Kia,"Carnival MPV","SX Prestige","At Dealership",K26M440,2026-06-11,https://www.kia.fusz.com/inventory/new-2026-kia-carnival-mpv-sx-prestige-fwd-minivan-kndne5k3xt6648345/
-"Lou Fusz KIA",5XYPDES11VG035296,2027,Kia,Telluride,"X-PRO SX","At Dealership",K27J065,2026-06-15,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-x-pro-sx-awd-5dr-sport-utility-5xypdes11vg035296/
-"Lou Fusz KIA",5XYRL4JC2TG459267,2026,Kia,Sorento,S,"At Dealership",K267093,2026-06-15,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-s-fwd-4dr-sport-utility-5xyrl4jc2tg459267/
-"Lou Fusz KIA",KNDELCD33V7021538,2027,Kia,Seltos,S,"At Dealership",K27K011,2026-07-14,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd33v7021538/
-"Lou Fusz KIA",3KPFU5DC5TE284768,2026,Kia,"K4 Hatchback","GT-Line Turbo","At Dealership",KD26C019,2026-06-19,https://www.kia.fusz.com/inventory/new-2026-kia-k4-hatchback-gt-line-turbo-fwd-5-door-sedan-3kpfu5dc5te284768/
-"Lou Fusz KIA",KNDEC3D30V7025126,2027,Kia,Seltos,EX,"At Dealership",K27K015,2026-07-14,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-ex-fwd-5dr-sport-utility-kndec3d30v7025126/
-"Lou Fusz KIA",KNDEDCD32V7024086,2027,Kia,Seltos,"X-Line S","At Dealership",K27K016,2026-07-14,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-x-line-s-awd-5dr-sport-utility-kndedcd32v7024086/
-"Lou Fusz KIA",KNDELCD31V7030772,2027,Kia,Seltos,S,"At Dealership",K27K019,2026-07-27,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd31v7030772/
-"Lou Fusz KIA",5XYRL4JC9TG456396,2026,Kia,Sorento,S,"At Dealership",K267103,2026-07-02,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-s-fwd-4dr-sport-utility-5xyrl4jc9tg456396/
-"Lou Fusz KIA",5XYRLDJC6TG480848,2026,Kia,Sorento,S,"At Dealership",K267104,2026-07-08,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-s-awd-4dr-sport-utility-5xyrldjc6tg480848/
-"Lou Fusz KIA",5XYRLDJC8TG479992,2026,Kia,Sorento,S,"At Dealership",K267102,2026-07-08,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-s-awd-4dr-sport-utility-5xyrldjc8tg479992/
-"Lou Fusz KIA",KNDELCD31V7029461,2027,Kia,Seltos,S,"At Dealership",K27K023,2026-07-20,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd31v7029461/
-"Lou Fusz KIA",5XYRL4JC0TG460126,2026,Kia,Sorento,S,"At Dealership",K267107,2026-07-10,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-s-fwd-4dr-sport-utility-5xyrl4jc0tg460126/
-"Lou Fusz KIA",5XYRLDJC0TG483423,2026,Kia,Sorento,S,"At Dealership",K267110,2026-07-10,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-s-awd-4dr-sport-utility-5xyrldjc0tg483423/
-"Lou Fusz KIA",5XYRLDJCXTG485468,2026,Kia,Sorento,S,"At Dealership",K267115,2026-07-21,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-s-awd-4dr-sport-utility-5xyrldjcxtg485468/
-"Lou Fusz KIA",KNDNB5K32V6656161,2027,Kia,"Carnival MPV",LXS,"At Dealership",K27M000,2026-08-11,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-lxs-fwd-minivan-kndnb5k32v6656161/
-"Lou Fusz KIA",KNDELCD30V5014297,2027,Kia,Seltos,S,"At Dealership",K27K030,2026-09-01,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd30v5014297/
-"Lou Fusz KIA",KNDNC5K35V6653591,2027,Kia,"Carnival MPV",EX,"At Dealership",K27M002,2026-08-12,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k35v6653591/
-"Lou Fusz KIA",KNDNE5K35V6660907,2027,Kia,"Carnival MPV",SX,"At Dealership",K27M001,2026-08-12,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-sx-fwd-minivan-kndne5k35v6660907/
-"Lou Fusz KIA",KNDELCD3XV5012203,2027,Kia,Seltos,S,"At Dealership",K27K031,2026-07-27,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd3xv5012203/
-"Lou Fusz KIA",KNDELCD31V5012137,2027,Kia,Seltos,S,"At Dealership",K27K032,2026-08-12,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd31v5012137/
-"Lou Fusz KIA",KNDNB5K36V6653747,2027,Kia,"Carnival MPV",LXS,"At Dealership",K27M003,2026-08-17,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-lxs-fwd-minivan-kndnb5k36v6653747/
-"Lou Fusz KIA",KNDEDCD35V7041173,2027,Kia,Seltos,"X-Line S","At Dealership",K27K033,2026-09-03,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-x-line-s-awd-5dr-sport-utility-kndedcd35v7041173/
-"Lou Fusz KIA",KNDNB5K31V6654627,2027,Kia,"Carnival MPV",LXS,"At Dealership",K27M006,2026-08-08,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-lxs-fwd-minivan-kndnb5k31v6654627/
-"Lou Fusz KIA",KNDNC5K34V6655350,2027,Kia,"Carnival MPV",EX,"At Dealership",K27M007,2026-08-17,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k34v6655350/
-"Lou Fusz KIA",KNDELCD38V5009557,2027,Kia,Seltos,S,"At Dealership",K27K036,2026-09-01,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd38v5009557/
-"Lou Fusz KIA",KNDNB5K37V6658956,2027,Kia,"Carnival MPV",LX,"At Dealership",K27M011,2026-08-17,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-lx-fwd-minivan-kndnb5k37v6658956/
-"Lou Fusz KIA",KNDNC5K32V6653757,2027,Kia,"Carnival MPV",EX,"At Dealership",K27M009,2026-08-12,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k32v6653757/
-"Lou Fusz KIA",KNAG64J72T5524206,2026,Kia,K5,"GT-Line FWD","At Dealership",K26L110,2026-08-17,https://www.kia.fusz.com/inventory/new-2026-kia-k5-gt-line-fwd-fwd-4-door-sedan-knag64j72t5524206/
-"Lou Fusz KIA",KNDNE5K34V6661434,2027,Kia,"Carnival MPV",SX,"At Dealership",K27M010,2026-08-17,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-sx-fwd-minivan-kndne5k34v6661434/
-"Lou Fusz KIA",5XYK6CDF0TG468638,2026,Kia,Sportage,X-Line,"At Dealership",K26F164,2026-08-03,https://www.kia.fusz.com/inventory/new-2026-kia-sportage-x-line-awd-4dr-sport-utility-5xyk6cdf0tg468638/
-"Lou Fusz KIA",KNDELCD36V5017012,2027,Kia,Seltos,S,"At Dealership",K27K040,2026-08-21,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd36v5017012/
-"Lou Fusz KIA",KNDNC5K31V6663549,2027,Kia,"Carnival MPV",EX,"At Dealership",K27M014,2026-08-21,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k31v6663549/
-"Lou Fusz KIA",KNDNC5K38V6661295,2027,Kia,"Carnival MPV",EX,"At Dealership",K27M013,2026-08-21,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k38v6661295/
-"Lou Fusz KIA",KNDELCD30V5014266,2027,Kia,Seltos,S,"At Dealership",K27K043,2026-08-19,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd30v5014266/
-"Lou Fusz KIA",KNDNB5K30V6660094,2027,Kia,"Carnival MPV",LXS,"At Dealership",K27M016,2026-08-28,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-lxs-fwd-minivan-kndnb5k30v6660094/
-"Lou Fusz KIA",KNDNE5K35V6654962,2027,Kia,"Carnival MPV","SX Prestige","At Dealership",K27M018,2026-08-28,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-sx-prestige-fwd-minivan-kndne5k35v6654962/
-"Lou Fusz KIA",KNDELCD34V5013718,2027,Kia,Seltos,S,"At Dealership",K27K044,2026-08-28,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd34v5013718/
-"Lou Fusz KIA",KNDEC3D34V5021687,2027,Kia,Seltos,EX,"At Dealership",K27K046,2026-08-28,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-ex-fwd-5dr-sport-utility-kndec3d34v5021687/
-"Lou Fusz KIA",KNDNC5KA6V6202829,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",K27Q004,2026-08-28,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka6v6202829/
-"Lou Fusz KIA",KNDNC5K35V6663781,2027,Kia,"Carnival MPV",EX,"At Dealership",K27M019,2026-08-28,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k35v6663781/
-"Lou Fusz KIA",KNDNE5KA1V6188798,2027,Kia,"Carnival MPV Hybrid",SX,"At Dealership",K27Q007,2026-09-24,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-fwd-minivan-kndne5ka1v6188798/
-"Lou Fusz KIA",KNDNE5KA1V6195668,2027,Kia,"Carnival MPV Hybrid",SX,"At Dealership",K27Q006,2026-09-09,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-fwd-minivan-kndne5ka1v6195668/
-"Lou Fusz KIA",KNDNC5K33V6663570,2027,Kia,"Carnival MPV",EX,"At Dealership",K27M020,2026-09-15,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k33v6663570/
-"Lou Fusz KIA",KNDNE5K32V6667104,2027,Kia,"Carnival MPV",SX,"At Dealership",K27M022,2026-09-08,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-sx-fwd-minivan-kndne5k32v6667104/
-"Lou Fusz KIA",KNDNE5K35V6665038,2027,Kia,"Carnival MPV",SX,"At Dealership",K27M023,2026-09-15,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-sx-fwd-minivan-kndne5k35v6665038/
-"Lou Fusz KIA",KNDNE5KAXV6199251,2027,Kia,"Carnival MPV Hybrid","SX Prestige","At Dealership",K27Q008,2026-09-08,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-prestige-fwd-minivan-kndne5kaxv6199251/
-"Lou Fusz KIA",KNDPXDDG1V7413309,2027,Kia,"Sportage Hybrid","SX Prestige","At Dealership",KD7Y001,2026-08-17,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-sx-prestige-awd-5dr-sport-utility-kndpxddg1v7413309/
-"Lou Fusz KIA",KNDPYDDH9V7437928,2027,Kia,"Sportage Plug-in Hybrid",X-Line,"At Dealership",K27Y021,2026-09-28,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-plug-in-hybrid-x-line-awd-5dr-sport-utility-kndpyddh9v7437928/
-"Lou Fusz KIA",5XYRL4JC8TG482097,2026,Kia,Sorento,S,"At Dealership",K267129,2026-08-20,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-s-fwd-4dr-sport-utility-5xyrl4jc8tg482097/
-"Lou Fusz KIA",KNDEECD7XV5019472,2027,Kia,Seltos,"X-Line SX","At Dealership",K27K051,2026-09-08,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-x-line-sx-awd-5dr-sport-utility-kndeecd7xv5019472/
+"Lou Fusz KIA",KNDNC5K30V6663834,2027,Kia,"Carnival MPV",EX,"At Dealership",K27M031,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k30v6663834/
+"Lou Fusz KIA",5XYK33DF9VG493792,2027,Kia,Sportage,EX,"At Dealership",K27F023,2026-10-27,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33df9vg493792/
+"Lou Fusz KIA",5XYK3CDF4VG493828,2027,Kia,Sportage,EX,"At Dealership",K27F022,2026-10-27,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-ex-awd-5dr-sport-utility-5xyk3cdf4vg493828/
+"Lou Fusz KIA",5XYPDES16VG060811,2027,Kia,Telluride,"X-Line SX","At Dealership",K27J102,2026-10-30,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-x-line-sx-awd-5dr-sport-utility-5xypdes16vg060811/
+"Lou Fusz KIA",5XYPLESA3VG069923,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",K27T108,2026-10-30,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa3vg069923/
+"Lou Fusz KIA",5XYRKDJF4VG498524,2027,Kia,Sorento,"X-Line SX AWD","At Dealership",K277000,2026-10-30,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-x-line-sx-awd-awd-5dr-sport-utility-5xyrkdjf4vg498524/
+"Lou Fusz KIA",KNAG64J70V5544005,2027,Kia,K5,GT-Line,"At Dealership",K27L007,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j70v5544005/
+"Lou Fusz KIA",5XYRKDJF6VG504436,2027,Kia,Sorento,"X-Line SX AWD","At Dealership",K277001,2026-10-30,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-x-line-sx-awd-awd-5dr-sport-utility-5xyrkdjf6vg504436/
+"Lou Fusz KIA",KNAG24J79V5550056,2027,Kia,K5,LXS,"At Dealership",K27L008,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-k5-lxs-fwd-4-door-sedan-knag24j79v5550056/
+"Lou Fusz KIA",KNDPUDDG7V7464791,2027,Kia,"Sportage Hybrid",S,"At Dealership",K27Y054,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-s-awd-5dr-sport-utility-kndpuddg7v7464791/
+"Lou Fusz KIA",KNDPXDDG5V7455840,2027,Kia,"Sportage Hybrid","SX Prestige","At Dealership",K27Y053,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-sx-prestige-awd-5dr-sport-utility-kndpxddg5v7455840/
+"Lou Fusz KIA",5XYPD5SA6VG066978,2027,Kia,"Telluride Hybrid",SX,"At Dealership",K27T110,2026-10-30,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-sx-fwd-5dr-sport-utility-5xypd5sa6vg066978/
+"Lou Fusz KIA",5XYPLESA1VG070150,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",K27T109,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa1vg070150/
+"Lou Fusz KIA",KNDPU3DG7V7465398,2027,Kia,"Sportage Hybrid",S,"At Dealership",K27Y055,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-s-fwd-5dr-sport-utility-kndpu3dg7v7465398/
+"Lou Fusz KIA",5XYPLES18VG061591,2027,Kia,Telluride,"X-Line SX Prestige","At Dealership",K27J103,2026-10-30,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-x-line-sx-prestige-awd-5dr-sport-utility-5xyples18vg061591/
+"Lou Fusz KIA",5XYK33DF1VG494774,2027,Kia,Sportage,EX,"At Dealership",K27F026,2026-11-02,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33df1vg494774/
+"Lou Fusz KIA",5XYK33DFXVG494935,2027,Kia,Sportage,EX,"At Dealership",K27F024,2026-10-30,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33dfxvg494935/
+"Lou Fusz KIA",KNDPU3DGXV7465508,2027,Kia,"Sportage Hybrid",S,"At Dealership",K27Y057,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-s-fwd-5dr-sport-utility-kndpu3dgxv7465508/
+"Lou Fusz KIA",KNAG64J79V5544648,2027,Kia,K5,GT-Line,"At Dealership",K27L010,2026-11-17,https://www.kia.fusz.com/inventory/new-2027-kia-k5-gt-line-fwd-4-door-sedan-knag64j79v5544648/
+"Lou Fusz KIA",KNDPUDDG2V7464584,2027,Kia,"Sportage Hybrid",S,"At Dealership",K27Y058,2026-11-17,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-s-awd-5dr-sport-utility-kndpuddg2v7464584/
+"Lou Fusz KIA",KNDPVDDG9V7465910,2027,Kia,"Sportage Hybrid",X-Line,"At Dealership",K27Y056,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-x-line-awd-5dr-sport-utility-kndpvddg9v7465910/
+"Lou Fusz KIA",KNDRKDJG0V5568988,2027,Kia,"Sorento Hybrid","X-Line SX Prestige AWD","At Dealership",K27H002,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-hybrid-x-line-sx-prestige-awd-awd-5dr-sport-utility-kndrkdjg0v5568988/
+"Lou Fusz KIA",KNDRKDJG9V5569783,2027,Kia,"Sorento Hybrid","X-Line SX Prestige AWD","At Dealership",K27H003,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-hybrid-x-line-sx-prestige-awd-awd-5dr-sport-utility-kndrkdjg9v5569783/
+"Lou Fusz KIA",KNDRKDJG9V5570447,2027,Kia,"Sorento Hybrid","X-Line SX Prestige AWD","At Dealership",K27H001,2026-11-17,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-hybrid-x-line-sx-prestige-awd-awd-5dr-sport-utility-kndrkdjg9v5570447/
+"Lou Fusz KIA",KNDRKDJGXV5569355,2027,Kia,"Sorento Hybrid","X-Line SX Prestige AWD","At Dealership",K27H000,2026-11-17,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-hybrid-x-line-sx-prestige-awd-awd-5dr-sport-utility-kndrkdjgxv5569355/
+"Lou Fusz KIA",7YAPCDDG5VY017513,2027,Kia,"Sportage Hybrid",EX,"At Dealership",K27Y061,2026-10-28,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-ex-awd-5dr-sport-utility-7yapcddg5vy017513/
+"Lou Fusz KIA",KNAG64J75V5545991,2027,Kia,K5,GT-Line,"At Dealership",K27L011,2026-11-16,https://www.kia.fusz.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j75v5545991/
+"Lou Fusz KIA",KNDNC5KA9V6223514,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",K27Q029,2026-11-17,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka9v6223514/
+"Lou Fusz KIA",KNDNE5KA5V6198606,2027,Kia,"Carnival MPV Hybrid","SX Prestige","At Dealership",KD7Q005,2026-10-28,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-prestige-fwd-minivan-kndne5ka5v6198606/
+"Lou Fusz KIA",5XYPCESA4VG072099,2027,Kia,"Telluride Hybrid",EX,"At Dealership",K27T113,2026-11-04,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-ex-awd-5dr-sport-utility-5xypcesa4vg072099/
+"Lou Fusz KIA",5XYK33DF0VG494734,2027,Kia,Sportage,EX,"At Dealership",K27F028,2026-11-04,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33df0vg494734/
+"Lou Fusz KIA",KNDNC5K38V6672037,2027,Kia,"Carnival MPV",EX,"At Dealership",K27M032,2026-11-17,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k38v6672037/
+"Lou Fusz KIA",5XYPEES16VG062698,2027,Kia,Telluride,S,"At Dealership",K27J106,2026-11-04,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-s-awd-5dr-sport-utility-5xypees16vg062698/
+"Lou Fusz KIA",KNDNE5KA2V6228046,2027,Kia,"Carnival MPV Hybrid","SX Prestige","At Dealership",K27Q030,2026-11-17,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-prestige-fwd-minivan-kndne5ka2v6228046/
+"Lou Fusz KIA",KNDPXDDG4V7455702,2027,Kia,"Sportage Hybrid","SX Prestige","At Dealership",K27Y063,2026-11-19,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-sx-prestige-awd-5dr-sport-utility-kndpxddg4v7455702/
+"Lou Fusz KIA",KNDEECD71V7024225,2027,Kia,Seltos,"X-Line SX","At Dealership",KD7K006,2026-11-02,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-x-line-sx-awd-5dr-sport-utility-kndeecd71v7024225/
+"Lou Fusz KIA",KNDNE5KA6V6228695,2027,Kia,"Carnival MPV Hybrid","SX Prestige","At Dealership",K27Q032,2026-11-19,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-prestige-fwd-minivan-kndne5ka6v6228695/
+"Lou Fusz KIA",KNAG64J78V5544155,2027,Kia,K5,GT-Line,"At Dealership",K27L012,2026-12-02,https://www.kia.fusz.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j78v5544155/
+"Lou Fusz KIA",5XYPLESA9VG073202,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",K27T115,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa9vg073202/
+"Lou Fusz KIA",7YAPB3DG8VY020998,2027,Kia,"Sportage Hybrid",S,"At Dealership",K27Y064,2026-11-06,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-s-fwd-5dr-sport-utility-7yapb3dg8vy020998/
+"Lou Fusz KIA",7YAPEDDGXVY020563,2027,Kia,"Sportage Hybrid","SX Prestige","At Dealership",K27Y066,2026-11-06,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-sx-prestige-awd-5dr-sport-utility-7yapeddgxvy020563/
+"Lou Fusz KIA",3KPFT4DE2VE450648,2027,Kia,K4,LXS,"At Dealership",K27C021,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4de2ve450648/
+"Lou Fusz KIA",3KPFT4DE3VE449038,2027,Kia,K4,LXS,"At Dealership",K27C024,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4de3ve449038/
+"Lou Fusz KIA",3KPFT4DE5VE451339,2027,Kia,K4,LXS,"At Dealership",K27C022,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4de5ve451339/
+"Lou Fusz KIA",3KPFT4DE7VE450953,2027,Kia,K4,LXS,"At Dealership",K27C025,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4de7ve450953/
+"Lou Fusz KIA",3KPFT4DE8VE449052,2027,Kia,K4,LX,"At Dealership",K27C026,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-k4-lx-fwd-4-door-sedan-3kpft4de8ve449052/
+"Lou Fusz KIA",3KPFU4DE2VE447603,2027,Kia,K4,EX,"At Dealership",K27C023,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-k4-ex-fwd-4-door-sedan-3kpfu4de2ve447603/
+"Lou Fusz KIA",5XYPLESA9VG074561,2027,Kia,"Telluride Hybrid",SX-PRESTIGE,"At Dealership",K27T116,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-sx-prestige-awd-5dr-sport-utility-5xyplesa9vg074561/
+"Lou Fusz KIA",KNDNC5KA1V6229940,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",K27Q034,2026-11-30,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka1v6229940/
+"Lou Fusz KIA",KNDNC5KAXV6228480,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",K27Q033,2026-11-30,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5kaxv6228480/
+"Lou Fusz KIA",KNAG64J71V5548001,2027,Kia,K5,GT-Line,"In Transit",K27L014,2026-11-09,https://www.kia.fusz.com/inventory/new-2027-kia-k5-gt-line-fwd-4-door-sedan-knag64j71v5548001/
+"Lou Fusz KIA",KNDECCD35V5047327,2027,Kia,Seltos,EX,"At Dealership",K27K067,2026-12-10,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-ex-awd-5dr-sport-utility-kndeccd35v5047327/
 "Lou Fusz KIA",KNDECCD34V5009555,2027,Kia,Seltos,EX,"At Dealership",KD7K003,2026-08-19,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-ex-awd-5dr-sport-utility-kndeccd34v5009555/
 "Lou Fusz KIA",5XYRH4JF7TG492342,2026,Kia,Sorento,EX,"At Dealership",K267133,2026-08-20,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-ex-fwd-4dr-sport-utility-5xyrh4jf7tg492342/
 "Lou Fusz KIA",5XYRHDJF6TG492414,2026,Kia,Sorento,"X-Line EX AWD","At Dealership",K267130,2026-08-27,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-x-line-ex-awd-awd-4dr-sport-utility-5xyrhdjf6tg492414/
@@ -166,7 +165,6 @@
 "Lou Fusz KIA",5XYK33DF8VG477518,2027,Kia,Sportage,EX,"At Dealership",K27F008,2026-09-03,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33df8vg477518/
 "Lou Fusz KIA",5XYPD5SA7VG051342,2027,Kia,"Telluride Hybrid",SX,"At Dealership",K27T080,2026-09-01,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-sx-fwd-5dr-sport-utility-5xypd5sa7vg051342/
 "Lou Fusz KIA",KNDNC5K34V6662220,2027,Kia,"Carnival MPV",EX,"At Dealership",K27M024,2026-09-24,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k34v6662220/
-"Lou Fusz KIA",KNDNE5KA6V6216157,2027,Kia,"Carnival MPV Hybrid",SX,"At Dealership",K27Q015,2026-09-28,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-fwd-minivan-kndne5ka6v6216157/
 "Lou Fusz KIA",KNDEC3D3XV5021600,2027,Kia,Seltos,EX,"At Dealership",K27K055,2026-10-05,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-ex-fwd-5dr-sport-utility-kndec3d3xv5021600/
 "Lou Fusz KIA",KNDEL3D37V5022476,2027,Kia,Seltos,S,"At Dealership",K27K054,2026-10-05,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-s-fwd-5dr-sport-utility-kndel3d37v5022476/
 "Lou Fusz KIA",KNDNC5K33V6667277,2027,Kia,"Carnival MPV",EX,"At Dealership",K27M025,2026-09-28,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k33v6667277/
@@ -199,22 +197,21 @@
 "Lou Fusz KIA",3KPFT4DE1VE430116,2027,Kia,K4,LX,"At Dealership",K27C000,2026-10-08,https://www.kia.fusz.com/inventory/new-2027-kia-k4-lx-fwd-4-door-sedan-3kpft4de1ve430116/
 "Lou Fusz KIA",5XYPDES11VG038909,2027,Kia,Telluride,"X-Line SX","At Dealership",KD7J040,2026-09-28,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-x-line-sx-awd-5dr-sport-utility-5xypdes11vg038909/
 "Lou Fusz KIA",5XYPLES10VG035891,2027,Kia,Telluride,"X-Line SX Prestige","At Dealership",KD7J039,2026-09-29,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-x-line-sx-prestige-awd-5dr-sport-utility-5xyples10vg035891/
-"Lou Fusz KIA",KNDNC5KAXV6228480,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",K27Q033,2026-11-30,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5kaxv6228480/
-"Lou Fusz KIA",KNAG64J71V5548001,2027,Kia,K5,GT-Line,"In Transit",K27L014,2026-11-09,https://www.kia.fusz.com/inventory/new-2027-kia-k5-gt-line-fwd-4-door-sedan-knag64j71v5548001/
-"Lou Fusz KIA",KNDECCD35V5047327,2027,Kia,Seltos,EX,"At Dealership",K27K067,2026-12-10,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-ex-awd-4d-sport-utility-kndeccd35v5047327/
+"Lou Fusz KIA",5XYPLES10VG051847,2027,Kia,Telluride,"X-Line SX Prestige","At Dealership",KD7T041,2026-09-30,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-x-line-sx-prestige-awd-5dr-sport-utility-5xyples10vg051847/
+"Lou Fusz KIA",5XYK33DF7VG481320,2027,Kia,Sportage,EX,"At Dealership",K27F015,2026-10-09,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33df7vg481320/
 "Lou Fusz KIA",KNDEECD78V7075639,2027,Kia,Seltos,"X-Line SX","At Dealership",K27K068,2026-11-30,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-x-line-sx-awd-5dr-sport-utility-kndeecd78v7075639/
 "Lou Fusz KIA",5XYPLESA5VG049060,2027,Kia,"Telluride Hybrid",SX-PRESTIGE,"At Dealership",KD7T029,2026-11-09,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-sx-prestige-awd-5dr-sport-utility-5xyplesa5vg049060/
 "Lou Fusz KIA",5XYRKDJF0VG498665,2027,Kia,Sorento,"X-Line SX AWD","In Transit",K277002,2026-11-18,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-x-line-sx-awd-awd-5dr-sport-utility-5xyrkdjf0vg498665/
 "Lou Fusz KIA",KNDNE5KA8V6236653,2027,Kia,"Carnival MPV Hybrid",SX,"At Dealership",K27Q035,2026-11-25,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-fwd-minivan-kndne5ka8v6236653/
 "Lou Fusz KIA",KNDPU3DG9V7473826,2027,Kia,"Sportage Hybrid",S,"At Dealership",K27Y068,2026-11-25,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-s-fwd-5dr-sport-utility-kndpu3dg9v7473826/
 "Lou Fusz KIA",KNDPZDDH8V7472179,2027,Kia,"Sportage Plug-in Hybrid","X-Line Prestige","At Dealership",K27Y067,2026-11-25,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-plug-in-hybrid-x-line-prestige-awd-5dr-sport-utility-kndpzddh8v7472179/
-"Lou Fusz KIA",KNDEDCD34V7080465,2027,Kia,Seltos,"X-Line S","At Dealership",K27K072,2026-12-10,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-x-line-s-awd-4d-sport-utility-kndedcd34v7080465/
+"Lou Fusz KIA",KNDEDCD34V7080465,2027,Kia,Seltos,"X-Line S","At Dealership",K27K072,2026-12-10,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-x-line-s-awd-5dr-sport-utility-kndedcd34v7080465/
 "Lou Fusz KIA",KNDEDCD38V7077715,2027,Kia,Seltos,"X-Line S","At Dealership",K27K071,2026-11-25,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-x-line-s-awd-5dr-sport-utility-kndedcd38v7077715/
 "Lou Fusz KIA",KNDEECD77V7080038,2027,Kia,Seltos,"X-Line SX","In Transit",K27K070,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-x-line-sx-awd-5dr-sport-utility-kndeecd77v7080038/
 "Lou Fusz KIA",7YAPEDDG6VY021497,2027,Kia,"Sportage Hybrid","SX Prestige","At Dealership",K27Y069,2026-11-10,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-sx-prestige-awd-5dr-sport-utility-7yapeddg6vy021497/
 "Lou Fusz KIA",KNDNC5KA8V6238182,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",K27Q036,2026-11-25,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka8v6238182/
 "Lou Fusz KIA",KNDPU3DG3V7473871,2027,Kia,"Sportage Hybrid",S,"At Dealership",K27Y070,2026-11-25,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-s-fwd-5dr-sport-utility-kndpu3dg3v7473871/
-"Lou Fusz KIA",KNDPV3DG8V7469232,2027,Kia,"Sportage Hybrid",EX,"At Dealership",K27Y071,2026-12-10,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-ex-fwd-4d-sport-utility-kndpv3dg8v7469232/
+"Lou Fusz KIA",KNDPV3DG8V7469232,2027,Kia,"Sportage Hybrid",EX,"At Dealership",K27Y071,2026-12-10,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-ex-fwd-5dr-sport-utility-kndpv3dg8v7469232/
 "Lou Fusz KIA",KNDRHDJG4T5567919,2026,Kia,"Sorento Hybrid",EX,"At Dealership",K26H055,2026-11-30,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-hybrid-ex-awd-4dr-sport-utility-kndrhdjg4t5567919/
 "Lou Fusz KIA",KNDRHDJG7T5567431,2026,Kia,"Sorento Hybrid",EX,"At Dealership",K26H056,2026-11-30,https://www.kia.fusz.com/inventory/new-2026-kia-sorento-hybrid-ex-awd-4dr-sport-utility-kndrhdjg7t5567431/
 "Lou Fusz KIA",KNAG64J71V5551884,2027,Kia,K5,GT-Line,"At Dealership",K27L017,2026-11-25,https://www.kia.fusz.com/inventory/new-2027-kia-k5-gt-line-fwd-4-door-sedan-knag64j71v5551884/
@@ -222,16 +219,15 @@
 "Lou Fusz KIA",KNAG64J74V5558716,2027,Kia,K5,GT-Line,"At Dealership",K27L015,2026-12-02,https://www.kia.fusz.com/inventory/new-2027-kia-k5-gt-line-fwd-4-door-sedan-knag64j74v5558716/
 "Lou Fusz KIA",KNDCP3JE5V5394626,2027,Kia,Niro,LX,"At Dealership",KD27G000,2026-11-11,https://www.kia.fusz.com/inventory/new-2027-kia-niro-lx-fwd-mpv-kndcp3je5v5394626/
 "Lou Fusz KIA",5XYPDES13VG064217,2027,Kia,Telluride,"X-Line SX","At Dealership",K27J107,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-x-line-sx-awd-5dr-sport-utility-5xypdes13vg064217/
-"Lou Fusz KIA",KNDCT3JE5V5409007,2027,Kia,Niro,"SX Touring","At Dealership",K27G006,2026-12-10,https://www.kia.fusz.com/inventory/new-2027-kia-niro-sx-touring-fwd-4d-sport-utility-kndct3je5v5409007/
+"Lou Fusz KIA",KNDCT3JE5V5409007,2027,Kia,Niro,"SX Touring","At Dealership",K27G006,2026-12-10,https://www.kia.fusz.com/inventory/new-2027-kia-niro-sx-touring-fwd-mpv-kndct3je5v5409007/
 "Lou Fusz KIA",5XYPLESA1VG075283,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",K27T118,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa1vg075283/
 "Lou Fusz KIA",5XYPLESA9VG071854,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",K27T117,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa9vg071854/
-"Lou Fusz KIA",KNDNC5KA3V6238445,2027,Kia,"Carnival Hybrid",EX,"At Dealership",K27Q037,2026-12-10,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-hybrid-ex-fwd-4d-passenger-van-kndnc5ka3v6238445/
+"Lou Fusz KIA",KNDNC5KA3V6238445,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",K27Q037,2026-12-10,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka3v6238445/
 "Lou Fusz KIA",KNDNE5KA2V6226670,2027,Kia,"Carnival MPV Hybrid",SX,"At Dealership",K27Q038,2026-11-25,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-fwd-minivan-kndne5ka2v6226670/
 "Lou Fusz KIA",5XYPDESA6VG062011,2027,Kia,"Telluride Hybrid","X-LINE SX","At Dealership",KD7T030,2026-11-12,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-awd-5dr-sport-utility-5xypdesa6vg062011/
 "Lou Fusz KIA",5XYPLESA0VG075615,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",K27T120,2026-11-16,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa0vg075615/
 "Lou Fusz KIA",KNDCP3JE1V5408165,2027,Kia,Niro,S,"In Transit",K27G007,2026-11-13,https://www.kia.fusz.com/inventory/new-2027-kia-niro-s-fwd-mpv-kndcp3je1v5408165/
 "Lou Fusz KIA",KNDCP3JE6V5408176,2027,Kia,Niro,LX,"At Dealership",K27G008,2026-12-02,https://www.kia.fusz.com/inventory/new-2027-kia-niro-lx-fwd-mpv-kndcp3je6v5408176/
-"Lou Fusz KIA",5XYPDES13VG066565,2027,Kia,Telluride,"X-Line SX","At Dealership",K27J109,2026-11-16,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-x-line-sx-awd-5dr-sport-utility-5xypdes13vg066565/
 "Lou Fusz KIA",5XYPDESA4VG074173,2027,Kia,"Telluride Hybrid","X-LINE SX","At Dealership",K27T121,2026-11-16,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-awd-5dr-sport-utility-5xypdesa4vg074173/
 "Lou Fusz KIA",KNDNB5KA9V6228747,2027,Kia,"Carnival MPV Hybrid",LXS,"At Dealership",K27Q042,2026-12-08,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-lxs-fwd-minivan-kndnb5ka9v6228747/
 "Lou Fusz KIA",KNDNC5KA1V6229310,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",K27Q040,2026-12-02,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka1v6229310/
@@ -252,7 +248,6 @@
 "Lou Fusz KIA",5XYPDES11VG066807,2027,Kia,Telluride,"X-Line SX","At Dealership",K27J111,2026-11-17,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-x-line-sx-awd-5dr-sport-utility-5xypdes11vg066807/
 "Lou Fusz KIA",3KPFT4DE4VE456418,2027,Kia,K4,LXS,"At Dealership",K27C029,2026-11-25,https://www.kia.fusz.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4de4ve456418/
 "Lou Fusz KIA",KNDCR3JE5V5403920,2027,Kia,Niro,EX,"At Dealership",K27G009,2026-12-08,https://www.kia.fusz.com/inventory/new-2027-kia-niro-ex-fwd-mpv-kndcr3je5v5403920/
-"Lou Fusz KIA",3KPFT4DEXVE452213,2027,Kia,K4,LXS,"At Dealership",K27C030,2026-11-25,https://www.kia.fusz.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4dexve452213/
 "Lou Fusz KIA",5XYPLESA4VG074354,2027,Kia,"Telluride Hybrid",SX-PRESTIGE,"At Dealership",K27T122,2026-11-23,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-sx-prestige-awd-5dr-sport-utility-5xyplesa4vg074354/
 "Lou Fusz KIA",5XYRHDJF1VG507727,2027,Kia,Sorento,"X-Line EX AWD","At Dealership",K277004,2026-11-23,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-x-line-ex-awd-awd-5dr-sport-utility-5xyrhdjf1vg507727/
 "Lou Fusz KIA",5XYRHDJF5VG502918,2027,Kia,Sorento,"X-Line EX AWD","At Dealership",K277003,2026-11-23,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-x-line-ex-awd-awd-5dr-sport-utility-5xyrhdjf5vg502918/
@@ -299,15 +294,11 @@
 "Lou Fusz KIA",5XYPCES18VG039011,2027,Kia,Telluride,EX,"At Dealership",KD7J044,2026-11-30,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-ex-awd-5dr-sport-utility-5xypces18vg039011/
 "Lou Fusz KIA",KNAG64J74V5560756,2027,Kia,K5,GT-Line,"In Transit",K27L022,2026-11-30,https://www.kia.fusz.com/inventory/new-2027-kia-k5-gt-line-fwd-4-door-sedan-knag64j74v5560756/
 "Lou Fusz KIA",KNAG64J76V5529394,2027,Kia,K5,GT-Line,"At Dealership",KD7L001,2026-11-30,https://www.kia.fusz.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j76v5529394/
-"Lou Fusz KIA",KNDEECD76V7086364,2027,Kia,Seltos,"X-Line SX","At Dealership",K27K082,2026-12-11,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-x-line-sx-awd-4d-sport-utility-kndeecd76v7086364/
-"Lou Fusz KIA",5XYK5CDF5VG504698,2027,Kia,Sportage,SX-Prestige,"At Dealership",K27F039,2026-12-11,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-sx-prestige-awd-4d-sport-utility-5xyk5cdf5vg504698/
-"Lou Fusz KIA",5XYRLDJC1VG507750,2027,Kia,Sorento,S,"At Dealership",K277007,2026-12-11,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-s-awd-4d-sport-utility-5xyrldjc1vg507750/
 "Lou Fusz KIA",5XYPLES11VG061710,2027,Kia,Telluride,"X-Line SX Prestige","At Dealership",KD7J043,2026-11-30,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-x-line-sx-prestige-awd-5dr-sport-utility-5xyples11vg061710/
 "Lou Fusz KIA",5XYPLESA3VG078962,2027,Kia,"Telluride Hybrid",SX-PRESTIGE,"At Dealership",K27T131,2026-12-07,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-sx-prestige-awd-5dr-sport-utility-5xyplesa3vg078962/
 "Lou Fusz KIA",5XYK33DF8VG501381,2027,Kia,Sportage,EX,"At Dealership",K27F035,2026-12-03,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33df8vg501381/
 "Lou Fusz KIA",7YAPEDDG7VY005728,2027,Kia,"Sportage Hybrid","SX Prestige","At Dealership",KD7Y018,2026-11-30,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-sx-prestige-awd-5dr-sport-utility-7yapeddg7vy005728/
 "Lou Fusz KIA",5XYPDESA5VG079351,2027,Kia,"Telluride Hybrid","X-LINE SX","At Dealership",K27T133,2026-12-07,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-awd-5dr-sport-utility-5xypdesa5vg079351/
-"Lou Fusz KIA",5XYPE5S11VG070076,2027,Kia,Telluride,S,"At Dealership",K27J114,2026-12-07,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-s-fwd-5dr-sport-utility-5xype5s11vg070076/
 "Lou Fusz KIA",KNDPU3DG2V7466426,2027,Kia,"Sportage Hybrid",S,"In Transit",K27Y076,2026-12-01,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-s-fwd-5dr-sport-utility-kndpu3dg2v7466426/
 "Lou Fusz KIA",KNDPV3DG4V7465663,2027,Kia,"Sportage Hybrid",EX,"In Transit",K27Y077,2026-12-01,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-ex-fwd-5dr-sport-utility-kndpv3dg4v7465663/
 "Lou Fusz KIA",5XYPCES18VG070355,2027,Kia,Telluride,"X-Line EX","At Dealership",K27J115,2026-12-02,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-x-line-ex-awd-4d-sport-utility-5xypces18vg070355/
@@ -335,12 +326,12 @@
 "Lou Fusz KIA",3KMDC4DA5VE009324,2027,Kia,EV3,Land,"In Transit",K27E004,2026-12-11,https://www.kia.fusz.com/inventory/new-2027-kia-ev3-land-fwd-5dr-sport-utility-3kmdc4da5ve009324/
 "Lou Fusz KIA",KNAG64J78V5557729,2027,Kia,K5,GT-Line,"In Transit",K27L030,2026-12-07,https://www.kia.fusz.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j78v5557729/
 "Lou Fusz KIA",KNAG64J73V5562515,2027,Kia,K5,GT-Line,"In Transit",K27L031,2026-12-08,https://www.kia.fusz.com/inventory/new-2027-kia-k5-gt-line-fwd-4-door-sedan-knag64j73v5562515/
-"Lou Fusz KIA",7YAPEDDG5VY023564,2027,Kia,"Sportage Hybrid",SX-Prestige,"At Dealership",K27Y080,2026-12-09,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-sx-prestige-awd-4d-sport-utility-7yapeddg5vy023564/
+"Lou Fusz KIA",7YAPEDDG5VY023564,2027,Kia,"Sportage Hybrid","SX Prestige","At Dealership",K27Y080,2026-12-09,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-hybrid-sx-prestige-awd-5dr-sport-utility-7yapeddg5vy023564/
 "Lou Fusz KIA",KNDNE5KA7V6245957,2027,Kia,"Carnival MPV Hybrid","SX Prestige","In Transit",K27Q048,2026-12-08,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-prestige-fwd-minivan-kndne5ka7v6245957/
 "Lou Fusz KIA",KNDNE5KA8V6245949,2027,Kia,"Carnival MPV Hybrid","SX Prestige","In Transit",K27Q049,2026-12-08,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-prestige-fwd-minivan-kndne5ka8v6245949/
 "Lou Fusz KIA",KNDRHDJG4V5583315,2027,Kia,"Sorento Hybrid","X-Line EX AWD","In Transit",K27H006,2026-12-08,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-hybrid-x-line-ex-awd-awd-5dr-sport-utility-kndrhdjg4v5583315/
 "Lou Fusz KIA",KNDRHDJG9V5583438,2027,Kia,"Sorento Hybrid",EX,"In Transit",K27H007,2026-12-08,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-hybrid-ex-awd-5dr-sport-utility-kndrhdjg9v5583438/
-"Lou Fusz KIA",5XYPCES1XVG053573,2027,Kia,Telluride,"X-Line EX","At Dealership",KD7J046,2026-12-09,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-x-line-ex-awd-5dr-sport-utility-5xypces1xvg053573/
+"Lou Fusz KIA",5XYPCES1XVG053573,2027,Kia,Telluride,"X-Line EX","At Dealership",KD7J046,2026-12-09,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-x-line-ex-awd-4d-sport-utility-5xypces1xvg053573/
 "Lou Fusz KIA",5XYPLESA2VG079908,2027,Kia,"Telluride Hybrid","X-Line SX Prestige","At Dealership",K27T135,2026-12-09,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-4d-sport-utility-5xyplesa2vg079908/
 "Lou Fusz KIA",5XYRKDJFXVG511633,2027,Kia,Sorento,"X-Line SX","At Dealership",K277005,2026-12-09,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-x-line-sx-awd-4d-sport-utility-5xyrkdjfxvg511633/
 "Lou Fusz KIA",KNDNE5K37V6684206,2027,Kia,"Carnival MPV","SX Prestige","In Transit",K27M038,2026-12-09,https://www.kia.fusz.com/inventory/new-2027-kia-carnival-mpv-sx-prestige-fwd-minivan-kndne5k37v6684206/
@@ -352,3 +343,6 @@
 "Lou Fusz KIA",5XYRG4JC3VG505471,2027,Kia,Sorento,LX,"At Dealership",K277006,2026-12-10,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-lx-fwd-4d-sport-utility-5xyrg4jc3vg505471/
 "Lou Fusz KIA",5XYK5CDF6VG503589,2027,Kia,Sportage,SX-Prestige,"At Dealership",K27F038,2026-12-10,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-sx-prestige-awd-4d-sport-utility-5xyk5cdf6vg503589/
 "Lou Fusz KIA",5XYPE5S13VG068703,2027,Kia,Telluride,S,"At Dealership",KD7J045,2026-12-10,https://www.kia.fusz.com/inventory/new-2027-kia-telluride-s-fwd-5dr-sport-utility-5xype5s13vg068703/
+"Lou Fusz KIA",KNDEECD76V7086364,2027,Kia,Seltos,"X-Line SX","At Dealership",K27K082,2026-12-11,https://www.kia.fusz.com/inventory/new-2027-kia-seltos-x-line-sx-awd-4d-sport-utility-kndeecd76v7086364/
+"Lou Fusz KIA",5XYK5CDF5VG504698,2027,Kia,Sportage,SX-Prestige,"At Dealership",K27F039,2026-12-11,https://www.kia.fusz.com/inventory/new-2027-kia-sportage-sx-prestige-awd-4d-sport-utility-5xyk5cdf5vg504698/
+"Lou Fusz KIA",5XYRLDJC1VG507750,2027,Kia,Sorento,S,"At Dealership",K277007,2026-12-11,https://www.kia.fusz.com/inventory/new-2027-kia-sorento-s-awd-4d-sport-utility-5xyrldjc1vg507750/
