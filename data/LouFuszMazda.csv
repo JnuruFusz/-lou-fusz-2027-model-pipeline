@@ -1,104 +1,4 @@
 "Dealership Name",VIN,Year,Make,Model,Trim,"Vehicle Status","Stock Number","Date In stock","VDP URLs"
-"Lou Fusz Mazda",JM3KMEHA8V0274181,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27097,2026-11-20,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha8v0274181/
-"Lou Fusz Mazda",JM1BPBDL2V1923487,2027,Mazda,"Mazda3 Sedan","2.5 S Premium AWD",,M27099,2026-11-23,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-premium-awd-awd-sedan-jm1bpbdl2v1923487/
-"Lou Fusz Mazda",JM1BPBNYXV1923716,2027,Mazda,"Mazda3 Hatchback","2.5 Turbo Premium Plus AWD",,M27100,2026-11-23,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-hatchback-2-5-turbo-premium-plus-awd-awd-hatchback-jm1bpbnyxv1923716/
-"Lou Fusz Mazda",7MMVAAEW6TN203908,2026,Mazda,"CX-50 Hybrid","Premium Plus AWD",,M261069,2026-12-07,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-hybrid-premium-plus-awd-awd-suv-7mmvaaew6tn203908/
-"Lou Fusz Mazda",7MMVABBL2TN647755,2026,Mazda,CX-50,"2.5 S Preferred AWD",,M261071,2026-12-07,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-2-5-s-preferred-awd-awd-suv-7mmvabbl2tn647755/
-"Lou Fusz Mazda",7MMVABBL3TN647733,2026,Mazda,CX-50,"2.5 S Preferred AWD",,M261070,2026-12-07,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-2-5-s-preferred-awd-awd-suv-7mmvabbl3tn647733/
-"Lou Fusz Mazda",JM3KKDHCXV1513466,2027,Mazda,CX-90,"3.3 Turbo S Premium Sport AWD",,M27101,2026-11-23,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-s-premium-sport-awd-awd-suv-jm3kkdhcxv1513466/
-"Lou Fusz Mazda",3MVDMBBL0TM257913,2026,Mazda,CX-30,"2.5 S Select Sport AWD",,,2026-12-14,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-30-2-5-s-select-sport-awd-awd-suv-3mvdmbbl0tm257913/
-"Lou Fusz Mazda",JM3KMBHA7V0275451,2027,Mazda,CX-5,"2.5 S Select AWD",,M27102,2026-11-24,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-select-awd-awd-suv-jm3kmbha7v0275451/
-"Lou Fusz Mazda",JM3KMDHA1V0275487,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27103,2026-11-24,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha1v0275487/
-"Lou Fusz Mazda",7MMVABBL9TN648238,2026,Mazda,CX-50,"2.5 S Preferred AWD",,M261075,2026-12-11,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-2-5-s-preferred-awd-awd-suv-7mmvabbl9tn648238/
-"Lou Fusz Mazda",JM3KMDHA9V0276354,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27104,2026-11-25,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha9v0276354/
-"Lou Fusz Mazda",JM3KKCHD4V1515474,2027,Mazda,CX-90,"3.3 Turbo Premium Sport AWD",,M27105,2026-11-30,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-sport-awd-awd-suv-jm3kkchd4v1515474/
-"Lou Fusz Mazda",JM3KMDHA3V0278553,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27106,2026-11-30,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha3v0278553/
-"Lou Fusz Mazda",7MMVAADW1TN204742,2026,Mazda,"CX-50 Hybrid","Premium AWD",,M261079,2026-12-14,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-hybrid-premium-awd-awd-suv-7mmvaadw1tn204742/
-"Lou Fusz Mazda",7MMVAAEW0TN204780,2026,Mazda,"CX-50 Hybrid","Premium Plus AWD",,M261080,2026-12-01,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-hybrid-premium-plus-awd-awd-suv-7mmvaaew0tn204780/
-"Lou Fusz Mazda",JM3KMAHA8V0279535,2027,Mazda,CX-5,"2.5 S AWD",,M27107,2026-12-01,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-awd-awd-suv-jm3kmaha8v0279535/
-"Lou Fusz Mazda",JM1NDAB70V0711442,2027,Mazda,"MX-5 MIATA",,,M27108,2026-12-01,https://www.mazda.fusz.com/inventory/new-2027-mazda-mx-5-miata-rwd-convertible-jm1ndab70v0711442/
-"Lou Fusz Mazda",JM1NDAC71V0711318,2027,Mazda,"MX-5 MIATA",Club,,M27113,2026-12-01,https://www.mazda.fusz.com/inventory/new-2027-mazda-mx-5-miata-club-rwd-convertible-jm1ndac71v0711318/
-"Lou Fusz Mazda",JM1NDAC73V0710834,2027,Mazda,"MX-5 MIATA",Club,,M27115,2026-12-01,https://www.mazda.fusz.com/inventory/new-2027-mazda-mx-5-miata-club-rwd-convertible-jm1ndac73v0710834/
-"Lou Fusz Mazda",JM1NDAC74V0710874,2027,Mazda,"MX-5 MIATA",Club,,M27114,2026-12-01,https://www.mazda.fusz.com/inventory/new-2027-mazda-mx-5-miata-club-rwd-convertible-jm1ndac74v0710874/
-"Lou Fusz Mazda",JM1NDAC76V0711427,2027,Mazda,"MX-5 MIATA",Club,,M27112,2026-12-01,https://www.mazda.fusz.com/inventory/new-2027-mazda-mx-5-miata-club-rwd-convertible-jm1ndac76v0711427/
-"Lou Fusz Mazda",JM1NDAD70V0710885,2027,Mazda,"MX-5 MIATA","Grand Touring",,M27109,2026-12-01,https://www.mazda.fusz.com/inventory/new-2027-mazda-mx-5-miata-grand-touring-rwd-convertible-jm1ndad70v0710885/
-"Lou Fusz Mazda",JM1NDAD71V0711561,2027,Mazda,"MX-5 MIATA","Grand Touring",,M27110,2026-12-01,https://www.mazda.fusz.com/inventory/new-2027-mazda-mx-5-miata-grand-touring-rwd-convertible-jm1ndad71v0711561/
-"Lou Fusz Mazda",JM1NDAD73V0711593,2027,Mazda,"MX-5 MIATA","Grand Touring",,M27111,2026-12-01,https://www.mazda.fusz.com/inventory/new-2027-mazda-mx-5-miata-grand-touring-rwd-convertible-jm1ndad73v0711593/
-"Lou Fusz Mazda",7MMVABXL6TN649517,2026,Mazda,CX-50,"2.5 S Meridian Edition AWD",,M261081,2026-12-02,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-2-5-s-meridian-edition-awd-awd-suv-7mmvabxl6tn649517/
-"Lou Fusz Mazda",JM3KMEHA2V0280512,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27119,2026-12-02,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha2v0280512/
-"Lou Fusz Mazda",JM3KMEHA2V0280557,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27117,2026-12-02,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha2v0280557/
-"Lou Fusz Mazda",JM3KMEHA9V0280930,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27118,2026-12-02,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha9v0280930/
-"Lou Fusz Mazda",JM3KMAHA8V0280457,2027,Mazda,CX-5,"2.5 S AWD",,M27116,2026-12-02,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-awd-awd-suv-jm3kmaha8v0280457/
-"Lou Fusz Mazda",JM3KKCHD4V1516849,2027,Mazda,CX-90,"3.3 Turbo Premium Sport AWD",,M27121,2026-12-03,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-sport-awd-awd-suv-jm3kkchd4v1516849/
-"Lou Fusz Mazda",JM3KMDHA3V0281579,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27124,2026-12-03,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha3v0281579/
-"Lou Fusz Mazda",JM3KMDHA4V0281087,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27122,2026-12-03,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha4v0281087/
-"Lou Fusz Mazda",JM3KMDHA4V0281364,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27123,2026-12-03,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha4v0281364/
-"Lou Fusz Mazda",JM3KMEHA1V0281375,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27125,2026-12-03,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha1v0281375/
-"Lou Fusz Mazda",JM3KMBHA8V0282425,2027,Mazda,CX-5,"2.5 S Select AWD",,M27126,2026-12-04,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-select-awd-awd-suv-jm3kmbha8v0282425/
-"Lou Fusz Mazda",JM3KMBHA9V0283924,2027,Mazda,CX-5,"2.5 S Select AWD",,M27131,2026-12-08,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-select-awd-awd-suv-jm3kmbha9v0283924/
-"Lou Fusz Mazda",JM1BPACLXV1928495,2027,Mazda,"Mazda3 Sedan","2.5 S Preferred",,M27128,2026-12-08,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-preferred-fwd-sedan-jm1bpaclxv1928495/
-"Lou Fusz Mazda",JM1NDAD76V0712575,2027,Mazda,"MX-5 MIATA","Grand Touring",,M27129,2026-12-08,https://www.mazda.fusz.com/inventory/new-2027-mazda-mx-5-miata-grand-touring-rwd-convertible-jm1ndad76v0712575/
-"Lou Fusz Mazda",JM3KKCHD2V1518146,2027,Mazda,CX-90,"3.3 Turbo Premium Sport AWD",,M27130,2026-12-08,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-sport-awd-awd-suv-jm3kkchd2v1518146/
-"Lou Fusz Mazda",JM1BPAAL4V1928592,2027,Mazda,"Mazda3 Sedan","2.5 S",,M27127,2026-12-08,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-fwd-sedan-jm1bpaal4v1928592/
-"Lou Fusz Mazda",JM3KMDHA2V0283744,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27133,2026-12-08,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha2v0283744/
-"Lou Fusz Mazda",JM3KMDHA4V0283700,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27132,2026-12-08,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha4v0283700/
-"Lou Fusz Mazda",7MMVAABW1VN300098,2027,Mazda,"CX-50 Hybrid",Preferred,,M27149,2026-12-09,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-hybrid-preferred-awd-suv-7mmvaabw1vn300098/
-"Lou Fusz Mazda",7MMVAADW7VN300166,2027,Mazda,"CX-50 Hybrid",Premium,,M27137,2026-12-09,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-hybrid-premium-awd-suv-7mmvaadw7vn300166/
-"Lou Fusz Mazda",7MMVAADWXVN300081,2027,Mazda,"CX-50 Hybrid",Premium,,M27140,2026-12-09,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-hybrid-premium-awd-suv-7mmvaadwxvn300081/
-"Lou Fusz Mazda",7MMVAAXW1VN300160,2027,Mazda,"CX-50 Hybrid",,,M27138,2026-12-09,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-hybrid-awd-suv-7mmvaaxw1vn300160/
-"Lou Fusz Mazda",7MMVABAL8VN750473,2027,Mazda,CX-50,"2.5 S Select AWD",,M27144,2026-12-09,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-2-5-s-select-awd-awd-suv-7mmvabal8vn750473/
-"Lou Fusz Mazda",7MMVABALXVN750085,2027,Mazda,CX-50,"2.5 S Select AWD",,M27143,2026-12-09,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-2-5-s-select-awd-awd-suv-7mmvabalxvn750085/
-"Lou Fusz Mazda",7MMVABBL0VN750241,2027,Mazda,CX-50,"2.5 S Preferred AWD",,M27146,2026-12-09,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-2-5-s-preferred-awd-awd-suv-7mmvabbl0vn750241/
-"Lou Fusz Mazda",JM1BPACL9V1920162,2027,Mazda,"Mazda3 Sedan","2.5 S Preferred",,M27053,2026-11-06,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-preferred-fwd-sedan-jm1bpacl9v1920162/
-"Lou Fusz Mazda",JM3KMCHA3V0259527,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27057,2026-11-06,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha3v0259527/
-"Lou Fusz Mazda",7MMVAADW3TN201597,2026,Mazda,"CX-50 Hybrid","Premium AWD",,M261056,2026-11-19,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-hybrid-premium-awd-awd-suv-7mmvaadw3tn201597/
-"Lou Fusz Mazda",JM3KMCHA5V0259769,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27055,2026-11-06,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha5v0259769/
-"Lou Fusz Mazda",7MMVABBL0TN644076,2026,Mazda,CX-50,"2.5 S Preferred AWD",,M261057,2026-12-03,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-2-5-s-preferred-awd-awd-suv-7mmvabbl0tn644076/
-"Lou Fusz Mazda",JM3KKCHD1V1505923,2027,Mazda,CX-90,"3.3 Turbo Premium Sport AWD",,M27061,2026-11-28,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-sport-awd-awd-suv-jm3kkchd1v1505923/
-"Lou Fusz Mazda",JM3KMCHA7V0260437,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27056,2026-11-06,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha7v0260437/
-"Lou Fusz Mazda",JM3KKCHD2V1507082,2027,Mazda,CX-90,"3.3 Turbo Premium Sport AWD",,M27062,2026-12-07,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-sport-awd-awd-suv-jm3kkchd2v1507082/
-"Lou Fusz Mazda",JM3KKDHC0V1507188,2027,Mazda,CX-90,"3.3 Turbo S Premium Sport AWD",,M27059,2026-12-14,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-s-premium-sport-awd-awd-suv-jm3kkdhc0v1507188/
-"Lou Fusz Mazda",JM3KKDHC0V1507207,2027,Mazda,CX-90,"3.3 Turbo S Premium Sport AWD",,M27060,2026-12-14,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-s-premium-sport-awd-awd-suv-jm3kkdhc0v1507207/
-"Lou Fusz Mazda",JM1BPABL7V1920209,2027,Mazda,"Mazda3 Sedan","2.5 S Select Sport",,M27063,2026-11-09,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-select-sport-fwd-sedan-jm1bpabl7v1920209/
-"Lou Fusz Mazda",JM3KMCHA5V0266902,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27067,2026-11-10,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha5v0266902/
-"Lou Fusz Mazda",JM3KKBHD8V1510059,2027,Mazda,CX-90,"3.3 Turbo Preferred AWD",,M27064,2026-11-10,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-preferred-awd-awd-suv-jm3kkbhd8v1510059/
-"Lou Fusz Mazda",JM3KMDHA9V0266911,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27065,2026-11-10,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha9v0266911/
-"Lou Fusz Mazda",JM3KMEHA3V0267204,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27066,2026-11-10,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha3v0267204/
-"Lou Fusz Mazda",3MVDMBAL7TM254363,2026,Mazda,CX-30,"2.5 S AWD",,,2026-12-14,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-30-2-5-s-awd-awd-suv-3mvdmbal7tm254363/
-"Lou Fusz Mazda",JM3KMEHA7V0268100,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27068,2026-11-11,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha7v0268100/
-"Lou Fusz Mazda",7MMVAAEW4TN195968,2026,Mazda,"CX-50 Hybrid","Premium Plus AWD",,M261060,2026-11-11,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-hybrid-premium-plus-awd-awd-suv-7mmvaaew4tn195968/
-"Lou Fusz Mazda",JM1BPABL0V1921167,2027,Mazda,"Mazda3 Sedan","2.5 S Select Sport",,M27069,2026-11-12,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-select-sport-fwd-sedan-jm1bpabl0v1921167/
-"Lou Fusz Mazda",JM1BPACLXV1921353,2027,Mazda,"Mazda3 Sedan","2.5 S Preferred",,M27070,2026-11-12,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-preferred-fwd-sedan-jm1bpaclxv1921353/
-"Lou Fusz Mazda",JM3KMCHA4V0268706,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27071,2026-11-12,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha4v0268706/
-"Lou Fusz Mazda",JM1BPAAL1V1921437,2027,Mazda,"Mazda3 Sedan","2.5 S",,M27072,2026-11-13,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-fwd-sedan-jm1bpaal1v1921437/
-"Lou Fusz Mazda",7MMVAADW9TN202561,2026,Mazda,"CX-50 Hybrid","Premium AWD",,M261062,2026-11-30,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-hybrid-premium-awd-awd-suv-7mmvaadw9tn202561/
-"Lou Fusz Mazda",JM3KMEHA6V0269383,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27074,2026-11-13,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha6v0269383/
-"Lou Fusz Mazda",JM3KMEHA6V0269643,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27075,2026-11-13,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha6v0269643/
-"Lou Fusz Mazda",JM3KKEHC9V1511522,2027,Mazda,CX-90,"3.3 Turbo S Premium Plus AWD",,M27073,2026-11-13,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-s-premium-plus-awd-awd-suv-jm3kkehc9v1511522/
-"Lou Fusz Mazda",JM3KMCHA1V0270171,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27076,2026-11-16,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha1v0270171/
-"Lou Fusz Mazda",JM3KMBHA0V0268535,2027,Mazda,CX-5,"2.5 S Select AWD",,M27087,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-select-awd-awd-suv-jm3kmbha0v0268535/
-"Lou Fusz Mazda",JM1BPAAL4V1922596,2027,Mazda,"Mazda3 Sedan","2.5 S",,M27081,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-fwd-sedan-jm1bpaal4v1922596/
-"Lou Fusz Mazda",JM3KMBHA6V0268443,2027,Mazda,CX-5,"2.5 S Select AWD",,M27086,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-select-awd-awd-suv-jm3kmbha6v0268443/
-"Lou Fusz Mazda",JM3KMBHAXV0263861,2027,Mazda,CX-5,"2.5 S Select AWD",,M27088,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-select-awd-awd-suv-jm3kmbhaxv0263861/
-"Lou Fusz Mazda",JM3KMCHA1V0264015,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27089,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha1v0264015/
-"Lou Fusz Mazda",JM3KMCHA1V0264175,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27091,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha1v0264175/
-"Lou Fusz Mazda",JM1BPAKLXV1917367,2027,Mazda,"Mazda3 Hatchback","2.5 S Select Sport",,M27080,2026-12-14,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-hatchback-2-5-s-select-sport-fwd-hatchback-jm1bpaklxv1917367/
-"Lou Fusz Mazda",7MMVAADW4TN203259,2026,Mazda,"CX-50 Hybrid","Premium AWD",,M261066,2026-12-07,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-hybrid-premium-awd-awd-suv-7mmvaadw4tn203259/
-"Lou Fusz Mazda",JM3KMCHA3V0263674,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27093,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha3v0263674/
-"Lou Fusz Mazda",JM3KMCHA3V0269250,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27078,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha3v0269250/
-"Lou Fusz Mazda",JM3KMCHA4V0264171,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27090,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha4v0264171/
-"Lou Fusz Mazda",JM3KMCHA4V0266079,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27079,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha4v0266079/
-"Lou Fusz Mazda",7MMVABBL3TN645612,2026,Mazda,CX-50,"2.5 S Preferred AWD",,M261065,2026-11-30,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-2-5-s-preferred-awd-awd-suv-7mmvabbl3tn645612/
-"Lou Fusz Mazda",JM3KMCHA9V0263839,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27092,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha9v0263839/
-"Lou Fusz Mazda",JM3KMDHA8V0271551,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27084,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha8v0271551/
-"Lou Fusz Mazda",JM3KMEHA0V0272487,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27082,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha0v0272487/
-"Lou Fusz Mazda",JM3KKEHD4V1511923,2027,Mazda,CX-90,"3.3 Turbo Premium Plus AWD",,M27077,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-plus-awd-awd-suv-jm3kkehd4v1511923/
-"Lou Fusz Mazda",JM3KMEHA6V0271456,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27085,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha6v0271456/
-"Lou Fusz Mazda",JM3KMEHA7V0272549,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27083,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha7v0272549/
-"Lou Fusz Mazda",JM1BPACL8V1923022,2027,Mazda,"Mazda3 Sedan","2.5 S Preferred",,M27094,2026-11-19,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-preferred-fwd-sedan-jm1bpacl8v1923022/
-"Lou Fusz Mazda",JM3KMCHA7V0273267,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27095,2026-11-19,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha7v0273267/
-"Lou Fusz Mazda",JM3KMDHA1V0273576,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27096,2026-11-20,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha1v0273576/
-"Lou Fusz Mazda",JM3KMEHA3V0274038,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27098,2026-11-20,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha3v0274038/
 "Lou Fusz Mazda",JM3KKEHC7T1382032,2026,Mazda,CX-90,"3.3 Turbo S Premium Plus AWD",,M26258,2026-03-24,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-90-3-3-turbo-s-premium-plus-awd-awd-suv-jm3kkehc7t1382032/
 "Lou Fusz Mazda",JM3KJDHC2T1207362,2026,Mazda,CX-70,"3.3 Turbo S Premium AWD",,M26336,2026-04-01,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-70-3-3-turbo-s-premium-awd-awd-suv-jm3kjdhc2t1207362/
 "Lou Fusz Mazda",JM3KJEHC3T1207358,2026,Mazda,CX-70,"3.3 Turbo S Premium Plus AWD",,M26451,2026-04-03,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-70-3-3-turbo-s-premium-plus-awd-awd-suv-jm3kjehc3t1207358/
@@ -149,7 +49,56 @@
 "Lou Fusz Mazda",JM3KMCHA5T0218328,2026,Mazda,CX-5,"2.5 S Preferred AWD",,M26875,2026-10-06,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha5t0218328/
 "Lou Fusz Mazda",JM3KMCHA9T0217702,2026,Mazda,CX-5,"2.5 S Preferred AWD",,M26874,2026-10-07,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha9t0217702/
 "Lou Fusz Mazda",JM3KMBHA7T0218910,2026,Mazda,CX-5,"2.5 S Select AWD",,M26879,2026-10-02,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-5-2-5-s-select-awd-awd-suv-jm3kmbha7t0218910/
-"Lou Fusz Mazda",JM3KKCHD2V1500780,2027,Mazda,CX-90,"3.3 Turbo Premium Sport AWD",,M27005,2026-11-17,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-sport-awd-awd-suv-jm3kkchd2v1500780/
+"Lou Fusz Mazda",JM3KMCHA3V0259527,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27057,2026-12-15,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha3v0259527/
+"Lou Fusz Mazda",7MMVAADW3TN201597,2026,Mazda,"CX-50 Hybrid","Premium AWD",,M261056,2026-11-19,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-hybrid-premium-awd-awd-suv-7mmvaadw3tn201597/
+"Lou Fusz Mazda",JM3KMCHA5V0259769,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27055,2026-11-06,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha5v0259769/
+"Lou Fusz Mazda",7MMVABBL0TN644076,2026,Mazda,CX-50,"2.5 S Preferred AWD",,M261057,2026-12-03,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-2-5-s-preferred-awd-awd-suv-7mmvabbl0tn644076/
+"Lou Fusz Mazda",JM3KKCHD1V1505923,2027,Mazda,CX-90,"3.3 Turbo Premium Sport AWD",,M27061,2026-11-28,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-sport-awd-awd-suv-jm3kkchd1v1505923/
+"Lou Fusz Mazda",JM3KMCHA7V0260437,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27056,2026-11-06,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha7v0260437/
+"Lou Fusz Mazda",JM3KKCHD2V1507082,2027,Mazda,CX-90,"3.3 Turbo Premium Sport AWD",,M27062,2026-12-07,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-sport-awd-awd-suv-jm3kkchd2v1507082/
+"Lou Fusz Mazda",JM3KKDHC0V1507188,2027,Mazda,CX-90,"3.3 Turbo S Premium Sport AWD",,M27059,2026-12-14,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-s-premium-sport-awd-awd-suv-jm3kkdhc0v1507188/
+"Lou Fusz Mazda",JM3KKDHC0V1507207,2027,Mazda,CX-90,"3.3 Turbo S Premium Sport AWD",,M27060,2026-12-14,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-s-premium-sport-awd-awd-suv-jm3kkdhc0v1507207/
+"Lou Fusz Mazda",JM1BPABL7V1920209,2027,Mazda,"Mazda3 Sedan","2.5 S Select Sport",,M27063,2026-11-09,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-select-sport-fwd-sedan-jm1bpabl7v1920209/
+"Lou Fusz Mazda",JM3KMCHA5V0266902,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27067,2026-11-10,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha5v0266902/
+"Lou Fusz Mazda",JM3KKBHD8V1510059,2027,Mazda,CX-90,"3.3 Turbo Preferred AWD",,M27064,2026-11-10,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-preferred-awd-awd-suv-jm3kkbhd8v1510059/
+"Lou Fusz Mazda",JM3KMDHA9V0266911,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27065,2026-11-10,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha9v0266911/
+"Lou Fusz Mazda",JM3KMEHA3V0267204,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27066,2026-11-10,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha3v0267204/
+"Lou Fusz Mazda",3MVDMBAL7TM254363,2026,Mazda,CX-30,"2.5 S AWD",,,2026-12-15,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-30-2-5-s-awd-awd-suv-3mvdmbal7tm254363/
+"Lou Fusz Mazda",JM3KMEHA7V0268100,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27068,2026-11-11,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha7v0268100/
+"Lou Fusz Mazda",7MMVAAEW4TN195968,2026,Mazda,"CX-50 Hybrid","Premium Plus AWD",,M261060,2026-11-11,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-hybrid-premium-plus-awd-awd-suv-7mmvaaew4tn195968/
+"Lou Fusz Mazda",JM1BPABL0V1921167,2027,Mazda,"Mazda3 Sedan","2.5 S Select Sport",,M27069,2026-11-12,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-select-sport-fwd-sedan-jm1bpabl0v1921167/
+"Lou Fusz Mazda",JM1BPACLXV1921353,2027,Mazda,"Mazda3 Sedan","2.5 S Preferred",,M27070,2026-11-12,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-preferred-fwd-sedan-jm1bpaclxv1921353/
+"Lou Fusz Mazda",JM3KMCHA4V0268706,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27071,2026-11-12,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha4v0268706/
+"Lou Fusz Mazda",JM1BPAAL1V1921437,2027,Mazda,"Mazda3 Sedan","2.5 S",,M27072,2026-11-13,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-fwd-sedan-jm1bpaal1v1921437/
+"Lou Fusz Mazda",7MMVAADW9TN202561,2026,Mazda,"CX-50 Hybrid","Premium AWD",,M261062,2026-11-30,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-hybrid-premium-awd-awd-suv-7mmvaadw9tn202561/
+"Lou Fusz Mazda",JM3KMEHA6V0269383,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27074,2026-11-13,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha6v0269383/
+"Lou Fusz Mazda",JM3KMEHA6V0269643,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27075,2026-11-13,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha6v0269643/
+"Lou Fusz Mazda",JM3KKEHC9V1511522,2027,Mazda,CX-90,"3.3 Turbo S Premium Plus AWD",,M27073,2026-11-13,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-s-premium-plus-awd-awd-suv-jm3kkehc9v1511522/
+"Lou Fusz Mazda",JM3KMCHA1V0270171,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27076,2026-11-16,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha1v0270171/
+"Lou Fusz Mazda",JM3KMBHA0V0268535,2027,Mazda,CX-5,"2.5 S Select AWD",,M27087,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-select-awd-awd-suv-jm3kmbha0v0268535/
+"Lou Fusz Mazda",JM1BPAAL4V1922596,2027,Mazda,"Mazda3 Sedan","2.5 S",,M27081,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-fwd-sedan-jm1bpaal4v1922596/
+"Lou Fusz Mazda",JM3KMBHA6V0268443,2027,Mazda,CX-5,"2.5 S Select AWD",,M27086,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-select-awd-awd-suv-jm3kmbha6v0268443/
+"Lou Fusz Mazda",JM3KMBHAXV0263861,2027,Mazda,CX-5,"2.5 S Select AWD",,M27088,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-select-awd-awd-suv-jm3kmbhaxv0263861/
+"Lou Fusz Mazda",JM3KMCHA1V0264015,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27089,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha1v0264015/
+"Lou Fusz Mazda",JM3KMCHA1V0264175,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27091,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha1v0264175/
+"Lou Fusz Mazda",JM1BPAKLXV1917367,2027,Mazda,"Mazda3 Hatchback","2.5 S Select Sport",,M27080,2026-12-14,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-hatchback-2-5-s-select-sport-fwd-hatchback-jm1bpaklxv1917367/
+"Lou Fusz Mazda",7MMVAADW4TN203259,2026,Mazda,"CX-50 Hybrid","Premium AWD",,M261066,2026-12-07,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-hybrid-premium-awd-awd-suv-7mmvaadw4tn203259/
+"Lou Fusz Mazda",JM3KMCHA3V0263674,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27093,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha3v0263674/
+"Lou Fusz Mazda",JM3KMCHA3V0269250,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27078,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha3v0269250/
+"Lou Fusz Mazda",JM3KMCHA4V0264171,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27090,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha4v0264171/
+"Lou Fusz Mazda",JM3KMCHA4V0266079,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27079,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha4v0266079/
+"Lou Fusz Mazda",7MMVABBL3TN645612,2026,Mazda,CX-50,"2.5 S Preferred AWD",,M261065,2026-11-30,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-2-5-s-preferred-awd-awd-suv-7mmvabbl3tn645612/
+"Lou Fusz Mazda",JM3KMCHA9V0263839,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27092,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha9v0263839/
+"Lou Fusz Mazda",JM3KMDHA8V0271551,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27084,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha8v0271551/
+"Lou Fusz Mazda",JM3KMEHA0V0272487,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27082,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha0v0272487/
+"Lou Fusz Mazda",JM3KKEHD4V1511923,2027,Mazda,CX-90,"3.3 Turbo Premium Plus AWD",,M27077,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-plus-awd-awd-suv-jm3kkehd4v1511923/
+"Lou Fusz Mazda",JM3KMEHA6V0271456,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27085,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha6v0271456/
+"Lou Fusz Mazda",JM3KMEHA7V0272549,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27083,2026-11-18,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha7v0272549/
+"Lou Fusz Mazda",JM1BPACL8V1923022,2027,Mazda,"Mazda3 Sedan","2.5 S Preferred",,M27094,2026-11-19,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-preferred-fwd-sedan-jm1bpacl8v1923022/
+"Lou Fusz Mazda",JM3KMCHA7V0273267,2027,Mazda,CX-5,"2.5 S Preferred AWD",,M27095,2026-11-19,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha7v0273267/
+"Lou Fusz Mazda",JM3KMDHA1V0273576,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27096,2026-11-20,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha1v0273576/
+"Lou Fusz Mazda",JM3KMEHA3V0274038,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27098,2026-11-20,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha3v0274038/
+"Lou Fusz Mazda",JM3KMEHA8V0274181,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27097,2026-11-20,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha8v0274181/
 "Lou Fusz Mazda",JM3KKCHD3V1501565,2027,Mazda,CX-90,"3.3 Turbo Premium Sport AWD",,M27004,2026-11-17,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-sport-awd-awd-suv-jm3kkchd3v1501565/
 "Lou Fusz Mazda",JM3KKCHD3V1505969,2027,Mazda,CX-90,"3.3 Turbo Premium Sport AWD",,M27014,2026-12-02,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-sport-awd-awd-suv-jm3kkchd3v1505969/
 "Lou Fusz Mazda",JM3KKCHD4V1501560,2027,Mazda,CX-90,"3.3 Turbo Premium Sport AWD",,M27011,2026-11-17,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-sport-awd-awd-suv-jm3kkchd4v1501560/
@@ -158,7 +107,7 @@
 "Lou Fusz Mazda",JM3KKCHD9V1504535,2027,Mazda,CX-90,"3.3 Turbo Premium Sport AWD",,M27013,2026-11-24,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-sport-awd-awd-suv-jm3kkchd9v1504535/
 "Lou Fusz Mazda",JM3KKCHDXV1506410,2027,Mazda,CX-90,"3.3 Turbo Premium Sport AWD",,M27003,2026-12-07,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-sport-awd-awd-suv-jm3kkchdxv1506410/
 "Lou Fusz Mazda",JM3KKDHC1V1506728,2027,Mazda,CX-90,"3.3 Turbo S Premium Sport AWD",,M27001,2026-12-14,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-s-premium-sport-awd-awd-suv-jm3kkdhc1v1506728/
-"Lou Fusz Mazda",JM3KKEHC6V1507721,2027,Mazda,CX-90,"3.3 Turbo S Premium Plus AWD",,M27010,2026-10-26,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-s-premium-plus-awd-awd-suv-jm3kkehc6v1507721/
+"Lou Fusz Mazda",JM3KKEHC6V1507721,2027,Mazda,CX-90,"3.3 Turbo S Premium Plus AWD",,M27010,2026-12-15,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-s-premium-plus-awd-awd-suv-jm3kkehc6v1507721/
 "Lou Fusz Mazda",JM3KKEHD0V1502278,2027,Mazda,CX-90,"3.3 Turbo Premium Plus AWD",,M27019,2026-11-17,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-plus-awd-awd-suv-jm3kkehd0v1502278/
 "Lou Fusz Mazda",JM3KKEHD5V1505466,2027,Mazda,CX-90,"3.3 Turbo Premium Plus AWD",,M27006,2026-11-25,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-plus-awd-awd-suv-jm3kkehd5v1505466/
 "Lou Fusz Mazda",JM3KKEHD7V1504125,2027,Mazda,CX-90,"3.3 Turbo Premium Plus AWD",,M27018,2026-12-03,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-plus-awd-awd-suv-jm3kkehd7v1504125/
@@ -199,6 +148,7 @@
 "Lou Fusz Mazda",3MVDMBBL5TM250374,2026,Mazda,CX-30,"2.5 S Select Sport AWD",,M261078,2026-12-11,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-30-2-5-s-select-sport-awd-awd-suv-3mvdmbbl5tm250374/
 "Lou Fusz Mazda",JM1BPACL5V1920059,2027,Mazda,"Mazda3 Sedan","2.5 S Preferred",,M27054,2026-11-06,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-preferred-fwd-sedan-jm1bpacl5v1920059/
 "Lou Fusz Mazda",3MVDMBCL7TM250472,2026,Mazda,CX-30,"2.5 S Preferred AWD",,M261077,2026-12-11,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-30-2-5-s-preferred-awd-awd-suv-3mvdmbcl7tm250472/
+"Lou Fusz Mazda",JM1BPACL9V1920162,2027,Mazda,"Mazda3 Sedan","2.5 S Preferred",,M27053,2026-11-06,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-preferred-fwd-sedan-jm1bpacl9v1920162/
 "Lou Fusz Mazda",JM3KMCHA3T0219445,2026,Mazda,CX-5,"2.5 S Preferred AWD",,M26882,2026-10-07,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha3t0219445/
 "Lou Fusz Mazda",JM3KMCHA7T0219657,2026,Mazda,CX-5,"2.5 S Preferred AWD",,M26881,2026-10-07,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha7t0219657/
 "Lou Fusz Mazda",JM3KMCHA8T0219439,2026,Mazda,CX-5,"2.5 S Preferred AWD",,M26884,2026-10-06,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-5-2-5-s-preferred-awd-awd-suv-jm3kmcha8t0219439/
@@ -207,7 +157,6 @@
 "Lou Fusz Mazda",7MMVABDL3TN625342,2026,Mazda,CX-50,"2.5 S Premium AWD",,M26900,2026-09-03,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-2-5-s-premium-awd-awd-suv-7mmvabdl3tn625342/
 "Lou Fusz Mazda",7MMVABDL6TN625321,2026,Mazda,CX-50,"2.5 S Premium AWD",,M26899,2026-09-03,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-2-5-s-premium-awd-awd-suv-7mmvabdl6tn625321/
 "Lou Fusz Mazda",3MVDMBXL1TM233788,2026,Mazda,CX-30,"2.5 S Aire Edition",,M26979,2026-09-30,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-30-2-5-s-aire-edition-awd-suv-3mvdmbxl1tm233788/
-"Lou Fusz Mazda",3MVDMBBL6TM231347,2026,Mazda,CX-30,"2.5 S Select Sport AWD",,M26948,2026-09-17,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-30-2-5-s-select-sport-awd-awd-suv-3mvdmbbl6tm231347/
 "Lou Fusz Mazda",JM1BPABL2T1903864,2026,Mazda,"Mazda3 Sedan","2.5 S Select Sport",,M26926,2026-10-02,https://www.mazda.fusz.com/inventory/new-2026-mazda-mazda3-sedan-2-5-s-select-sport-fwd-sedan-jm1bpabl2t1903864/
 "Lou Fusz Mazda",JM1BPABLXT1905426,2026,Mazda,"Mazda3 Sedan","2.5 S Select Sport",,M26924,2026-10-06,https://www.mazda.fusz.com/inventory/new-2026-mazda-mazda3-sedan-2-5-s-select-sport-fwd-sedan-jm1bpablxt1905426/
 "Lou Fusz Mazda",JM1BPACL7T1905317,2026,Mazda,"Mazda3 Sedan","2.5 S Preferred",,M26917,2026-10-26,https://www.mazda.fusz.com/inventory/new-2026-mazda-mazda3-sedan-2-5-s-preferred-fwd-sedan-jm1bpacl7t1905317/
@@ -249,6 +198,56 @@
 "Lou Fusz Mazda",JM3KKBHD1V1500859,2027,Mazda,CX-90,"3.3 Turbo Preferred AWD",,M27009,2026-11-17,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-preferred-awd-awd-suv-jm3kkbhd1v1500859/
 "Lou Fusz Mazda",JM3KKBHD3V1501768,2027,Mazda,CX-90,"3.3 Turbo Preferred AWD",,M27007,2026-11-17,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-preferred-awd-awd-suv-jm3kkbhd3v1501768/
 "Lou Fusz Mazda",JM3KKBHD9V1501113,2027,Mazda,CX-90,"3.3 Turbo Preferred AWD",,M27008,2026-11-17,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-preferred-awd-awd-suv-jm3kkbhd9v1501113/
+"Lou Fusz Mazda",JM3KKCHD2V1500780,2027,Mazda,CX-90,"3.3 Turbo Premium Sport AWD",,M27005,2026-11-17,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-sport-awd-awd-suv-jm3kkchd2v1500780/
+"Lou Fusz Mazda",JM1BPBDL2V1923487,2027,Mazda,"Mazda3 Sedan","2.5 S Premium AWD",,M27099,2026-11-23,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-premium-awd-awd-sedan-jm1bpbdl2v1923487/
+"Lou Fusz Mazda",JM1BPBNYXV1923716,2027,Mazda,"Mazda3 Hatchback","2.5 Turbo Premium Plus AWD",,M27100,2026-11-23,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-hatchback-2-5-turbo-premium-plus-awd-awd-hatchback-jm1bpbnyxv1923716/
+"Lou Fusz Mazda",7MMVAAEW6TN203908,2026,Mazda,"CX-50 Hybrid","Premium Plus AWD",,M261069,2026-12-07,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-hybrid-premium-plus-awd-awd-suv-7mmvaaew6tn203908/
+"Lou Fusz Mazda",7MMVABBL2TN647755,2026,Mazda,CX-50,"2.5 S Preferred AWD",,M261071,2026-12-07,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-2-5-s-preferred-awd-awd-suv-7mmvabbl2tn647755/
+"Lou Fusz Mazda",7MMVABBL3TN647733,2026,Mazda,CX-50,"2.5 S Preferred AWD",,M261070,2026-12-07,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-2-5-s-preferred-awd-awd-suv-7mmvabbl3tn647733/
+"Lou Fusz Mazda",JM3KKDHCXV1513466,2027,Mazda,CX-90,"3.3 Turbo S Premium Sport AWD",,M27101,2026-11-23,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-s-premium-sport-awd-awd-suv-jm3kkdhcxv1513466/
+"Lou Fusz Mazda",3MVDMBBL0TM257913,2026,Mazda,CX-30,"2.5 S Select Sport AWD",,,2026-12-15,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-30-2-5-s-select-sport-awd-awd-suv-3mvdmbbl0tm257913/
+"Lou Fusz Mazda",JM3KMBHA7V0275451,2027,Mazda,CX-5,"2.5 S Select AWD",,M27102,2026-11-24,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-select-awd-awd-suv-jm3kmbha7v0275451/
+"Lou Fusz Mazda",JM3KMDHA1V0275487,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27103,2026-11-24,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha1v0275487/
+"Lou Fusz Mazda",7MMVABBL9TN648238,2026,Mazda,CX-50,"2.5 S Preferred AWD",,M261075,2026-12-11,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-2-5-s-preferred-awd-awd-suv-7mmvabbl9tn648238/
+"Lou Fusz Mazda",JM3KMDHA9V0276354,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27104,2026-11-25,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha9v0276354/
+"Lou Fusz Mazda",JM3KKCHD4V1515474,2027,Mazda,CX-90,"3.3 Turbo Premium Sport AWD",,M27105,2026-11-30,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-sport-awd-awd-suv-jm3kkchd4v1515474/
+"Lou Fusz Mazda",JM3KMDHA3V0278553,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27106,2026-11-30,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha3v0278553/
+"Lou Fusz Mazda",7MMVAADW1TN204742,2026,Mazda,"CX-50 Hybrid","Premium AWD",,M261079,2026-12-14,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-hybrid-premium-awd-awd-suv-7mmvaadw1tn204742/
+"Lou Fusz Mazda",7MMVAAEW0TN204780,2026,Mazda,"CX-50 Hybrid","Premium Plus AWD",,M261080,2026-12-01,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-hybrid-premium-plus-awd-awd-suv-7mmvaaew0tn204780/
+"Lou Fusz Mazda",JM3KMAHA8V0279535,2027,Mazda,CX-5,"2.5 S AWD",,M27107,2026-12-01,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-awd-awd-suv-jm3kmaha8v0279535/
+"Lou Fusz Mazda",JM1NDAB70V0711442,2027,Mazda,"MX-5 MIATA",,,M27108,2026-12-01,https://www.mazda.fusz.com/inventory/new-2027-mazda-mx-5-miata-rwd-convertible-jm1ndab70v0711442/
+"Lou Fusz Mazda",JM1NDAC71V0711318,2027,Mazda,"MX-5 MIATA",Club,,M27113,2026-12-01,https://www.mazda.fusz.com/inventory/new-2027-mazda-mx-5-miata-club-rwd-convertible-jm1ndac71v0711318/
+"Lou Fusz Mazda",JM1NDAC73V0710834,2027,Mazda,"MX-5 MIATA",Club,,M27115,2026-12-01,https://www.mazda.fusz.com/inventory/new-2027-mazda-mx-5-miata-club-rwd-convertible-jm1ndac73v0710834/
+"Lou Fusz Mazda",JM1NDAC74V0710874,2027,Mazda,"MX-5 MIATA",Club,,M27114,2026-12-01,https://www.mazda.fusz.com/inventory/new-2027-mazda-mx-5-miata-club-rwd-convertible-jm1ndac74v0710874/
+"Lou Fusz Mazda",JM1NDAC76V0711427,2027,Mazda,"MX-5 MIATA",Club,,M27112,2026-12-01,https://www.mazda.fusz.com/inventory/new-2027-mazda-mx-5-miata-club-rwd-convertible-jm1ndac76v0711427/
+"Lou Fusz Mazda",JM1NDAD70V0710885,2027,Mazda,"MX-5 MIATA","Grand Touring",,M27109,2026-12-01,https://www.mazda.fusz.com/inventory/new-2027-mazda-mx-5-miata-grand-touring-rwd-convertible-jm1ndad70v0710885/
+"Lou Fusz Mazda",JM1NDAD71V0711561,2027,Mazda,"MX-5 MIATA","Grand Touring",,M27110,2026-12-01,https://www.mazda.fusz.com/inventory/new-2027-mazda-mx-5-miata-grand-touring-rwd-convertible-jm1ndad71v0711561/
+"Lou Fusz Mazda",JM1NDAD73V0711593,2027,Mazda,"MX-5 MIATA","Grand Touring",,M27111,2026-12-01,https://www.mazda.fusz.com/inventory/new-2027-mazda-mx-5-miata-grand-touring-rwd-convertible-jm1ndad73v0711593/
+"Lou Fusz Mazda",7MMVABXL6TN649517,2026,Mazda,CX-50,"2.5 S Meridian Edition AWD",,M261081,2026-12-02,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-2-5-s-meridian-edition-awd-awd-suv-7mmvabxl6tn649517/
+"Lou Fusz Mazda",JM3KMEHA2V0280512,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27119,2026-12-02,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha2v0280512/
+"Lou Fusz Mazda",JM3KMEHA2V0280557,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27117,2026-12-02,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha2v0280557/
+"Lou Fusz Mazda",JM3KMEHA9V0280930,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27118,2026-12-02,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha9v0280930/
+"Lou Fusz Mazda",JM3KMAHA8V0280457,2027,Mazda,CX-5,"2.5 S AWD",,M27116,2026-12-02,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-awd-awd-suv-jm3kmaha8v0280457/
+"Lou Fusz Mazda",JM3KKCHD4V1516849,2027,Mazda,CX-90,"3.3 Turbo Premium Sport AWD",,M27121,2026-12-03,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-sport-awd-awd-suv-jm3kkchd4v1516849/
+"Lou Fusz Mazda",JM3KMDHA3V0281579,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27124,2026-12-03,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha3v0281579/
+"Lou Fusz Mazda",JM3KMDHA4V0281087,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27122,2026-12-03,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha4v0281087/
+"Lou Fusz Mazda",JM3KMDHA4V0281364,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27123,2026-12-03,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha4v0281364/
+"Lou Fusz Mazda",JM3KMEHA1V0281375,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27125,2026-12-03,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha1v0281375/
+"Lou Fusz Mazda",JM3KMBHA8V0282425,2027,Mazda,CX-5,"2.5 S Select AWD",,M27126,2026-12-04,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-select-awd-awd-suv-jm3kmbha8v0282425/
+"Lou Fusz Mazda",JM3KMBHA9V0283924,2027,Mazda,CX-5,"2.5 S Select AWD",,M27131,2026-12-08,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-select-awd-awd-suv-jm3kmbha9v0283924/
+"Lou Fusz Mazda",JM1BPACLXV1928495,2027,Mazda,"Mazda3 Sedan","2.5 S Preferred",,M27128,2026-12-08,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-preferred-fwd-sedan-jm1bpaclxv1928495/
+"Lou Fusz Mazda",JM1NDAD76V0712575,2027,Mazda,"MX-5 MIATA","Grand Touring",,M27129,2026-12-08,https://www.mazda.fusz.com/inventory/new-2027-mazda-mx-5-miata-grand-touring-rwd-convertible-jm1ndad76v0712575/
+"Lou Fusz Mazda",JM3KKCHD2V1518146,2027,Mazda,CX-90,"3.3 Turbo Premium Sport AWD",,M27130,2026-12-08,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-premium-sport-awd-awd-suv-jm3kkchd2v1518146/
+"Lou Fusz Mazda",JM1BPAAL4V1928592,2027,Mazda,"Mazda3 Sedan","2.5 S",,M27127,2026-12-08,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-fwd-sedan-jm1bpaal4v1928592/
+"Lou Fusz Mazda",JM3KMDHA2V0283744,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27133,2026-12-08,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha2v0283744/
+"Lou Fusz Mazda",JM3KMDHA4V0283700,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27132,2026-12-08,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha4v0283700/
+"Lou Fusz Mazda",7MMVAABW1VN300098,2027,Mazda,"CX-50 Hybrid",Preferred,,M27149,2026-12-09,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-hybrid-preferred-awd-suv-7mmvaabw1vn300098/
+"Lou Fusz Mazda",7MMVAADW7VN300166,2027,Mazda,"CX-50 Hybrid",Premium,,M27137,2026-12-09,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-hybrid-premium-awd-suv-7mmvaadw7vn300166/
+"Lou Fusz Mazda",7MMVAADWXVN300081,2027,Mazda,"CX-50 Hybrid",Premium,,M27140,2026-12-09,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-hybrid-premium-awd-suv-7mmvaadwxvn300081/
+"Lou Fusz Mazda",7MMVAAXW1VN300160,2027,Mazda,"CX-50 Hybrid",,,M27138,2026-12-09,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-hybrid-awd-suv-7mmvaaxw1vn300160/
+"Lou Fusz Mazda",7MMVABAL8VN750473,2027,Mazda,CX-50,"2.5 S Select AWD",,M27144,2026-12-09,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-2-5-s-select-awd-awd-suv-7mmvabal8vn750473/
+"Lou Fusz Mazda",7MMVABALXVN750085,2027,Mazda,CX-50,"2.5 S Select AWD",,M27143,2026-12-09,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-2-5-s-select-awd-awd-suv-7mmvabalxvn750085/
+"Lou Fusz Mazda",7MMVABBL0VN750241,2027,Mazda,CX-50,"2.5 S Preferred AWD",,M27146,2026-12-09,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-2-5-s-preferred-awd-awd-suv-7mmvabbl0vn750241/
 "Lou Fusz Mazda",7MMVABBL2VN750399,2027,Mazda,CX-50,"2.5 S Preferred AWD",,M27139,2026-12-09,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-2-5-s-preferred-awd-awd-suv-7mmvabbl2vn750399/
 "Lou Fusz Mazda",7MMVABBL4VN750100,2027,Mazda,CX-50,"2.5 S Preferred AWD",,M27148,2026-12-09,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-2-5-s-preferred-awd-awd-suv-7mmvabbl4vn750100/
 "Lou Fusz Mazda",7MMVABBL5VN750431,2027,Mazda,CX-50,"2.5 S Preferred AWD",,M27145,2026-12-09,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-2-5-s-preferred-awd-awd-suv-7mmvabbl5vn750431/
@@ -267,16 +266,23 @@
 "Lou Fusz Mazda",JM3KMDHAXV0285368,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27151,2026-12-10,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdhaxv0285368/
 "Lou Fusz Mazda",JM3KKEHC1V1519288,2027,Mazda,CX-90,"3.3 Turbo S Premium Plus AWD",,M27158,2026-12-11,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-s-premium-plus-awd-awd-suv-jm3kkehc1v1519288/
 "Lou Fusz Mazda",JM3KKEHC6V1519268,2027,Mazda,CX-90,"3.3 Turbo S Premium Plus AWD",,M27157,2026-12-11,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-s-premium-plus-awd-awd-suv-jm3kkehc6v1519268/
-"Lou Fusz Mazda",3MVDMBBL3VM303754,2027,Mazda,CX-30,,,,2026-12-14,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-30-awd-suv-3mvdmbbl3vm303754/
-"Lou Fusz Mazda",3MVDMBXL9VM303699,2027,Mazda,CX-30,,,,2026-12-14,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-30-awd-suv-3mvdmbxl9vm303699/
+"Lou Fusz Mazda",3MVDMBBL3VM303754,2027,Mazda,CX-30,,,,2026-12-15,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-30-awd-suv-3mvdmbbl3vm303754/
+"Lou Fusz Mazda",3MVDMBXL9VM303699,2027,Mazda,CX-30,,,,2026-12-15,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-30-awd-suv-3mvdmbxl9vm303699/
 "Lou Fusz Mazda",7MMVAADW3VN300455,2027,Mazda,"CX-50 Hybrid",Premium,,M27161,2026-12-11,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-hybrid-premium-awd-suv-7mmvaadw3vn300455/
 "Lou Fusz Mazda",7MMVAAEW3VN300485,2027,Mazda,"CX-50 Hybrid","Premium Plus",,M27162,2026-12-11,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-hybrid-premium-plus-awd-suv-7mmvaaew3vn300485/
 "Lou Fusz Mazda",JM3KKEHC0V1519296,2027,Mazda,CX-90,"3.3 Turbo S Premium Plus AWD",,M27159,2026-12-11,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-90-3-3-turbo-s-premium-plus-awd-awd-suv-jm3kkehc0v1519296/
 "Lou Fusz Mazda",JM3KMDHA7V0286865,2027,Mazda,CX-5,"2.5 S Premium AWD",,M27160,2026-12-11,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha7v0286865/
-"Lou Fusz Mazda",3MVDMBCLXVM304169,2027,Mazda,CX-30,,,,2026-12-14,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-30-awd-suv-3mvdmbclxvm304169/
+"Lou Fusz Mazda",3MVDMBCLXVM304169,2027,Mazda,CX-30,,,,2026-12-15,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-30-awd-suv-3mvdmbclxvm304169/
 "Lou Fusz Mazda",JM1BPABL9V1930465,2027,Mazda,"Mazda3 Sedan","2.5 S Select Sport",,M27164,2026-12-14,https://www.mazda.fusz.com/inventory/new-2027-mazda-mazda3-sedan-2-5-s-select-sport-fwd-sedan-jm1bpabl9v1930465/
 "Lou Fusz Mazda",7MMVAADW1VN300597,2027,Mazda,"CX-50 Hybrid",Premium,,M27168,2026-12-14,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-hybrid-premium-awd-suv-7mmvaadw1vn300597/
 "Lou Fusz Mazda",7MMVAAEW6VN300626,2027,Mazda,"CX-50 Hybrid","Premium Plus",,M27169,2026-12-14,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-hybrid-premium-plus-awd-suv-7mmvaaew6vn300626/
-"Lou Fusz Mazda",JM3KMDHA4V0287892,2027,Mazda,CX-5,"2.5 S Premium AWD",,,2026-12-14,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha4v0287892/
+"Lou Fusz Mazda",JM3KMDHA4V0287892,2027,Mazda,CX-5,"2.5 S Premium AWD",,,2026-12-15,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-awd-awd-suv-jm3kmdha4v0287892/
 "Lou Fusz Mazda",JM3KMEHA3V0287887,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27166,2026-12-14,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha3v0287887/
 "Lou Fusz Mazda",JM3KMEHA6V0287897,2027,Mazda,CX-5,"2.5 S Premium Plus AWD",,M27167,2026-12-14,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-5-2-5-s-premium-plus-awd-awd-suv-jm3kmeha6v0287897/
+"Lou Fusz Mazda",7MMVABBL0TN629223,2026,Mazda,CX-50,"2.5 S Preferred",,M261084,2026-12-14,https://www.mazda.fusz.com/inventory/new-2026-mazda-cx-50-2-5-s-preferred-awd-4d-sport-utility-7mmvabbl0tn629223/
+"Lou Fusz Mazda",3MVDMBCL4VM304376,2027,Mazda,CX-30,,,,2026-12-15,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-30-awd-suv-3mvdmbcl4vm304376/
+"Lou Fusz Mazda",3MVDMBCL4VM304510,2027,Mazda,CX-30,,,,2026-12-15,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-30-awd-suv-3mvdmbcl4vm304510/
+"Lou Fusz Mazda",7MMVAADW9VN300752,2027,Mazda,"CX-50 Hybrid",Premium,,M27170,2026-12-15,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-hybrid-premium-awd-suv-7mmvaadw9vn300752/
+"Lou Fusz Mazda",7MMVAAEW0VN300721,2027,Mazda,"CX-50 Hybrid","Premium Plus",,M27171,2026-12-15,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-hybrid-premium-plus-awd-suv-7mmvaaew0vn300721/
+"Lou Fusz Mazda",7MMVAAEW2VN300719,2027,Mazda,"CX-50 Hybrid","Premium Plus",,M27173,2026-12-15,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-hybrid-premium-plus-awd-suv-7mmvaaew2vn300719/
+"Lou Fusz Mazda",7MMVAAEWXVN300774,2027,Mazda,"CX-50 Hybrid","Premium Plus",,M27172,2026-12-15,https://www.mazda.fusz.com/inventory/new-2027-mazda-cx-50-hybrid-premium-plus-awd-suv-7mmvaaewxvn300774/

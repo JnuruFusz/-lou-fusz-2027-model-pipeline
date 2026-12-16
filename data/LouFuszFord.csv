@@ -1,104 +1,4 @@
 "Dealership Name",VIN,Year,Make,Model,Trim,"Vehicle Status","Stock Number","Date In stock","VDP URLs"
-"Lou Fusz Ford",1FTBR1C89VKA49411,2027,Ford,Transit-250,Base,"At Dealership",FF27081,2026-11-19,https://www.loufuszford.com/inventory/new-2027-ford-transit-250-base-rwd-3d-cargo-van-1ftbr1c89vka49411/
-"Lou Fusz Ford",1FTBR1C89VKA50154,2027,Ford,Transit-250,Base,"At Dealership",FF27077,2026-11-19,https://www.loufuszford.com/inventory/new-2027-ford-transit-250-base-rwd-3d-cargo-van-1ftbr1c89vka50154/
-"Lou Fusz Ford",1FTBR1C8XVKA50146,2027,Ford,Transit-250,Base,"At Dealership",FF27078,2026-11-12,https://www.loufuszford.com/inventory/new-2027-ford-transit-250-base-rwd-3d-cargo-van-1ftbr1c8xvka50146/
-"Lou Fusz Ford",1FTBR1C8XVKA50339,2027,Ford,Transit-250,Base,"At Dealership",FF27074,2026-11-17,https://www.loufuszford.com/inventory/new-2027-ford-transit-250-base-rwd-3d-cargo-van-1ftbr1c8xvka50339/
-"Lou Fusz Ford",1FTER4KPXTLE61710,2026,Ford,Ranger,Lariat,"At Dealership",F26877,2026-11-16,https://www.loufuszford.com/inventory/new-2026-ford-ranger-lariat-4wd-4d-crew-cab-1fter4kpxtle61710/
-"Lou Fusz Ford",1FDRF3GN3VEC86361,2027,Ford,F-350SD,XL,"At Dealership",FW27085,2026-11-11,https://www.loufuszford.com/inventory/new-2027-ford-f-350sd-xl-rwd-2d-standard-cabchassis-1fdrf3gn3vec86361/
-"Lou Fusz Ford",1FTBR1C80VKA49720,2027,Ford,Transit-250,Base,"At Dealership",FF27083,2026-12-14,https://www.loufuszford.com/inventory/new-2027-ford-transit-250-base-rwd-3d-cargo-van-1ftbr1c80vka49720/
-"Lou Fusz Ford",1FTBR1C88VKA49898,2027,Ford,Transit-250,Base,"At Dealership",FF27082,2026-12-14,https://www.loufuszford.com/inventory/new-2027-ford-transit-250-base-rwd-3d-cargo-van-1ftbr1c88vka49898/
-"Lou Fusz Ford",1FTFW3L50VFA00943,2027,Ford,F-150,XLT,"At Dealership",F27087,2026-12-03,https://www.loufuszford.com/inventory/new-2027-ford-f-150-xlt-4wd-4d-supercrew-1ftfw3l50vfa00943/
-"Lou Fusz Ford",1FTFW5L50VFA13851,2027,Ford,F-150,Lariat,"In Transit",F27086,2026-10-23,https://www.loufuszford.com/inventory/new-2027-ford-f-150-lariat-4wd-4d-supercrew-1ftfw5l50vfa13851/
-"Lou Fusz Ford",3FMCR9BN8TRF54788,2026,Ford,"Bronco Sport","Big Bend","At Dealership",F26879,2026-11-18,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-big-bend-4wd-4d-sport-utility-3fmcr9bn8trf54788/
-"Lou Fusz Ford",3FMCR9GN1TRF47075,2026,Ford,"Bronco Sport",Heritage,"At Dealership",F26880,2026-11-24,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-heritage-4wd-4d-sport-utility-3fmcr9gn1trf47075/
-"Lou Fusz Ford",3FTTW8A31TRB81441,2026,Ford,Maverick,XL,"At Dealership",F26881,2026-11-24,https://www.loufuszford.com/inventory/new-2026-ford-maverick-xl-fwd-4d-crew-cab-3fttw8a31trb81441/
-"Lou Fusz Ford",1FDRF3GN1VEC86357,2027,Ford,F-350SD,XL,"At Dealership",FW27089,2026-11-12,https://www.loufuszford.com/inventory/new-2027-ford-f-350sd-xl-rwd-2d-standard-cabchassis-1fdrf3gn1vec86357/
-"Lou Fusz Ford",1FDRF3GN2VEC86366,2027,Ford,F-350SD,XL,"At Dealership",FW27088,2026-11-16,https://www.loufuszford.com/inventory/new-2027-ford-f-350sd-xl-rwd-2d-standard-cabchassis-1fdrf3gn2vec86366/
-"Lou Fusz Ford",1FAGP8UHXT5108695,2026,Ford,Mustang,"EcoBoost Premium","At Dealership",F26437,2026-04-15,https://www.loufuszford.com/inventory/new-2026-ford-mustang-ecoboost-premium-rwd-2d-convertible-1fagp8uhxt5108695/
-"Lou Fusz Ford",1FTFW3L5XTKF73613,2026,Ford,F-150,XLT,"At Dealership",FF26885,2026-11-12,https://www.loufuszford.com/inventory/new-2026-ford-f-150-xlt-4wd-4d-supercrew-1ftfw3l5xtkf73613/
-"Lou Fusz Ford",3FMCR9CN8TRF44289,2026,Ford,"Bronco Sport","Outer Banks","At Dealership",F26884,2026-11-18,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-outer-banks-4wd-4d-sport-utility-3fmcr9cn8trf44289/
-"Lou Fusz Ford",1FMJK1P80VEA38186,2027,Ford,"Expedition Max","King Ranch","At Dealership",F27090,2026-11-12,https://www.loufuszford.com/inventory/new-2027-ford-expedition-max-king-ranch-4wd-4d-sport-utility-1fmjk1p80vea38186/
-"Lou Fusz Ford",3FTTW8J31TRB41201,2026,Ford,Maverick,XLT,"At Dealership",F26886,2026-10-27,https://www.loufuszford.com/inventory/new-2026-ford-maverick-xlt-awd-4d-crew-cab-3fttw8j31trb41201/
-"Lou Fusz Ford",1FT8W3DM1VEC98083,2027,Ford,F-350SD,Lariat,"At Dealership",F27093,2026-11-16,https://www.loufuszford.com/inventory/new-2027-ford-f-350sd-lariat-4wd-4d-crew-cab-1ft8w3dm1vec98083/
-"Lou Fusz Ford",1FTBF2BN6VED05962,2027,Ford,F-250SD,XLT,"At Dealership",F27092,2026-11-17,https://www.loufuszford.com/inventory/new-2027-ford-f-250sd-xlt-4wd-2d-standard-cab-1ftbf2bn6ved05962/
-"Lou Fusz Ford",1FTFW3L81VFA32021,2027,Ford,F-150,XLT,"At Dealership",F27091,2026-11-30,https://www.loufuszford.com/inventory/new-2027-ford-f-150-xlt-4wd-4d-supercrew-1ftfw3l81vfa32021/
-"Lou Fusz Ford",1FT8W3BM4VED10732,2027,Ford,F-350SD,,"At Dealership",F27094,2026-10-29,https://www.loufuszford.com/inventory/new-2027-ford-f-350sd-4wd-4d-crew-cab-1ft8w3bm4ved10732/
-"Lou Fusz Ford",1FTBR1C84VKA50000,2027,Ford,Transit-250,Base,"At Dealership",FF27080,2026-11-20,https://www.loufuszford.com/inventory/new-2027-ford-transit-250-base-rwd-3d-cargo-van-1ftbr1c84vka50000/
-"Lou Fusz Ford",1FTFW3L54VFA13937,2027,Ford,F-150,XLT,"In Transit",F27096,2026-11-02,https://www.loufuszford.com/inventory/new-2027-ford-f-150-xlt-4wd-4d-supercrew-1ftfw3l54vfa13937/
-"Lou Fusz Ford",1FTFW7L81VFA27215,2027,Ford,F-150,Platinum,"At Dealership",F27095,2026-11-02,https://www.loufuszford.com/inventory/new-2027-ford-f-150-platinum-4wd-4d-supercrew-1ftfw7l81vfa27215/
-"Lou Fusz Ford",1FT7W2BM8VED14806,2027,Ford,F-250SD,XLT,"At Dealership",F27112,2026-11-23,https://www.loufuszford.com/inventory/new-2027-ford-f-250sd-xlt-4wd-4d-crew-cab-1ft7w2bm8ved14806/
-"Lou Fusz Ford",1FMJK1MG1VEA38421,2027,Ford,"Expedition Max",Platinum,"At Dealership",F27110,2026-11-23,https://www.loufuszford.com/inventory/new-2027-ford-expedition-max-platinum-4wd-4d-sport-utility-1fmjk1mg1vea38421/
-"Lou Fusz Ford",1FMJU1MG3VEA38396,2027,Ford,Expedition,Platinum,"At Dealership",F27109,2026-11-23,https://www.loufuszford.com/inventory/new-2027-ford-expedition-platinum-4wd-4d-sport-utility-1fmju1mg3vea38396/
-"Lou Fusz Ford",1FTFW5L88VFA50415,2027,Ford,F-150,Lariat,"In Transit",F27113,2026-11-10,https://www.loufuszford.com/inventory/new-2027-ford-f-150-lariat-4wd-4d-supercrew-1ftfw5l88vfa50415/
-"Lou Fusz Ford",1FTRF3BN0VED08456,2027,Ford,F-350SD,XLT,"In Transit",F27111,2026-11-10,https://www.loufuszford.com/inventory/new-2027-ford-f-350sd-xlt-4wd-2d-standard-cab-1ftrf3bn0ved08456/
-"Lou Fusz Ford",1FTFW3L85VFA15903,2027,Ford,F-150,XLT,"At Dealership",F27097,2026-12-09,https://www.loufuszford.com/inventory/new-2027-ford-f-150-xlt-4wd-4d-supercrew-1ftfw3l85vfa15903/
-"Lou Fusz Ford",1FTFW5L85VFA50050,2027,Ford,F-150,Lariat,"In Transit",F27099,2026-11-03,https://www.loufuszford.com/inventory/new-2027-ford-f-150-lariat-4wd-4d-supercrew-1ftfw5l85vfa50050/
-"Lou Fusz Ford",1FTFW5L89VFA50603,2027,Ford,F-150,Lariat,"In Transit",F27100,2026-11-03,https://www.loufuszford.com/inventory/new-2027-ford-f-150-lariat-4wd-4d-supercrew-1ftfw5l89vfa50603/
-"Lou Fusz Ford",1FT8W2BM0VEC95981,2027,Ford,F-250SD,"King Ranch","At Dealership",F27103,2026-11-03,https://www.loufuszford.com/inventory/new-2027-ford-f-250sd-king-ranch-4wd-4d-crew-cab-1ft8w2bm0vec95981/
-"Lou Fusz Ford",1FTBF2BN4VED13767,2027,Ford,F-250SD,XL,"At Dealership",FF27101,2026-11-03,https://www.loufuszford.com/inventory/new-2027-ford-f-250sd-xl-4wd-2d-standard-cab-1ftbf2bn4ved13767/
-"Lou Fusz Ford",1FTBF2BN7VED13746,2027,Ford,F-250SD,XL,"At Dealership",FF27104,2026-12-11,https://www.loufuszford.com/inventory/new-2027-ford-f-250sd-xl-4wd-2d-standard-cab-1ftbf2bn7ved13746/
-"Lou Fusz Ford",1FTRF3BN4VED07035,2027,Ford,F-350SD,XL,"At Dealership",FF27105,2026-11-06,https://www.loufuszford.com/inventory/new-2027-ford-f-350sd-xl-4wd-2d-standard-cab-1ftrf3bn4ved07035/
-"Lou Fusz Ford",1FTFW3L82VFA49829,2027,Ford,F-150,XLT,"At Dealership",F27107,2026-12-03,https://www.loufuszford.com/inventory/new-2027-ford-f-150-xlt-4wd-4d-supercrew-1ftfw3l82vfa49829/
-"Lou Fusz Ford",3FTTW8M37VRA06688,2027,Ford,Maverick,Lariat,"In Transit",F27106,2026-12-09,https://www.loufuszford.com/inventory/new-2027-ford-maverick-lariat-fwd-4d-crew-cab-3fttw8m37vra06688/
-"Lou Fusz Ford",1FMDE8BH0TLB90448,2026,Ford,Bronco,"Outer Banks","At Dealership",F26892,2026-12-08,https://www.loufuszford.com/inventory/new-2026-ford-bronco-outer-banks-4wd-4d-sport-utility-1fmde8bh0tlb90448/
-"Lou Fusz Ford",3FTCW8PA3VRA27077,2027,Ford,Maverick,"Lobo High","In Transit",F27118,2026-11-11,https://www.loufuszford.com/inventory/new-2027-ford-maverick-lobo-high-awd-4d-crew-cab-3ftcw8pa3vra27077/
-"Lou Fusz Ford",1FMDE8BH8TLB91704,2026,Ford,Bronco,"Outer Banks","In Transit",F26895,2026-12-14,https://www.loufuszford.com/inventory/new-2026-ford-bronco-outer-banks-4wd-4d-sport-utility-1fmde8bh8tlb91704/
-"Lou Fusz Ford",1FMEE4DP0TLB89771,2026,Ford,Bronco,"Heritage Edition","At Dealership",F26891,2026-12-08,https://www.loufuszford.com/inventory/new-2026-ford-bronco-heritage-edition-4wd-4d-sport-utility-1fmee4dp0tlb89771/
-"Lou Fusz Ford",1FMEE4DP9TLB90630,2026,Ford,Bronco,"Heritage Edition","At Dealership",F26893,2026-12-08,https://www.loufuszford.com/inventory/new-2026-ford-bronco-heritage-edition-4wd-4d-sport-utility-1fmee4dp9tlb90630/
-"Lou Fusz Ford",1FMEE8BHXTLB91689,2026,Ford,Bronco,"Outer Banks","At Dealership",F26894,2026-12-08,https://www.loufuszford.com/inventory/new-2026-ford-bronco-outer-banks-4wd-4d-sport-utility-1fmee8bhxtlb91689/
-"Lou Fusz Ford",1FMEE9BP6TLB88883,2026,Ford,Bronco,Badlands,"At Dealership",F26890,2026-12-08,https://www.loufuszford.com/inventory/new-2026-ford-bronco-badlands-4wd-4d-sport-utility-1fmee9bp6tlb88883/
-"Lou Fusz Ford",1FT7X2BN1VED13468,2027,Ford,F-250SD,XL,"At Dealership",FF27116,2026-11-30,https://www.loufuszford.com/inventory/new-2027-ford-f-250sd-xl-4wd-4d-extended-cab-1ft7x2bn1ved13468/
-"Lou Fusz Ford",1FTRF3BNXVED08786,2027,Ford,F-350SD,XL,"At Dealership",FF27114,2026-11-11,https://www.loufuszford.com/inventory/new-2027-ford-f-350sd-xl-4wd-2d-standard-cab-1ftrf3bnxved08786/
-"Lou Fusz Ford",1FMCU9GN5SUB04787,2025,Ford,Escape,Active,"At Dealership",F25375,2025-04-18,https://www.loufuszford.com/inventory/new-2025-ford-escape-active-awd-4d-sport-utility-1fmcu9gn5sub04787/
-"Lou Fusz Ford",1FMWK8JC0TGA51727,2026,Ford,Explorer,Tremor,"At Dealership",F26180,2025-11-25,https://www.loufuszford.com/inventory/new-2026-ford-explorer-tremor-4wd-4d-sport-utility-1fmwk8jc0tga51727/
-"Lou Fusz Ford",1FMWK8GC4TGA70272,2026,Ford,Explorer,ST,"At Dealership",F26216,2025-12-17,https://www.loufuszford.com/inventory/new-2026-ford-explorer-st-4wd-4d-sport-utility-1fmwk8gc4tga70272/
-"Lou Fusz Ford",1FM5K8AB9TGA63300,2026,Ford,"Utility Police Interceptor",Base,"At Dealership",FF26223,2026-01-07,https://www.loufuszford.com/inventory/new-2026-ford-utility-police-interceptor-base-awd-4d-sport-utility-1fm5k8ab9tga63300/
-"Lou Fusz Ford",1FDUF4HN9TDA09571,2026,Ford,F-450SD,XL,"At Dealership",FF26255,2026-02-17,https://www.loufuszford.com/inventory/new-2026-ford-f-450sd-xl-4wd-2d-standard-cab-1fduf4hn9tda09571/
-"Lou Fusz Ford",1FDUF4HN9TDA09991,2026,Ford,F-450SD,XL,"At Dealership",FF26256,2026-02-14,https://www.loufuszford.com/inventory/new-2026-ford-f-450sd-xl-4wd-2d-standard-cab-1fduf4hn9tda09991/
-"Lou Fusz Ford",1FA6P8TH9T5116767,2026,Ford,Mustang,"EcoBoost Premium","At Dealership",F26266,2026-02-19,https://www.loufuszford.com/inventory/new-2026-ford-mustang-ecoboost-premium-rwd-2d-coupe-1fa6p8th9t5116767/
-"Lou Fusz Ford",3FMCR9CN4TRE26188,2026,Ford,"Bronco Sport","Outer Banks","At Dealership",F26309,2026-03-13,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-outer-banks-4wd-4d-sport-utility-3fmcr9cn4tre26188/
-"Lou Fusz Ford",1FMEE9BP9TLA65563,2026,Ford,Bronco,Badlands,"At Dealership",F26344,2026-03-18,https://www.loufuszford.com/inventory/new-2026-ford-bronco-badlands-4wd-4d-sport-utility-1fmee9bp9tla65563/
-"Lou Fusz Ford",1FMJU1MG2TEA16872,2026,Ford,Expedition,Platinum,"At Dealership",F26360,2026-03-30,https://www.loufuszford.com/inventory/new-2026-ford-expedition-platinum-4wd-4d-sport-utility-1fmju1mg2tea16872/
-"Lou Fusz Ford",1FMUK8DH2TGB00005,2026,Ford,Explorer,Active,"At Dealership",F26369,2026-03-19,https://www.loufuszford.com/inventory/new-2026-ford-explorer-active-4wd-4d-sport-utility-1fmuk8dh2tgb00005/
-"Lou Fusz Ford",3FMCR9BN8TRE34831,2026,Ford,"Bronco Sport","Big Bend","At Dealership",F26385,2026-04-28,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-big-bend-4wd-4d-sport-utility-3fmcr9bn8tre34831/
-"Lou Fusz Ford",3FMCR9CN4TRE43380,2026,Ford,"Bronco Sport","Outer Banks","At Dealership",F26401,2026-04-28,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-outer-banks-4wd-4d-sport-utility-3fmcr9cn4tre43380/
-"Lou Fusz Ford",1FMEE9BP5TLA80383,2026,Ford,Bronco,Badlands,"At Dealership",F26404,2026-10-26,https://www.loufuszford.com/inventory/new-2026-ford-bronco-badlands-4wd-4d-sport-utility-1fmee9bp5tla80383/
-"Lou Fusz Ford",1FMWK8GC1TGB40925,2026,Ford,Explorer,ST,"At Dealership",F26410,2026-03-23,https://www.loufuszford.com/inventory/new-2026-ford-explorer-st-4wd-4d-sport-utility-1fmwk8gc1tgb40925/
-"Lou Fusz Ford",1FMUK8KHXTGB33630,2026,Ford,Explorer,ST-Line,"At Dealership",F26412,2026-04-07,https://www.loufuszford.com/inventory/new-2026-ford-explorer-st-line-4wd-4d-sport-utility-1fmuk8khxtgb33630/
-"Lou Fusz Ford",3FMTK3SU1TMA03219,2026,Ford,"Mustang Mach-E",Premium,"At Dealership",F26423,2026-04-02,https://www.loufuszford.com/inventory/new-2026-ford-mustang-mach-e-premium-awd-4d-sport-utility-3fmtk3su1tma03219/
-"Lou Fusz Ford",1FMDE7BH0TLA84768,2026,Ford,Bronco,"Big Bend","At Dealership",F26435,2026-05-22,https://www.loufuszford.com/inventory/new-2026-ford-bronco-big-bend-4wd-4d-sport-utility-1fmde7bh0tla84768/
-"Lou Fusz Ford",3FMCR9BN4TRE48483,2026,Ford,"Bronco Sport","Big Bend","At Dealership",F26458,2026-05-26,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-big-bend-4wd-4d-sport-utility-3fmcr9bn4tre48483/
-"Lou Fusz Ford",3FMCR9GN0TRE48831,2026,Ford,"Bronco Sport",Heritage,"At Dealership",F26450,2026-05-12,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-heritage-4wd-4d-sport-utility-3fmcr9gn0tre48831/
-"Lou Fusz Ford",3FTTW8NA8TRA77294,2026,Ford,Maverick,Tremor,"At Dealership",F26451,2026-05-12,https://www.loufuszford.com/inventory/new-2026-ford-maverick-tremor-awd-4d-crew-cab-3fttw8na8tra77294/
-"Lou Fusz Ford",3FMCR9BN4TRE48760,2026,Ford,"Bronco Sport","Big Bend","At Dealership",F26465,2026-05-21,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-big-bend-4wd-4d-sport-utility-3fmcr9bn4tre48760/
-"Lou Fusz Ford",3FMCR9BN9TRE48737,2026,Ford,"Bronco Sport","Big Bend","At Dealership",F26464,2026-05-21,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-big-bend-4wd-4d-sport-utility-3fmcr9bn9tre48737/
-"Lou Fusz Ford",1FMEE7BH3TLA98832,2026,Ford,Bronco,"Big Bend","At Dealership",F26483,2026-05-26,https://www.loufuszford.com/inventory/new-2026-ford-bronco-big-bend-4wd-4d-sport-utility-1fmee7bh3tla98832/
-"Lou Fusz Ford",1FMWK8JC5TGB83172,2026,Ford,Explorer,Tremor,"At Dealership",F26494,2026-05-19,https://www.loufuszford.com/inventory/new-2026-ford-explorer-tremor-4wd-4d-sport-utility-1fmwk8jc5tgb83172/
-"Lou Fusz Ford",1FMUK8HH3TGB96902,2026,Ford,Explorer,Platinum,"At Dealership",F26505,2026-05-19,https://www.loufuszford.com/inventory/new-2026-ford-explorer-platinum-4wd-4d-sport-utility-1fmuk8hh3tgb96902/
-"Lou Fusz Ford",3FMCR9BN9TRE79325,2026,Ford,"Bronco Sport","Big Bend","At Dealership",F26522,2026-06-15,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-big-bend-4wd-4d-sport-utility-3fmcr9bn9tre79325/
-"Lou Fusz Ford",1FMEE0RR8TLB05554,2026,Ford,Bronco,Raptor,"At Dealership",F26530,2026-06-10,https://www.loufuszford.com/inventory/new-2026-ford-bronco-raptor-4wd-4d-sport-utility-1fmee0rr8tlb05554/
-"Lou Fusz Ford",1FMEE9BP8TLB25736,2026,Ford,Bronco,Badlands,"At Dealership",F26549,2026-06-11,https://www.loufuszford.com/inventory/new-2026-ford-bronco-badlands-4wd-4d-sport-utility-1fmee9bp8tlb25736/
-"Lou Fusz Ford",1FMDE6BH9TLB15509,2026,Ford,Bronco,Base,"At Dealership",F26565,2026-06-15,https://www.loufuszford.com/inventory/new-2026-ford-bronco-base-4wd-4d-sport-utility-1fmde6bh9tlb15509/
-"Lou Fusz Ford",3FMCR9DA3TRE68556,2026,Ford,"Bronco Sport",Badlands,"At Dealership",F26566,2026-06-22,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-badlands-4wd-4d-sport-utility-3fmcr9da3tre68556/
-"Lou Fusz Ford",3FMCR9DA9TRE71428,2026,Ford,"Bronco Sport",Badlands,"At Dealership",F26571,2026-06-24,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-badlands-4wd-4d-sport-utility-3fmcr9da9tre71428/
-"Lou Fusz Ford",1FDUF5HN3TDA21382,2026,Ford,F-550SD,XL,"At Dealership",FF26570,2026-06-23,https://www.loufuszford.com/inventory/new-2026-ford-f-550sd-xl-4wd-2d-standard-cab-1fduf5hn3tda21382/
-"Lou Fusz Ford",1FDUF5HT1TDA21623,2026,Ford,F-550SD,XL,"At Dealership",FF26577,2026-06-30,https://www.loufuszford.com/inventory/new-2026-ford-f-550sd-xl-4wd-2d-standard-cab-1fduf5ht1tda21623/
-"Lou Fusz Ford",3FMCR9BNXTRE76837,2026,Ford,"Bronco Sport","Big Bend","At Dealership",F26578,2026-06-24,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-big-bend-4wd-4d-sport-utility-3fmcr9bnxtre76837/
-"Lou Fusz Ford",1FMDE6BH2TLB16405,2026,Ford,Bronco,Base,"At Dealership",F26587,2026-07-24,https://www.loufuszford.com/inventory/new-2026-ford-bronco-base-4wd-4d-sport-utility-1fmde6bh2tlb16405/
-"Lou Fusz Ford",1FT8W2BT5TEF04152,2026,Ford,F-250SD,Lariat,"At Dealership",F26595,2026-06-26,https://www.loufuszford.com/inventory/new-2026-ford-f-250sd-lariat-4wd-4d-crew-cab-1ft8w2bt5tef04152/
-"Lou Fusz Ford",1FMEE9BP8TLB25087,2026,Ford,Bronco,Badlands,"At Dealership",F26590,2026-06-24,https://www.loufuszford.com/inventory/new-2026-ford-bronco-badlands-4wd-4d-sport-utility-1fmee9bp8tlb25087/
-"Lou Fusz Ford",1FMEE9BP3TLB18256,2026,Ford,Bronco,Badlands,"At Dealership",F26591,2026-06-24,https://www.loufuszford.com/inventory/new-2026-ford-bronco-badlands-4wd-4d-sport-utility-1fmee9bp3tlb18256/
-"Lou Fusz Ford",1FMUK8HH8TGC13306,2026,Ford,Explorer,Platinum,"At Dealership",F26599,2026-10-05,https://www.loufuszford.com/inventory/new-2026-ford-explorer-platinum-4wd-4d-sport-utility-1fmuk8hh8tgc13306/
-"Lou Fusz Ford",1FT8W3BMXTEF11788,2026,Ford,F-350SD,XL,"At Dealership",F26600,2026-07-02,https://www.loufuszford.com/inventory/new-2026-ford-f-350sd-xl-4wd-4d-crew-cab-1ft8w3bmxtef11788/
-"Lou Fusz Ford",1FMEE9BP1TLB19938,2026,Ford,Bronco,Badlands,"At Dealership",F26606,2026-07-23,https://www.loufuszford.com/inventory/new-2026-ford-bronco-badlands-4wd-4d-sport-utility-1fmee9bp1tlb19938/
-"Lou Fusz Ford",1FMUK8HH1TGC17830,2026,Ford,Explorer,Platinum,"At Dealership",F26628,2026-08-25,https://www.loufuszford.com/inventory/new-2026-ford-explorer-platinum-4wd-4d-sport-utility-1fmuk8hh1tgc17830/
-"Lou Fusz Ford",1FTFW7L88TFB51592,2026,Ford,F-150,Platinum,"At Dealership",F26635,2026-07-14,https://www.loufuszford.com/inventory/new-2026-ford-f-150-platinum-4wd-4d-supercrew-1ftfw7l88tfb51592/
-"Lou Fusz Ford",1FMDE6AH8TLB25563,2026,Ford,Bronco,Base,"At Dealership",F26645,2026-07-10,https://www.loufuszford.com/inventory/new-2026-ford-bronco-base-4wd-2d-sport-utility-1fmde6ah8tlb25563/
-"Lou Fusz Ford",3FMTK4SX8TMA17084,2026,Ford,"Mustang Mach-E",GT,"At Dealership",F26661,2026-08-31,https://www.loufuszford.com/inventory/new-2026-ford-mustang-mach-e-gt-awd-4d-sport-utility-3fmtk4sx8tma17084/
-"Lou Fusz Ford",1FTEW2L57TFA36566,2026,Ford,F-150,STX,"At Dealership",F26662,2026-07-06,https://www.loufuszford.com/inventory/new-2026-ford-f-150-stx-4wd-4d-supercrew-1ftew2l57tfa36566/
-"Lou Fusz Ford",3FMTK4SX1TMA18822,2026,Ford,"Mustang Mach-E",GT,"At Dealership",F26667,2026-08-14,https://www.loufuszford.com/inventory/new-2026-ford-mustang-mach-e-gt-awd-4d-sport-utility-3fmtk4sx1tma18822/
-"Lou Fusz Ford",3FMTK4SXXTMA18866,2026,Ford,"Mustang Mach-E",GT,"At Dealership",F26666,2026-08-14,https://www.loufuszford.com/inventory/new-2026-ford-mustang-mach-e-gt-awd-4d-sport-utility-3fmtk4sxxtma18866/
-"Lou Fusz Ford",1FMWK8JC0TGC43939,2026,Ford,Explorer,Tremor,"At Dealership",F26692,2026-10-16,https://www.loufuszford.com/inventory/new-2026-ford-explorer-tremor-4wd-4d-sport-utility-1fmwk8jc0tgc43939/
 "Lou Fusz Ford",3FMCR9CN5TRF15364,2026,Ford,"Bronco Sport","Outer Banks","At Dealership",F26690,2026-08-27,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-outer-banks-4wd-4d-sport-utility-3fmcr9cn5trf15364/
 "Lou Fusz Ford",3FMCR9BN1TRF17226,2026,Ford,"Bronco Sport","Big Bend","At Dealership",F26693,2026-08-27,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-big-bend-4wd-4d-sport-utility-3fmcr9bn1trf17226/
 "Lou Fusz Ford",3FMCR9BN6TRF10675,2026,Ford,"Bronco Sport","Big Bend","At Dealership",F26697,2026-09-30,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-big-bend-4wd-4d-sport-utility-3fmcr9bn6trf10675/
@@ -149,7 +49,6 @@
 "Lou Fusz Ford",1FTFW7L88TFC49666,2026,Ford,F-150,Platinum,"At Dealership",F26809,2026-11-02,https://www.loufuszford.com/inventory/new-2026-ford-f-150-platinum-4wd-4d-supercrew-1ftfw7l88tfc49666/
 "Lou Fusz Ford",1FTER4PH8TLE52036,2026,Ford,Ranger,XL,"At Dealership",F26813,2026-10-29,https://www.loufuszford.com/inventory/new-2026-ford-ranger-xl-4wd-4d-crew-cab-1fter4ph8tle52036/
 "Lou Fusz Ford",1FA6P8TH2T5134334,2026,Ford,Mustang,EcoBoost,"At Dealership",F26812,2026-11-02,https://www.loufuszford.com/inventory/new-2026-ford-mustang-ecoboost-rwd-2d-coupe-1fa6p8th2t5134334/
-"Lou Fusz Ford",1FM5K8AB5VGA90982,2027,Ford,"Utility Police Interceptor",Base,"At Dealership",FF27117,2026-11-11,https://www.loufuszford.com/inventory/new-2027-ford-utility-police-interceptor-base-awd-4d-sport-utility-1fm5k8ab5vga90982/
 "Lou Fusz Ford",1FA6P8CF1T5417645,2026,Ford,Mustang,"GT Premium","In Transit",F26896,2026-11-11,https://www.loufuszford.com/inventory/new-2026-ford-mustang-gt-premium-rwd-2d-coupe-1fa6p8cf1t5417645/
 "Lou Fusz Ford",1FMDE7BH4TLB84615,2026,Ford,Bronco,"Big Bend","At Dealership",F26897,2026-12-08,https://www.loufuszford.com/inventory/new-2026-ford-bronco-big-bend-4wd-4d-sport-utility-1fmde7bh4tlb84615/
 "Lou Fusz Ford",1FMDE8BH2TLB90290,2026,Ford,Bronco,"Outer Banks","At Dealership",F26898,2026-12-11,https://www.loufuszford.com/inventory/new-2026-ford-bronco-outer-banks-4wd-4d-sport-utility-1fmde8bh2tlb90290/
@@ -175,7 +74,7 @@
 "Lou Fusz Ford",1FDWE3FN8VDD30836,2027,Ford,E-350SD,Base,"At Dealership",FF27132,2026-11-23,https://www.loufuszford.com/inventory/new-2027-ford-e-350sd-base-rwd-specialty-vehicle-1fdwe3fn8vdd30836/
 "Lou Fusz Ford",1FTEW2LC3VKD07132,2027,Ford,F-150,STX,"At Dealership",FF27136,2026-12-10,https://www.loufuszford.com/inventory/new-2027-ford-f-150-stx-4wd-4d-supercrew-1ftew2lc3vkd07132/
 "Lou Fusz Ford",1FTEW2LC3VKD07261,2027,Ford,F-150,STX,"At Dealership",FF27137,2026-12-10,https://www.loufuszford.com/inventory/new-2027-ford-f-150-stx-4wd-4d-supercrew-1ftew2lc3vkd07261/
-"Lou Fusz Ford",1FT8W4DM4VED20762,2027,Ford,F-450SD,,"In Transit",F27139,2026-11-24,https://www.loufuszford.com/inventory/new-2027-ford-f-450sd-4wd-4d-crew-cab-1ft8w4dm4ved20762/
+"Lou Fusz Ford",1FT8W4DM4VED20762,2027,Ford,F-450SD,,"At Dealership",F27139,2026-11-24,https://www.loufuszford.com/inventory/new-2027-ford-f-450sd-4wd-4d-crew-cab-1ft8w4dm4ved20762/
 "Lou Fusz Ford",3FTTW8J32VRA24682,2027,Ford,Maverick,XLT,"In Transit",F27141,2026-11-24,https://www.loufuszford.com/inventory/new-2027-ford-maverick-xlt-awd-4d-crew-cab-3fttw8j32vra24682/
 "Lou Fusz Ford",1FTFW5L81VFA50353,2027,Ford,F-150,Lariat,"In Transit",F27142,2026-11-24,https://www.loufuszford.com/inventory/new-2027-ford-f-150-lariat-4wd-4d-supercrew-1ftfw5l81vfa50353/
 "Lou Fusz Ford",1FD7X2AN3VEC93043,2027,Ford,F-250SD,XL,"At Dealership",FF27140,2026-12-07,https://www.loufuszford.com/inventory/new-2027-ford-f-250sd-xl-rwd-4d-extended-cab-1fd7x2an3vec93043/
@@ -192,13 +91,14 @@
 "Lou Fusz Ford",3FTTW8J38VRA27098,2027,Ford,Maverick,XLT,"In Transit",F27151,2026-12-02,https://www.loufuszford.com/inventory/new-2027-ford-maverick-xlt-awd-4d-crew-cab-3fttw8j38vra27098/
 "Lou Fusz Ford",1FTFW3LD2VFA69222,2027,Ford,F-150,XLT,"In Transit",F27156,2026-12-02,https://www.loufuszford.com/inventory/new-2027-ford-f-150-xlt-4wd-4d-supercrew-1ftfw3ld2vfa69222/
 "Lou Fusz Ford",1FTFW5LD5VFA65466,2027,Ford,F-150,Lariat,"In Transit",F27155,2026-12-02,https://www.loufuszford.com/inventory/new-2027-ford-f-150-lariat-4wd-4d-supercrew-1ftfw5ld5vfa65466/
-"Lou Fusz Ford",1FTFW5LD6VFA63631,2027,Ford,F-150,Lariat,"At Dealership",F27162,2026-12-02,https://www.loufuszford.com/inventory/new-2027-ford-f-150-lariat-4wd-4d-supercrew-1ftfw5ld6vfa63631/
+"Lou Fusz Ford",1FTFW5LD6VFA63631,2027,Ford,F-150,Lariat,"In Transit",F27162,2026-12-02,https://www.loufuszford.com/inventory/new-2027-ford-f-150-lariat-4wd-4d-supercrew-1ftfw5ld6vfa63631/
 "Lou Fusz Ford",1FT8W2BM6VED31950,2027,Ford,F-250SD,,"At Dealership",FF27159,2026-12-02,https://www.loufuszford.com/inventory/new-2027-ford-f-250sd-4wd-4d-crew-cab-1ft8w2bm6ved31950/
 "Lou Fusz Ford",1FDWE3FN5VDD30941,2027,Ford,E-350SD,Base,"At Dealership",FF27152,2026-12-02,https://www.loufuszford.com/inventory/new-2027-ford-e-350sd-base-rwd-specialty-vehicle-1fdwe3fn5vdd30941/
 "Lou Fusz Ford",1FDWE3FN6VDD31211,2027,Ford,E-350SD,Base,"At Dealership",FF27153,2026-12-02,https://www.loufuszford.com/inventory/new-2027-ford-e-350sd-base-rwd-specialty-vehicle-1fdwe3fn6vdd31211/
 "Lou Fusz Ford",1FTBR1C85VKA71440,2027,Ford,Transit-250,Base,"In Transit",FF27165,2026-12-02,https://www.loufuszford.com/inventory/new-2027-ford-transit-250-base-rwd-3d-cargo-van-1ftbr1c85vka71440/
 "Lou Fusz Ford",1FTBR1C86VKA70846,2027,Ford,Transit-250,Base,"In Transit",FF27164,2026-12-02,https://www.loufuszford.com/inventory/new-2027-ford-transit-250-base-rwd-3d-cargo-van-1ftbr1c86vka70846/
 "Lou Fusz Ford",1FTBR1Y82VKA70013,2027,Ford,Transit-250,Base,"In Transit",FF27163,2026-12-02,https://www.loufuszford.com/inventory/new-2027-ford-transit-250-base-rwd-3d-cargo-van-1ftbr1y82vka70013/
+"Lou Fusz Ford",1FMEE0RR6TLB95707,2026,Ford,Bronco,Raptor,"In Transit",F26904,2026-12-02,https://www.loufuszford.com/inventory/new-2026-ford-bronco-raptor-4wd-4d-sport-utility-1fmee0rr6tlb95707/
 "Lou Fusz Ford",1FMDE6BH5TLB72290,2026,Ford,Bronco,Base,"At Dealership",F26814,2026-11-02,https://www.loufuszford.com/inventory/new-2026-ford-bronco-base-4wd-4d-sport-utility-1fmde6bh5tlb72290/
 "Lou Fusz Ford",3FMCR9BN4TRF30469,2026,Ford,"Bronco Sport","Big Bend","At Dealership",F26817,2026-10-15,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-big-bend-4wd-4d-sport-utility-3fmcr9bn4trf30469/
 "Lou Fusz Ford",3FMCR9CN5TRF29779,2026,Ford,"Bronco Sport","Outer Banks","At Dealership",F26818,2026-10-15,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-outer-banks-4wd-4d-sport-utility-3fmcr9cn5trf29779/
@@ -209,7 +109,6 @@
 "Lou Fusz Ford",1FTBW3X84VKA31929,2027,Ford,Transit-350,Base,"At Dealership",FF27062,2026-10-20,https://www.loufuszford.com/inventory/new-2027-ford-transit-350-base-rwd-3d-extended-cargo-van-1ftbw3x84vka31929/
 "Lou Fusz Ford",1FTBW3X87VKA31942,2027,Ford,Transit-350,Base,"At Dealership",FF27061,2026-10-20,https://www.loufuszford.com/inventory/new-2027-ford-transit-350-base-rwd-3d-extended-cargo-van-1ftbw3x87vka31942/
 "Lou Fusz Ford",1FTNF1K88TKF44722,2026,Ford,F-150,XL,"At Dealership",FF26825,2026-10-19,https://www.loufuszford.com/inventory/new-2026-ford-f-150-xl-rwd-2d-standard-cab-1ftnf1k88tkf44722/
-"Lou Fusz Ford",1FDFF6LT9VDA03590,2027,Ford,F-600SD,XL,"At Dealership",FF27064,2026-11-06,https://www.loufuszford.com/inventory/new-2027-ford-f-600sd-xl-4wd-2d-standard-cab-1fdff6lt9vda03590/
 "Lou Fusz Ford",1FDWE3FN8VDD31517,2027,Ford,E-350SD,Base,"At Dealership",FF27059,2026-10-28,https://www.loufuszford.com/inventory/new-2027-ford-e-350sd-base-rwd-specialty-vehicle-1fdwe3fn8vdd31517/
 "Lou Fusz Ford",1FMEE9BH0TLB78200,2026,Ford,Bronco,Badlands,"At Dealership",F26824,2026-10-26,https://www.loufuszford.com/inventory/new-2026-ford-bronco-badlands-4wd-4d-sport-utility-1fmee9bh0tlb78200/
 "Lou Fusz Ford",1FMEE9BH1TLB75886,2026,Ford,Bronco,Badlands,"At Dealership",F26829,2026-11-02,https://www.loufuszford.com/inventory/new-2026-ford-bronco-badlands-4wd-4d-sport-utility-1fmee9bh1tlb75886/
@@ -249,11 +148,112 @@
 "Lou Fusz Ford",1FTBR1C83VKA50229,2027,Ford,Transit-250,Base,"At Dealership",FF27075,2026-11-16,https://www.loufuszford.com/inventory/new-2027-ford-transit-250-base-rwd-3d-cargo-van-1ftbr1c83vka50229/
 "Lou Fusz Ford",1FTBR1C86VKA50189,2027,Ford,Transit-250,Base,"At Dealership",FF27076,2026-11-17,https://www.loufuszford.com/inventory/new-2027-ford-transit-250-base-rwd-3d-cargo-van-1ftbr1c86vka50189/
 "Lou Fusz Ford",1FTBR1C87VKA50055,2027,Ford,Transit-250,Base,"At Dealership",FF27079,2026-11-12,https://www.loufuszford.com/inventory/new-2027-ford-transit-250-base-rwd-3d-cargo-van-1ftbr1c87vka50055/
-"Lou Fusz Ford",1FMEE0RR6TLB95707,2026,Ford,Bronco,Raptor,"In Transit",F26904,2026-12-02,https://www.loufuszford.com/inventory/new-2026-ford-bronco-raptor-4wd-4d-sport-utility-1fmee0rr6tlb95707/
+"Lou Fusz Ford",1FTBR1C89VKA49411,2027,Ford,Transit-250,Base,"At Dealership",FF27081,2026-11-19,https://www.loufuszford.com/inventory/new-2027-ford-transit-250-base-rwd-3d-cargo-van-1ftbr1c89vka49411/
+"Lou Fusz Ford",1FTBR1C89VKA50154,2027,Ford,Transit-250,Base,"At Dealership",FF27077,2026-11-19,https://www.loufuszford.com/inventory/new-2027-ford-transit-250-base-rwd-3d-cargo-van-1ftbr1c89vka50154/
+"Lou Fusz Ford",1FTBR1C8XVKA50146,2027,Ford,Transit-250,Base,"At Dealership",FF27078,2026-11-12,https://www.loufuszford.com/inventory/new-2027-ford-transit-250-base-rwd-3d-cargo-van-1ftbr1c8xvka50146/
+"Lou Fusz Ford",1FTBR1C8XVKA50339,2027,Ford,Transit-250,Base,"At Dealership",FF27074,2026-11-17,https://www.loufuszford.com/inventory/new-2027-ford-transit-250-base-rwd-3d-cargo-van-1ftbr1c8xvka50339/
+"Lou Fusz Ford",1FTER4KPXTLE61710,2026,Ford,Ranger,Lariat,"At Dealership",F26877,2026-11-16,https://www.loufuszford.com/inventory/new-2026-ford-ranger-lariat-4wd-4d-crew-cab-1fter4kpxtle61710/
+"Lou Fusz Ford",1FDRF3GN3VEC86361,2027,Ford,F-350SD,XL,"At Dealership",FW27085,2026-11-11,https://www.loufuszford.com/inventory/new-2027-ford-f-350sd-xl-rwd-2d-standard-cabchassis-1fdrf3gn3vec86361/
+"Lou Fusz Ford",1FTBR1C80VKA49720,2027,Ford,Transit-250,Base,"At Dealership",FF27083,2026-12-14,https://www.loufuszford.com/inventory/new-2027-ford-transit-250-base-rwd-3d-cargo-van-1ftbr1c80vka49720/
+"Lou Fusz Ford",1FTBR1C88VKA49898,2027,Ford,Transit-250,Base,"At Dealership",FF27082,2026-12-14,https://www.loufuszford.com/inventory/new-2027-ford-transit-250-base-rwd-3d-cargo-van-1ftbr1c88vka49898/
+"Lou Fusz Ford",1FTFW3L50VFA00943,2027,Ford,F-150,XLT,"At Dealership",F27087,2026-12-03,https://www.loufuszford.com/inventory/new-2027-ford-f-150-xlt-4wd-4d-supercrew-1ftfw3l50vfa00943/
+"Lou Fusz Ford",1FTFW5L50VFA13851,2027,Ford,F-150,Lariat,"In Transit",F27086,2026-10-23,https://www.loufuszford.com/inventory/new-2027-ford-f-150-lariat-4wd-4d-supercrew-1ftfw5l50vfa13851/
+"Lou Fusz Ford",3FMCR9BN8TRF54788,2026,Ford,"Bronco Sport","Big Bend","At Dealership",F26879,2026-11-18,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-big-bend-4wd-4d-sport-utility-3fmcr9bn8trf54788/
+"Lou Fusz Ford",3FMCR9GN1TRF47075,2026,Ford,"Bronco Sport",Heritage,"At Dealership",F26880,2026-11-24,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-heritage-4wd-4d-sport-utility-3fmcr9gn1trf47075/
+"Lou Fusz Ford",3FTTW8A31TRB81441,2026,Ford,Maverick,XL,"At Dealership",F26881,2026-11-24,https://www.loufuszford.com/inventory/new-2026-ford-maverick-xl-fwd-4d-crew-cab-3fttw8a31trb81441/
+"Lou Fusz Ford",1FDRF3GN1VEC86357,2027,Ford,F-350SD,XL,"At Dealership",FW27089,2026-11-12,https://www.loufuszford.com/inventory/new-2027-ford-f-350sd-xl-rwd-2d-standard-cabchassis-1fdrf3gn1vec86357/
+"Lou Fusz Ford",1FDRF3GN2VEC86366,2027,Ford,F-350SD,XL,"At Dealership",FW27088,2026-11-16,https://www.loufuszford.com/inventory/new-2027-ford-f-350sd-xl-rwd-2d-standard-cabchassis-1fdrf3gn2vec86366/
+"Lou Fusz Ford",1FAGP8UHXT5108695,2026,Ford,Mustang,"EcoBoost Premium","At Dealership",F26437,2026-04-15,https://www.loufuszford.com/inventory/new-2026-ford-mustang-ecoboost-premium-rwd-2d-convertible-1fagp8uhxt5108695/
+"Lou Fusz Ford",1FTFW3L5XTKF73613,2026,Ford,F-150,XLT,"At Dealership",FF26885,2026-11-12,https://www.loufuszford.com/inventory/new-2026-ford-f-150-xlt-4wd-4d-supercrew-1ftfw3l5xtkf73613/
+"Lou Fusz Ford",3FMCR9CN8TRF44289,2026,Ford,"Bronco Sport","Outer Banks","At Dealership",F26884,2026-11-18,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-outer-banks-4wd-4d-sport-utility-3fmcr9cn8trf44289/
+"Lou Fusz Ford",1FMJK1P80VEA38186,2027,Ford,"Expedition Max","King Ranch","At Dealership",F27090,2026-11-12,https://www.loufuszford.com/inventory/new-2027-ford-expedition-max-king-ranch-4wd-4d-sport-utility-1fmjk1p80vea38186/
+"Lou Fusz Ford",3FTTW8J31TRB41201,2026,Ford,Maverick,XLT,"At Dealership",F26886,2026-10-27,https://www.loufuszford.com/inventory/new-2026-ford-maverick-xlt-awd-4d-crew-cab-3fttw8j31trb41201/
+"Lou Fusz Ford",1FT8W3DM1VEC98083,2027,Ford,F-350SD,Lariat,"At Dealership",F27093,2026-11-16,https://www.loufuszford.com/inventory/new-2027-ford-f-350sd-lariat-4wd-4d-crew-cab-1ft8w3dm1vec98083/
+"Lou Fusz Ford",1FTBF2BN6VED05962,2027,Ford,F-250SD,XLT,"At Dealership",F27092,2026-11-17,https://www.loufuszford.com/inventory/new-2027-ford-f-250sd-xlt-4wd-2d-standard-cab-1ftbf2bn6ved05962/
+"Lou Fusz Ford",1FTFW3L81VFA32021,2027,Ford,F-150,XLT,"At Dealership",F27091,2026-11-30,https://www.loufuszford.com/inventory/new-2027-ford-f-150-xlt-4wd-4d-supercrew-1ftfw3l81vfa32021/
+"Lou Fusz Ford",1FT8W3BM4VED10732,2027,Ford,F-350SD,,"At Dealership",F27094,2026-10-29,https://www.loufuszford.com/inventory/new-2027-ford-f-350sd-4wd-4d-crew-cab-1ft8w3bm4ved10732/
+"Lou Fusz Ford",1FTBR1C84VKA50000,2027,Ford,Transit-250,Base,"At Dealership",FF27080,2026-11-20,https://www.loufuszford.com/inventory/new-2027-ford-transit-250-base-rwd-3d-cargo-van-1ftbr1c84vka50000/
+"Lou Fusz Ford",1FTFW3L54VFA13937,2027,Ford,F-150,XLT,"In Transit",F27096,2026-11-02,https://www.loufuszford.com/inventory/new-2027-ford-f-150-xlt-4wd-4d-supercrew-1ftfw3l54vfa13937/
+"Lou Fusz Ford",1FTFW7L81VFA27215,2027,Ford,F-150,Platinum,"At Dealership",F27095,2026-11-02,https://www.loufuszford.com/inventory/new-2027-ford-f-150-platinum-4wd-4d-supercrew-1ftfw7l81vfa27215/
+"Lou Fusz Ford",1FT7W2BM8VED14806,2027,Ford,F-250SD,XLT,"At Dealership",F27112,2026-11-23,https://www.loufuszford.com/inventory/new-2027-ford-f-250sd-xlt-4wd-4d-crew-cab-1ft7w2bm8ved14806/
+"Lou Fusz Ford",1FMJK1MG1VEA38421,2027,Ford,"Expedition Max",Platinum,"At Dealership",F27110,2026-11-23,https://www.loufuszford.com/inventory/new-2027-ford-expedition-max-platinum-4wd-4d-sport-utility-1fmjk1mg1vea38421/
+"Lou Fusz Ford",1FMJU1MG3VEA38396,2027,Ford,Expedition,Platinum,"At Dealership",F27109,2026-11-23,https://www.loufuszford.com/inventory/new-2027-ford-expedition-platinum-4wd-4d-sport-utility-1fmju1mg3vea38396/
+"Lou Fusz Ford",1FTFW5L88VFA50415,2027,Ford,F-150,Lariat,"In Transit",F27113,2026-11-10,https://www.loufuszford.com/inventory/new-2027-ford-f-150-lariat-4wd-4d-supercrew-1ftfw5l88vfa50415/
+"Lou Fusz Ford",1FTRF3BN0VED08456,2027,Ford,F-350SD,XLT,"In Transit",F27111,2026-11-10,https://www.loufuszford.com/inventory/new-2027-ford-f-350sd-xlt-4wd-2d-standard-cab-1ftrf3bn0ved08456/
+"Lou Fusz Ford",1FTFW3L85VFA15903,2027,Ford,F-150,XLT,"At Dealership",F27097,2026-12-09,https://www.loufuszford.com/inventory/new-2027-ford-f-150-xlt-4wd-4d-supercrew-1ftfw3l85vfa15903/
+"Lou Fusz Ford",1FTFW5L85VFA50050,2027,Ford,F-150,Lariat,"In Transit",F27099,2026-11-03,https://www.loufuszford.com/inventory/new-2027-ford-f-150-lariat-4wd-4d-supercrew-1ftfw5l85vfa50050/
+"Lou Fusz Ford",1FTFW5L89VFA50603,2027,Ford,F-150,Lariat,"In Transit",F27100,2026-11-03,https://www.loufuszford.com/inventory/new-2027-ford-f-150-lariat-4wd-4d-supercrew-1ftfw5l89vfa50603/
+"Lou Fusz Ford",1FT8W2BM0VEC95981,2027,Ford,F-250SD,"King Ranch","At Dealership",F27103,2026-11-03,https://www.loufuszford.com/inventory/new-2027-ford-f-250sd-king-ranch-4wd-4d-crew-cab-1ft8w2bm0vec95981/
+"Lou Fusz Ford",1FTBF2BN4VED13767,2027,Ford,F-250SD,XL,"At Dealership",FF27101,2026-11-03,https://www.loufuszford.com/inventory/new-2027-ford-f-250sd-xl-4wd-2d-standard-cab-1ftbf2bn4ved13767/
+"Lou Fusz Ford",1FTBF2BN7VED13746,2027,Ford,F-250SD,XL,"At Dealership",FF27104,2026-12-11,https://www.loufuszford.com/inventory/new-2027-ford-f-250sd-xl-4wd-2d-standard-cab-1ftbf2bn7ved13746/
+"Lou Fusz Ford",1FTRF3BN4VED07035,2027,Ford,F-350SD,XL,"At Dealership",FF27105,2026-11-06,https://www.loufuszford.com/inventory/new-2027-ford-f-350sd-xl-4wd-2d-standard-cab-1ftrf3bn4ved07035/
+"Lou Fusz Ford",1FTFW3L82VFA49829,2027,Ford,F-150,XLT,"At Dealership",F27107,2026-12-03,https://www.loufuszford.com/inventory/new-2027-ford-f-150-xlt-4wd-4d-supercrew-1ftfw3l82vfa49829/
+"Lou Fusz Ford",3FTTW8M37VRA06688,2027,Ford,Maverick,Lariat,"In Transit",F27106,2026-12-09,https://www.loufuszford.com/inventory/new-2027-ford-maverick-lariat-fwd-4d-crew-cab-3fttw8m37vra06688/
+"Lou Fusz Ford",1FMDE8BH0TLB90448,2026,Ford,Bronco,"Outer Banks","At Dealership",F26892,2026-12-08,https://www.loufuszford.com/inventory/new-2026-ford-bronco-outer-banks-4wd-4d-sport-utility-1fmde8bh0tlb90448/
+"Lou Fusz Ford",3FTCW8PA3VRA27077,2027,Ford,Maverick,"Lobo High","In Transit",F27118,2026-11-11,https://www.loufuszford.com/inventory/new-2027-ford-maverick-lobo-high-awd-4d-crew-cab-3ftcw8pa3vra27077/
+"Lou Fusz Ford",1FMDE8BH8TLB91704,2026,Ford,Bronco,"Outer Banks","At Dealership",F26895,2026-12-14,https://www.loufuszford.com/inventory/new-2026-ford-bronco-outer-banks-4wd-4d-sport-utility-1fmde8bh8tlb91704/
+"Lou Fusz Ford",1FMEE4DP0TLB89771,2026,Ford,Bronco,"Heritage Edition","At Dealership",F26891,2026-12-08,https://www.loufuszford.com/inventory/new-2026-ford-bronco-heritage-edition-4wd-4d-sport-utility-1fmee4dp0tlb89771/
+"Lou Fusz Ford",1FMEE4DP9TLB90630,2026,Ford,Bronco,"Heritage Edition","At Dealership",F26893,2026-12-08,https://www.loufuszford.com/inventory/new-2026-ford-bronco-heritage-edition-4wd-4d-sport-utility-1fmee4dp9tlb90630/
+"Lou Fusz Ford",1FMEE8BHXTLB91689,2026,Ford,Bronco,"Outer Banks","At Dealership",F26894,2026-12-08,https://www.loufuszford.com/inventory/new-2026-ford-bronco-outer-banks-4wd-4d-sport-utility-1fmee8bhxtlb91689/
+"Lou Fusz Ford",1FMEE9BP6TLB88883,2026,Ford,Bronco,Badlands,"At Dealership",F26890,2026-12-08,https://www.loufuszford.com/inventory/new-2026-ford-bronco-badlands-4wd-4d-sport-utility-1fmee9bp6tlb88883/
+"Lou Fusz Ford",1FT7X2BN1VED13468,2027,Ford,F-250SD,XL,"At Dealership",FF27116,2026-11-30,https://www.loufuszford.com/inventory/new-2027-ford-f-250sd-xl-4wd-4d-extended-cab-1ft7x2bn1ved13468/
+"Lou Fusz Ford",1FTRF3BNXVED08786,2027,Ford,F-350SD,XL,"At Dealership",FF27114,2026-11-11,https://www.loufuszford.com/inventory/new-2027-ford-f-350sd-xl-4wd-2d-standard-cab-1ftrf3bnxved08786/
+"Lou Fusz Ford",1FM5K8AB5VGA90982,2027,Ford,"Utility Police Interceptor",Base,"At Dealership",FF27117,2026-11-11,https://www.loufuszford.com/inventory/new-2027-ford-utility-police-interceptor-base-awd-4d-sport-utility-1fm5k8ab5vga90982/
+"Lou Fusz Ford",1FMCU9GN5SUB04787,2025,Ford,Escape,Active,"At Dealership",F25375,2025-04-18,https://www.loufuszford.com/inventory/new-2025-ford-escape-active-awd-4d-sport-utility-1fmcu9gn5sub04787/
+"Lou Fusz Ford",1FMWK8JC0TGA51727,2026,Ford,Explorer,Tremor,"At Dealership",F26180,2025-11-25,https://www.loufuszford.com/inventory/new-2026-ford-explorer-tremor-4wd-4d-sport-utility-1fmwk8jc0tga51727/
+"Lou Fusz Ford",1FMWK8GC4TGA70272,2026,Ford,Explorer,ST,"At Dealership",F26216,2025-12-17,https://www.loufuszford.com/inventory/new-2026-ford-explorer-st-4wd-4d-sport-utility-1fmwk8gc4tga70272/
+"Lou Fusz Ford",1FM5K8AB9TGA63300,2026,Ford,"Utility Police Interceptor",Base,"At Dealership",FF26223,2026-01-07,https://www.loufuszford.com/inventory/new-2026-ford-utility-police-interceptor-base-awd-4d-sport-utility-1fm5k8ab9tga63300/
+"Lou Fusz Ford",1FDUF4HN9TDA09571,2026,Ford,F-450SD,XL,"At Dealership",FF26255,2026-02-17,https://www.loufuszford.com/inventory/new-2026-ford-f-450sd-xl-4wd-2d-standard-cab-1fduf4hn9tda09571/
+"Lou Fusz Ford",1FDUF4HN9TDA09991,2026,Ford,F-450SD,XL,"At Dealership",FF26256,2026-02-14,https://www.loufuszford.com/inventory/new-2026-ford-f-450sd-xl-4wd-2d-standard-cab-1fduf4hn9tda09991/
+"Lou Fusz Ford",1FA6P8TH9T5116767,2026,Ford,Mustang,"EcoBoost Premium","At Dealership",F26266,2026-02-19,https://www.loufuszford.com/inventory/new-2026-ford-mustang-ecoboost-premium-rwd-2d-coupe-1fa6p8th9t5116767/
+"Lou Fusz Ford",3FMCR9CN4TRE26188,2026,Ford,"Bronco Sport","Outer Banks","At Dealership",F26309,2026-03-13,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-outer-banks-4wd-4d-sport-utility-3fmcr9cn4tre26188/
+"Lou Fusz Ford",1FMEE9BP9TLA65563,2026,Ford,Bronco,Badlands,"At Dealership",F26344,2026-03-18,https://www.loufuszford.com/inventory/new-2026-ford-bronco-badlands-4wd-4d-sport-utility-1fmee9bp9tla65563/
+"Lou Fusz Ford",1FMJU1MG2TEA16872,2026,Ford,Expedition,Platinum,"At Dealership",F26360,2026-03-30,https://www.loufuszford.com/inventory/new-2026-ford-expedition-platinum-4wd-4d-sport-utility-1fmju1mg2tea16872/
+"Lou Fusz Ford",1FMUK8DH2TGB00005,2026,Ford,Explorer,Active,"At Dealership",F26369,2026-03-19,https://www.loufuszford.com/inventory/new-2026-ford-explorer-active-4wd-4d-sport-utility-1fmuk8dh2tgb00005/
+"Lou Fusz Ford",3FMCR9BN8TRE34831,2026,Ford,"Bronco Sport","Big Bend","At Dealership",F26385,2026-04-28,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-big-bend-4wd-4d-sport-utility-3fmcr9bn8tre34831/
+"Lou Fusz Ford",3FMCR9CN4TRE43380,2026,Ford,"Bronco Sport","Outer Banks","At Dealership",F26401,2026-04-28,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-outer-banks-4wd-4d-sport-utility-3fmcr9cn4tre43380/
+"Lou Fusz Ford",1FMEE9BP5TLA80383,2026,Ford,Bronco,Badlands,"At Dealership",F26404,2026-10-26,https://www.loufuszford.com/inventory/new-2026-ford-bronco-badlands-4wd-4d-sport-utility-1fmee9bp5tla80383/
+"Lou Fusz Ford",1FMWK8GC1TGB40925,2026,Ford,Explorer,ST,"At Dealership",F26410,2026-03-23,https://www.loufuszford.com/inventory/new-2026-ford-explorer-st-4wd-4d-sport-utility-1fmwk8gc1tgb40925/
+"Lou Fusz Ford",1FMUK8KHXTGB33630,2026,Ford,Explorer,ST-Line,"At Dealership",F26412,2026-04-07,https://www.loufuszford.com/inventory/new-2026-ford-explorer-st-line-4wd-4d-sport-utility-1fmuk8khxtgb33630/
+"Lou Fusz Ford",3FMTK3SU1TMA03219,2026,Ford,"Mustang Mach-E",Premium,"At Dealership",F26423,2026-04-02,https://www.loufuszford.com/inventory/new-2026-ford-mustang-mach-e-premium-awd-4d-sport-utility-3fmtk3su1tma03219/
+"Lou Fusz Ford",1FMDE7BH0TLA84768,2026,Ford,Bronco,"Big Bend","At Dealership",F26435,2026-05-22,https://www.loufuszford.com/inventory/new-2026-ford-bronco-big-bend-4wd-4d-sport-utility-1fmde7bh0tla84768/
+"Lou Fusz Ford",3FMCR9BN4TRE48483,2026,Ford,"Bronco Sport","Big Bend","At Dealership",F26458,2026-05-26,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-big-bend-4wd-4d-sport-utility-3fmcr9bn4tre48483/
+"Lou Fusz Ford",3FMCR9GN0TRE48831,2026,Ford,"Bronco Sport",Heritage,"At Dealership",F26450,2026-05-12,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-heritage-4wd-4d-sport-utility-3fmcr9gn0tre48831/
+"Lou Fusz Ford",3FTTW8NA8TRA77294,2026,Ford,Maverick,Tremor,"At Dealership",F26451,2026-05-12,https://www.loufuszford.com/inventory/new-2026-ford-maverick-tremor-awd-4d-crew-cab-3fttw8na8tra77294/
+"Lou Fusz Ford",3FMCR9BN4TRE48760,2026,Ford,"Bronco Sport","Big Bend","At Dealership",F26465,2026-05-21,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-big-bend-4wd-4d-sport-utility-3fmcr9bn4tre48760/
+"Lou Fusz Ford",3FMCR9BN9TRE48737,2026,Ford,"Bronco Sport","Big Bend","At Dealership",F26464,2026-05-21,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-big-bend-4wd-4d-sport-utility-3fmcr9bn9tre48737/
+"Lou Fusz Ford",1FMEE7BH3TLA98832,2026,Ford,Bronco,"Big Bend","At Dealership",F26483,2026-05-26,https://www.loufuszford.com/inventory/new-2026-ford-bronco-big-bend-4wd-4d-sport-utility-1fmee7bh3tla98832/
+"Lou Fusz Ford",1FMWK8JC5TGB83172,2026,Ford,Explorer,Tremor,"At Dealership",F26494,2026-05-19,https://www.loufuszford.com/inventory/new-2026-ford-explorer-tremor-4wd-4d-sport-utility-1fmwk8jc5tgb83172/
+"Lou Fusz Ford",1FMUK8HH3TGB96902,2026,Ford,Explorer,Platinum,"At Dealership",F26505,2026-05-19,https://www.loufuszford.com/inventory/new-2026-ford-explorer-platinum-4wd-4d-sport-utility-1fmuk8hh3tgb96902/
+"Lou Fusz Ford",3FMCR9BN9TRE79325,2026,Ford,"Bronco Sport","Big Bend","At Dealership",F26522,2026-06-15,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-big-bend-4wd-4d-sport-utility-3fmcr9bn9tre79325/
+"Lou Fusz Ford",1FMEE0RR8TLB05554,2026,Ford,Bronco,Raptor,"At Dealership",F26530,2026-06-10,https://www.loufuszford.com/inventory/new-2026-ford-bronco-raptor-4wd-4d-sport-utility-1fmee0rr8tlb05554/
+"Lou Fusz Ford",1FMEE9BP8TLB25736,2026,Ford,Bronco,Badlands,"At Dealership",F26549,2026-06-11,https://www.loufuszford.com/inventory/new-2026-ford-bronco-badlands-4wd-4d-sport-utility-1fmee9bp8tlb25736/
+"Lou Fusz Ford",1FMDE6BH9TLB15509,2026,Ford,Bronco,Base,"At Dealership",F26565,2026-06-15,https://www.loufuszford.com/inventory/new-2026-ford-bronco-base-4wd-4d-sport-utility-1fmde6bh9tlb15509/
+"Lou Fusz Ford",3FMCR9DA3TRE68556,2026,Ford,"Bronco Sport",Badlands,"At Dealership",F26566,2026-06-22,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-badlands-4wd-4d-sport-utility-3fmcr9da3tre68556/
+"Lou Fusz Ford",3FMCR9DA9TRE71428,2026,Ford,"Bronco Sport",Badlands,"At Dealership",F26571,2026-06-24,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-badlands-4wd-4d-sport-utility-3fmcr9da9tre71428/
+"Lou Fusz Ford",1FDUF5HN3TDA21382,2026,Ford,F-550SD,XL,"At Dealership",FF26570,2026-06-23,https://www.loufuszford.com/inventory/new-2026-ford-f-550sd-xl-4wd-2d-standard-cab-1fduf5hn3tda21382/
+"Lou Fusz Ford",1FDUF5HT1TDA21623,2026,Ford,F-550SD,XL,"At Dealership",FF26577,2026-06-30,https://www.loufuszford.com/inventory/new-2026-ford-f-550sd-xl-4wd-2d-standard-cab-1fduf5ht1tda21623/
+"Lou Fusz Ford",3FMCR9BNXTRE76837,2026,Ford,"Bronco Sport","Big Bend","At Dealership",F26578,2026-06-24,https://www.loufuszford.com/inventory/new-2026-ford-bronco-sport-big-bend-4wd-4d-sport-utility-3fmcr9bnxtre76837/
+"Lou Fusz Ford",1FMDE6BH2TLB16405,2026,Ford,Bronco,Base,"At Dealership",F26587,2026-07-24,https://www.loufuszford.com/inventory/new-2026-ford-bronco-base-4wd-4d-sport-utility-1fmde6bh2tlb16405/
+"Lou Fusz Ford",1FT8W2BT5TEF04152,2026,Ford,F-250SD,Lariat,"At Dealership",F26595,2026-06-26,https://www.loufuszford.com/inventory/new-2026-ford-f-250sd-lariat-4wd-4d-crew-cab-1ft8w2bt5tef04152/
+"Lou Fusz Ford",1FMEE9BP8TLB25087,2026,Ford,Bronco,Badlands,"At Dealership",F26590,2026-06-24,https://www.loufuszford.com/inventory/new-2026-ford-bronco-badlands-4wd-4d-sport-utility-1fmee9bp8tlb25087/
+"Lou Fusz Ford",1FMEE9BP3TLB18256,2026,Ford,Bronco,Badlands,"At Dealership",F26591,2026-06-24,https://www.loufuszford.com/inventory/new-2026-ford-bronco-badlands-4wd-4d-sport-utility-1fmee9bp3tlb18256/
+"Lou Fusz Ford",1FMUK8HH8TGC13306,2026,Ford,Explorer,Platinum,"At Dealership",F26599,2026-10-05,https://www.loufuszford.com/inventory/new-2026-ford-explorer-platinum-4wd-4d-sport-utility-1fmuk8hh8tgc13306/
+"Lou Fusz Ford",1FT8W3BMXTEF11788,2026,Ford,F-350SD,XL,"At Dealership",F26600,2026-07-02,https://www.loufuszford.com/inventory/new-2026-ford-f-350sd-xl-4wd-4d-crew-cab-1ft8w3bmxtef11788/
+"Lou Fusz Ford",1FMEE9BP1TLB19938,2026,Ford,Bronco,Badlands,"At Dealership",F26606,2026-07-23,https://www.loufuszford.com/inventory/new-2026-ford-bronco-badlands-4wd-4d-sport-utility-1fmee9bp1tlb19938/
+"Lou Fusz Ford",1FMUK8HH1TGC17830,2026,Ford,Explorer,Platinum,"At Dealership",F26628,2026-08-25,https://www.loufuszford.com/inventory/new-2026-ford-explorer-platinum-4wd-4d-sport-utility-1fmuk8hh1tgc17830/
+"Lou Fusz Ford",1FTFW7L88TFB51592,2026,Ford,F-150,Platinum,"At Dealership",F26635,2026-07-14,https://www.loufuszford.com/inventory/new-2026-ford-f-150-platinum-4wd-4d-supercrew-1ftfw7l88tfb51592/
+"Lou Fusz Ford",1FMDE6AH8TLB25563,2026,Ford,Bronco,Base,"At Dealership",F26645,2026-07-10,https://www.loufuszford.com/inventory/new-2026-ford-bronco-base-4wd-2d-sport-utility-1fmde6ah8tlb25563/
+"Lou Fusz Ford",3FMTK4SX8TMA17084,2026,Ford,"Mustang Mach-E",GT,"At Dealership",F26661,2026-08-31,https://www.loufuszford.com/inventory/new-2026-ford-mustang-mach-e-gt-awd-4d-sport-utility-3fmtk4sx8tma17084/
+"Lou Fusz Ford",1FTEW2L57TFA36566,2026,Ford,F-150,STX,"At Dealership",F26662,2026-07-06,https://www.loufuszford.com/inventory/new-2026-ford-f-150-stx-4wd-4d-supercrew-1ftew2l57tfa36566/
+"Lou Fusz Ford",3FMTK4SX1TMA18822,2026,Ford,"Mustang Mach-E",GT,"At Dealership",F26667,2026-08-14,https://www.loufuszford.com/inventory/new-2026-ford-mustang-mach-e-gt-awd-4d-sport-utility-3fmtk4sx1tma18822/
+"Lou Fusz Ford",3FMTK4SXXTMA18866,2026,Ford,"Mustang Mach-E",GT,"At Dealership",F26666,2026-08-14,https://www.loufuszford.com/inventory/new-2026-ford-mustang-mach-e-gt-awd-4d-sport-utility-3fmtk4sxxtma18866/
+"Lou Fusz Ford",1FMWK8JC0TGC43939,2026,Ford,Explorer,Tremor,"At Dealership",F26692,2026-10-16,https://www.loufuszford.com/inventory/new-2026-ford-explorer-tremor-4wd-4d-sport-utility-1fmwk8jc0tgc43939/
+"Lou Fusz Ford",2FT8W2BM8VBA18765,2027,Ford,F-250SD,,"In Transit",F27199,2026-12-15,https://www.loufuszford.com/inventory/new-2027-ford-f-250sd-4wd-4d-crew-cab-2ft8w2bm8vba18765/
 "Lou Fusz Ford",1FMEE9BP1TLB98107,2026,Ford,Bronco,Badlands,"In Transit",F26905,2026-12-02,https://www.loufuszford.com/inventory/new-2026-ford-bronco-badlands-4wd-4d-sport-utility-1fmee9bp1tlb98107/
 "Lou Fusz Ford",1FMEE9BP3TLC01055,2026,Ford,Bronco,Badlands,"In Transit",F26906,2026-12-02,https://www.loufuszford.com/inventory/new-2026-ford-bronco-badlands-4wd-4d-sport-utility-1fmee9bp3tlc01055/
 "Lou Fusz Ford",1FMJU1M83VEA48810,2027,Ford,Expedition,Platinum,"In Transit",F27158,2026-12-02,https://www.loufuszford.com/inventory/new-2027-ford-expedition-platinum-4wd-4d-sport-utility-1fmju1m83vea48810/
-"Lou Fusz Ford",1FTFW1RGXVFA50522,2027,Ford,F-150,Raptor,"In Transit",F27160,2026-12-02,https://www.loufuszford.com/inventory/new-2027-ford-f-150-raptor-4wd-4d-supercrew-1ftfw1rgxvfa50522/
+"Lou Fusz Ford",1FTFW1RGXVFA50522,2027,Ford,F-150,Raptor,"At Dealership",F27160,2026-12-02,https://www.loufuszford.com/inventory/new-2027-ford-f-150-raptor-4wd-4d-supercrew-1ftfw1rgxvfa50522/
 "Lou Fusz Ford",1FTFW3LD3VFA62912,2027,Ford,F-150,XLT,"In Transit",F27161,2026-12-02,https://www.loufuszford.com/inventory/new-2027-ford-f-150-xlt-4wd-4d-supercrew-1ftfw3ld3vfa62912/
 "Lou Fusz Ford",3FTTW8S39VRA24869,2027,Ford,Maverick,Lariat,"In Transit",F27166,2026-12-02,https://www.loufuszford.com/inventory/new-2027-ford-maverick-lariat-awd-4d-crew-cab-3fttw8s39vra24869/
 "Lou Fusz Ford",1FA6P8R01T5506179,2026,Ford,Mustang,"Dark Horse","In Transit",F26908,2026-12-03,https://www.loufuszford.com/inventory/new-2026-ford-mustang-dark-horse-rwd-2d-coupe-1fa6p8r01t5506179/
@@ -299,3 +299,4 @@
 "Lou Fusz Ford",2FTBF2AN2VBA11908,2027,Ford,F-250SD,,"At Dealership",FF27194,2026-12-11,https://www.loufuszford.com/inventory/new-2027-ford-f-250sd-rwd-2d-standard-cab-2ftbf2an2vba11908/
 "Lou Fusz Ford",1FMJK1J8XVEA47065,2027,Ford,"Expedition Max",Active,"In Transit",F27195,2026-12-11,https://www.loufuszford.com/inventory/new-2027-ford-expedition-max-active-4wd-4d-sport-utility-1fmjk1j8xvea47065/
 "Lou Fusz Ford",3FTTW8J35TRB75867,2026,Ford,Maverick,XLT,"At Dealership",F26920,2026-12-14,https://www.loufuszford.com/inventory/new-2026-ford-maverick-xlt-awd-4d-crew-cab-3fttw8j35trb75867/
+"Lou Fusz Ford",1FTFW3L87VKD21914,2027,Ford,F-150,XLT,"In Transit",F27198,2026-12-15,https://www.loufuszford.com/inventory/new-2027-ford-f-150-xlt-4wd-4d-supercrew-1ftfw3l87vkd21914/
