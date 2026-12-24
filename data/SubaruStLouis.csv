@@ -1,18 +1,4 @@
 "Dealership Name",VIN,Year,Make,Model,Trim,"Vehicle Status","Stock Number","Date In stock","VDP URLs"
-"Lou Fusz Subaru St. Louis",JF2BURLD5VY476075,2027,Subaru,OUTBACK,Wilderness,"In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-wilderness-wagon-jf2burld5vy476075/
-"Lou Fusz Subaru St. Louis",JF2GUSGD7V8217885,2027,Subaru,CROSSTREK,"Sport Hybrid","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-sport-hybrid-5-door-jf2gusgd7v8217885/
-"Lou Fusz Subaru St. Louis",JF2GUSGD8V8222755,2027,Subaru,CROSSTREK,"Sport Hybrid","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-sport-hybrid-5-door-jf2gusgd8v8222755/
-"Lou Fusz Subaru St. Louis",JF2GUSGD9V8222716,2027,Subaru,CROSSTREK,"Sport Hybrid","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-sport-hybrid-5-door-jf2gusgd9v8222716/
-"Lou Fusz Subaru St. Louis",JF2GUSND0V8221196,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-5-door-jf2gusnd0v8221196/
-"Lou Fusz Subaru St. Louis",JF2GUSND4V8220861,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-5-door-jf2gusnd4v8220861/
-"Lou Fusz Subaru St. Louis",JF2GUSND4V8221377,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-5-door-jf2gusnd4v8221377/
-"Lou Fusz Subaru St. Louis",JF2GUSND4V8221976,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-5-door-jf2gusnd4v8221976/
-"Lou Fusz Subaru St. Louis",JF2GUSND4V8222397,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-5-door-jf2gusnd4v8222397/
-"Lou Fusz Subaru St. Louis",JF2GUSND5V8220948,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-5-door-jf2gusnd5v8220948/
-"Lou Fusz Subaru St. Louis",JF2GUSND5V8221209,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-5-door-jf2gusnd5v8221209/
-"Lou Fusz Subaru St. Louis",JF2GUSNDXV8217916,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-5-door-jf2gusndxv8217916/
-"Lou Fusz Subaru St. Louis",4S4SLSE72V3008782,2027,Subaru,FORESTER,"Premium Hybrid","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-hybrid-suv-4s4slse72v3008782/
-"Lou Fusz Subaru St. Louis",4S4SLSJ73V3013513,2027,Subaru,FORESTER,"Sport Hybrid","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-sport-hybrid-suv-4s4slsj73v3013513/
 "Lou Fusz Subaru St. Louis",4S4GUHD62T3717529,2026,Subaru,CROSSTREK,Premium,"At Dealership",S26066,2025-12-04,https://www.subaru.fusz.com/inventory/new-2026-subaru-crosstrek-premium-awd-5-door-4s4guhd62t3717529/
 "Lou Fusz Subaru St. Louis",JF2BURKD5TY533549,2026,Subaru,OUTBACK,Wilderness,"At Dealership",S26484,2026-05-15,https://www.subaru.fusz.com/inventory/new-2026-subaru-outback-wilderness-awd-wagon-jf2burkd5ty533549/
 "Lou Fusz Subaru St. Louis",JF2BURKD6TY535083,2026,Subaru,OUTBACK,Wilderness,"At Dealership",S26507,2026-05-14,https://www.subaru.fusz.com/inventory/new-2026-subaru-outback-wilderness-awd-wagon-jf2burkd6ty535083/
@@ -22,7 +8,6 @@
 "Lou Fusz Subaru St. Louis",4S4GUHM67T3788855,2026,Subaru,CROSSTREK,Limited,"At Dealership",S26673,2026-06-11,https://www.subaru.fusz.com/inventory/new-2026-subaru-crosstrek-limited-awd-5-door-4s4guhm67t3788855/
 "Lou Fusz Subaru St. Louis",JF2BURGD8TY551584,2026,Subaru,OUTBACK,"Limited XT","At Dealership",S26719,2026-07-09,https://www.subaru.fusz.com/inventory/new-2026-subaru-outback-limited-xt-awd-wagon-jf2burgd8ty551584/
 "Lou Fusz Subaru St. Louis",JF2BUPBD3TY565596,2026,Subaru,OUTBACK,Premium,"At Dealership",S26781,2026-08-06,https://www.subaru.fusz.com/inventory/new-2026-subaru-outback-premium-awd-wagon-jf2bupbd3ty565596/
-"Lou Fusz Subaru St. Louis",JF2BUPBDXTY577907,2026,Subaru,OUTBACK,Premium,"At Dealership",S26920,2026-09-02,https://www.subaru.fusz.com/inventory/new-2026-subaru-outback-premium-awd-wagon-jf2bupbdxty577907/
 "Lou Fusz Subaru St. Louis",JF2BUPDD4TY512063,2026,Subaru,OUTBACK,Limited,"At Dealership",S26803,2026-07-21,https://www.subaru.fusz.com/inventory/new-2026-subaru-outback-limited-awd-wagon-jf2bupdd4ty512063/
 "Lou Fusz Subaru St. Louis",JF2BUPBD9TY509842,2026,Subaru,OUTBACK,Premium,"At Dealership",S26865,2026-07-31,https://www.subaru.fusz.com/inventory/new-2026-subaru-outback-premium-awd-wagon-jf2bupbd9ty509842/
 "Lou Fusz Subaru St. Louis",JF1VBAN64T9812572,2026,Subaru,WRX,Limited,"At Dealership",S26941,2026-09-14,https://www.subaru.fusz.com/inventory/new-2026-subaru-wrx-limited-awd-4-door-jf1vban64t9812572/
@@ -56,7 +41,7 @@
 "Lou Fusz Subaru St. Louis",JF1GUHBC0V8211528,2027,Subaru,IMPREZA,Base,"In Transit",S27061,2026-11-23,https://www.subaru.fusz.com/inventory/new-2027-subaru-impreza-base-awd-5-door-jf1guhbc0v8211528/
 "Lou Fusz Subaru St. Louis",JF1GUHBC9V8213763,2027,Subaru,IMPREZA,Base,"In Transit",S27102,2026-12-07,https://www.subaru.fusz.com/inventory/new-2027-subaru-impreza-base-awd-5-door-jf1guhbc9v8213763/
 "Lou Fusz Subaru St. Louis",JF1GUHBCXV8207826,2027,Subaru,IMPREZA,Base,"At Dealership",S27059,2026-12-12,https://www.subaru.fusz.com/inventory/new-2027-subaru-impreza-base-awd-5-door-jf1guhbcxv8207826/
-"Lou Fusz Subaru St. Louis",JF2GUSGD2V8215333,2027,Subaru,CROSSTREK,"Sport Hybrid","In Transit",S27078,2026-12-01,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-sport-hybrid-awd-5-door-jf2gusgd2v8215333/
+"Lou Fusz Subaru St. Louis",JF2GUSGD2V8215333,2027,Subaru,CROSSTREK,"Sport Hybrid","In Transit",S27078,2026-12-23,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-sport-hybrid-awd-5-door-jf2gusgd2v8215333/
 "Lou Fusz Subaru St. Louis",JF2GUSGD3V8205779,2027,Subaru,CROSSTREK,"Sport Hybrid","At Dealership",S27052,2026-12-12,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-sport-hybrid-awd-5-door-jf2gusgd3v8205779/
 "Lou Fusz Subaru St. Louis",JF1GUHJC0V8208050,2027,Subaru,IMPREZA,RS,"At Dealership",S27054,2026-12-12,https://www.subaru.fusz.com/inventory/new-2027-subaru-impreza-rs-awd-5-door-jf1guhjc0v8208050/
 "Lou Fusz Subaru St. Louis",JF2GUSGD3V8215051,2027,Subaru,CROSSTREK,"Sport Hybrid","In Transit",S27083,2026-12-02,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-sport-hybrid-awd-5-door-jf2gusgd3v8215051/
@@ -65,12 +50,12 @@
 "Lou Fusz Subaru St. Louis",JF1GUHJC5V8210750,2027,Subaru,IMPREZA,RS,"In Transit",S27100,2026-12-07,https://www.subaru.fusz.com/inventory/new-2027-subaru-impreza-rs-awd-5-door-jf1guhjc5v8210750/
 "Lou Fusz Subaru St. Louis",JF1VBAH66T9818286,2026,Subaru,WRX,Premium,"At Dealership",S261232,2026-12-12,https://www.subaru.fusz.com/inventory/new-2026-subaru-wrx-premium-awd-4-door-jf1vbah66t9818286/
 "Lou Fusz Subaru St. Louis",JF2GUSND3V8213643,2027,Subaru,CROSSTREK,"Limited Hybrid","At Dealership",S27062,2026-12-12,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-awd-5-door-jf2gusnd3v8213643/
-"Lou Fusz Subaru St. Louis",JF2GUSND4V8215093,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",S27076,2026-12-01,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-awd-5-door-jf2gusnd4v8215093/
-"Lou Fusz Subaru St. Louis",JF2GUSND5V8215037,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",S27075,2026-12-01,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-awd-5-door-jf2gusnd5v8215037/
-"Lou Fusz Subaru St. Louis",JF2GUSND5V8215314,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",S27077,2026-12-01,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-awd-5-door-jf2gusnd5v8215314/
+"Lou Fusz Subaru St. Louis",JF2GUSND4V8215093,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",S27076,2026-12-23,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-awd-5-door-jf2gusnd4v8215093/
+"Lou Fusz Subaru St. Louis",JF2GUSND5V8215037,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",S27075,2026-12-23,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-awd-5-door-jf2gusnd5v8215037/
+"Lou Fusz Subaru St. Louis",JF2GUSND5V8215314,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",S27077,2026-12-23,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-awd-5-door-jf2gusnd5v8215314/
 "Lou Fusz Subaru St. Louis",JF1VBAN68T8817876,2026,Subaru,WRX,Limited,"At Dealership",S261223,2026-12-12,https://www.subaru.fusz.com/inventory/new-2026-subaru-wrx-limited-awd-4-door-jf1vban68t8817876/
 "Lou Fusz Subaru St. Louis",JF1VBAZ63T9818924,2026,Subaru,WRX,tS,"In Transit",S261246,2026-12-02,https://www.subaru.fusz.com/inventory/new-2026-subaru-wrx-ts-awd-4-door-jf1vbaz63t9818924/
-"Lou Fusz Subaru St. Louis",JF2BUPAD7VY464601,2027,Subaru,OUTBACK,Premium,"In Transit",S27080,2026-12-01,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-premium-awd-wagon-jf2bupad7vy464601/
+"Lou Fusz Subaru St. Louis",JF2BUPAD7VY464601,2027,Subaru,OUTBACK,Premium,"In Transit",S27080,2026-12-23,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-premium-awd-wagon-jf2bupad7vy464601/
 "Lou Fusz Subaru St. Louis",JF2BUPAD7VY464727,2027,Subaru,OUTBACK,Premium,"In Transit",S27112,2026-12-08,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-premium-awd-wagon-jf2bupad7vy464727/
 "Lou Fusz Subaru St. Louis",JF2BUPAD9VY463742,2027,Subaru,OUTBACK,Premium,"In Transit",S27107,2026-12-07,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-premium-awd-wagon-jf2bupad9vy463742/
 "Lou Fusz Subaru St. Louis",JF2BUPADXVY458467,2027,Subaru,OUTBACK,Premium,"In Transit",S27084,2026-12-02,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-premium-awd-wagon-jf2bupadxvy458467/
@@ -79,7 +64,7 @@
 "Lou Fusz Subaru St. Louis",JF2BUPDD7VY458048,2027,Subaru,OUTBACK,Limited,"In Transit",S27104,2026-12-07,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-limited-awd-wagon-jf2bupdd7vy458048/
 "Lou Fusz Subaru St. Louis",JF2BUPDD8VY462481,2027,Subaru,OUTBACK,Limited,"In Transit",S27106,2026-12-07,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-limited-awd-wagon-jf2bupdd8vy462481/
 "Lou Fusz Subaru St. Louis",JF2BUPED2VY456352,2027,Subaru,OUTBACK,Touring,"In Transit",S27103,2026-12-07,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-touring-awd-wagon-jf2buped2vy456352/
-"Lou Fusz Subaru St. Louis",JF2BUPEDXVY464389,2027,Subaru,OUTBACK,Touring,"In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-touring-wagon-jf2bupedxvy464389/
+"Lou Fusz Subaru St. Louis",JF2BUPEDXVY464389,2027,Subaru,OUTBACK,Touring,"In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-touring-wagon-jf2bupedxvy464389/
 "Lou Fusz Subaru St. Louis",JF2BUPRD2VY464722,2027,Subaru,OUTBACK,Base,"In Transit",S27081,2026-12-01,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-base-awd-wagon-jf2buprd2vy464722/
 "Lou Fusz Subaru St. Louis",JF2BUPRD9VY462160,2027,Subaru,OUTBACK,Base,"In Transit",S27085,2026-12-02,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-base-awd-wagon-jf2buprd9vy462160/
 "Lou Fusz Subaru St. Louis",JF2BURGD2VY463486,2027,Subaru,OUTBACK,"Limited XT","In Transit",S27117,2026-12-09,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-limited-xt-awd-wagon-jf2burgd2vy463486/
@@ -99,7 +84,7 @@
 "Lou Fusz Subaru St. Louis",4S4WMAKD6V3409884,2027,Subaru,ASCENT,"Touring 7-Passenger","At Dealership",S27066,2026-12-03,https://www.subaru.fusz.com/inventory/new-2027-subaru-ascent-touring-7-passenger-awd-suv-4s4wmakd6v3409884/
 "Lou Fusz Subaru St. Louis",4S4WMALD0V3409927,2027,Subaru,ASCENT,"Onyx Edition Touring 7-Passenger","At Dealership",S27064,2026-12-03,https://www.subaru.fusz.com/inventory/new-2027-subaru-ascent-onyx-edition-touring-7-passenger-awd-suv-4s4wmald0v3409927/
 "Lou Fusz Subaru St. Louis",4S4GUHD61V3707321,2027,Subaru,CROSSTREK,Premium,"At Dealership",S27072,2026-11-21,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-premium-awd-5-door-4s4guhd61v3707321/
-"Lou Fusz Subaru St. Louis",JF2BURJD0TY611396,2026,Subaru,OUTBACK,"Touring XT","At Dealership",S261236,2026-11-24,https://www.subaru.fusz.com/inventory/new-2026-subaru-outback-touring-xt-awd-wagon-jf2burjd0ty611396/
+"Lou Fusz Subaru St. Louis",JF2BURJD0TY611396,2026,Subaru,OUTBACK,"Touring XT","At Dealership",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2026-subaru-outback-touring-xt-wagon-jf2burjd0ty611396/
 "Lou Fusz Subaru St. Louis",4S4GUHB62V3727547,2027,Subaru,CROSSTREK,Base,"At Dealership",S27093,2026-12-16,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-base-awd-5-door-4s4guhb62v3727547/
 "Lou Fusz Subaru St. Louis",4S4GUHD63V3726338,2027,Subaru,CROSSTREK,Premium,"At Dealership",S27109,2026-12-16,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-premium-awd-5-door-4s4guhd63v3726338/
 "Lou Fusz Subaru St. Louis",4S4GUHD65V3728057,2027,Subaru,CROSSTREK,Premium,"At Dealership",S27099,2026-12-16,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-premium-awd-5-door-4s4guhd65v3728057/
@@ -118,48 +103,62 @@
 "Lou Fusz Subaru St. Louis",4S4SLDB60T3186680,2026,Subaru,FORESTER,Premium,"At Dealership",S261243,2026-11-30,https://www.subaru.fusz.com/inventory/new-2026-subaru-forester-premium-awd-suv-4s4sldb60t3186680/
 "Lou Fusz Subaru St. Louis",4S4WMAGDXV3401912,2027,Subaru,ASCENT,"Limited 7-Passenger","At Dealership",S27073,2026-11-30,https://www.subaru.fusz.com/inventory/new-2027-subaru-ascent-limited-7-passenger-awd-suv-4s4wmagdxv3401912/
 "Lou Fusz Subaru St. Louis",4S4GUHD61V3707738,2027,Subaru,CROSSTREK,Premium,"At Dealership",S27086,2026-12-02,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-premium-awd-5-door-4s4guhd61v3707738/
-"Lou Fusz Subaru St. Louis",4S4GUHD60V3730668,2027,Subaru,CROSSTREK,Premium,"In Transit",S27146,2026-12-17,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-premium-awd-5-door-4s4guhd60v3730668/
-"Lou Fusz Subaru St. Louis",4S4GUHD60V3731433,2027,Subaru,CROSSTREK,Premium,"In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-premium-5-door-4s4guhd60v3731433/
-"Lou Fusz Subaru St. Louis",4S4GUHD60V3731867,2027,Subaru,CROSSTREK,Premium,"In Transit",S27144,2026-12-16,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-premium-awd-5-door-4s4guhd60v3731867/
+"Lou Fusz Subaru St. Louis",4S4GUHD60V3730668,2027,Subaru,CROSSTREK,Premium,"In Transit",S27146,2026-12-23,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-premium-awd-5-door-4s4guhd60v3730668/
+"Lou Fusz Subaru St. Louis",4S4GUHD60V3731433,2027,Subaru,CROSSTREK,Premium,"In Transit",S27161,2026-12-23,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-premium-awd-5-door-4s4guhd60v3731433/
+"Lou Fusz Subaru St. Louis",4S4GUHD60V3731867,2027,Subaru,CROSSTREK,Premium,"In Transit",S27144,2026-12-23,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-premium-awd-5-door-4s4guhd60v3731867/
 "Lou Fusz Subaru St. Louis",4S4GUHD62V3730901,2027,Subaru,CROSSTREK,Premium,"At Dealership",S27128,2026-12-19,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-premium-awd-5-door-4s4guhd62v3730901/
 "Lou Fusz Subaru St. Louis",4S4GUHD69V3732046,2027,Subaru,CROSSTREK,Premium,"At Dealership",S27137,2026-12-19,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-premium-awd-5-door-4s4guhd69v3732046/
 "Lou Fusz Subaru St. Louis",4S4SLDB60V3011655,2027,Subaru,FORESTER,Premium,"In Transit",S27151,2026-12-21,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-awd-suv-4s4sldb60v3011655/
-"Lou Fusz Subaru St. Louis",4S4SLDD65V3010367,2027,Subaru,FORESTER,Premium,"In Transit",S27142,2026-12-15,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-awd-suv-4s4sldd65v3010367/
-"Lou Fusz Subaru St. Louis",4S4SLDD65V3010689,2027,Subaru,FORESTER,Premium,"In Transit",S27132,2026-12-14,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-awd-suv-4s4sldd65v3010689/
+"Lou Fusz Subaru St. Louis",4S4SLDD65V3010367,2027,Subaru,FORESTER,Premium,"In Transit",S27142,2026-12-23,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-awd-suv-4s4sldd65v3010367/
+"Lou Fusz Subaru St. Louis",4S4SLDD65V3010689,2027,Subaru,FORESTER,Premium,"In Transit",S27132,2026-12-23,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-awd-suv-4s4sldd65v3010689/
 "Lou Fusz Subaru St. Louis",4S4SLDD66V3010085,2027,Subaru,FORESTER,Premium,"At Dealership",S27131,2026-12-19,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-awd-suv-4s4sldd66v3010085/
 "Lou Fusz Subaru St. Louis",4S4SLDD66V3010443,2027,Subaru,FORESTER,Premium,"In Transit",S27150,2026-12-21,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-awd-suv-4s4sldd66v3010443/
 "Lou Fusz Subaru St. Louis",4S4SLDD66V3011740,2027,Subaru,FORESTER,Premium,"In Transit",S27143,2026-12-16,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-awd-suv-4s4sldd66v3011740/
 "Lou Fusz Subaru St. Louis",4S4SLDR63V3010506,2027,Subaru,FORESTER,Limited,"In Transit",S27154,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-limited-awd-suv-4s4sldr63v3010506/
 "Lou Fusz Subaru St. Louis",4S4SLSE72V3009611,2027,Subaru,FORESTER,"Premium Hybrid","In Transit",S27141,2026-12-15,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-hybrid-awd-suv-4s4slse72v3009611/
-"Lou Fusz Subaru St. Louis",4S4SLSJ76V3009312,2027,Subaru,FORESTER,"Sport Hybrid","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-sport-hybrid-suv-4s4slsj76v3009312/
+"Lou Fusz Subaru St. Louis",4S4SLSJ76V3009312,2027,Subaru,FORESTER,"Sport Hybrid","In Transit",S27157,2026-12-23,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-sport-hybrid-awd-suv-4s4slsj76v3009312/
 "Lou Fusz Subaru St. Louis",4S4SLSJ7XV3011323,2027,Subaru,FORESTER,"Sport Hybrid","In Transit",S27155,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-sport-hybrid-awd-suv-4s4slsj7xv3011323/
-"Lou Fusz Subaru St. Louis",4S4SLSL72V3009739,2027,Subaru,FORESTER,"Wilderness Hybrid","In Transit",S27130,2026-12-14,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-wilderness-hybrid-awd-suv-4s4slsl72v3009739/
-"Lou Fusz Subaru St. Louis",4S4SLSR72V3009554,2027,Subaru,FORESTER,"Limited Hybrid","In Transit",S27138,2026-12-15,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-limited-hybrid-awd-suv-4s4slsr72v3009554/
-"Lou Fusz Subaru St. Louis",4S4SLST78V3009602,2027,Subaru,FORESTER,"Touring Hybrid","In Transit",S27140,2026-12-15,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-touring-hybrid-awd-suv-4s4slst78v3009602/
-"Lou Fusz Subaru St. Louis",4S4GUHD66V3735552,2027,Subaru,CROSSTREK,Premium,"In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-premium-5-door-4s4guhd66v3735552/
+"Lou Fusz Subaru St. Louis",4S4SLSL72V3009739,2027,Subaru,FORESTER,"Wilderness Hybrid","In Transit",S27130,2026-12-23,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-wilderness-hybrid-awd-suv-4s4slsl72v3009739/
+"Lou Fusz Subaru St. Louis",4S4SLSR72V3009554,2027,Subaru,FORESTER,"Limited Hybrid","In Transit",S27138,2026-12-23,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-limited-hybrid-awd-suv-4s4slsr72v3009554/
+"Lou Fusz Subaru St. Louis",4S4SLST78V3009602,2027,Subaru,FORESTER,"Touring Hybrid","In Transit",S27140,2026-12-23,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-touring-hybrid-awd-suv-4s4slst78v3009602/
+"Lou Fusz Subaru St. Louis",4S4GUHD66V3735552,2027,Subaru,CROSSTREK,Premium,"In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-premium-5-door-4s4guhd66v3735552/
 "Lou Fusz Subaru St. Louis",4S4SLDD67V3013271,2027,Subaru,FORESTER,Premium,"In Transit",S27149,2026-12-18,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-awd-suv-4s4sldd67v3013271/
-"Lou Fusz Subaru St. Louis",4S4SLDD67V3013447,2027,Subaru,FORESTER,Premium,"In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-suv-4s4sldd67v3013447/
+"Lou Fusz Subaru St. Louis",4S4SLDD67V3013447,2027,Subaru,FORESTER,Premium,"In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-suv-4s4sldd67v3013447/
 "Lou Fusz Subaru St. Louis",4S4SLDL63V3013785,2027,Subaru,FORESTER,Wilderness,"In Transit",S27152,2026-12-21,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-wilderness-awd-suv-4s4sldl63v3013785/
-"Lou Fusz Subaru St. Louis",4S4SLDL64V3013228,2027,Subaru,FORESTER,Wilderness,"In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-wilderness-suv-4s4sldl64v3013228/
-"Lou Fusz Subaru St. Louis",4S4SLDR6XV3016223,2027,Subaru,FORESTER,Limited,"In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-limited-suv-4s4sldr6xv3016223/
-"Lou Fusz Subaru St. Louis",4S4SLSE75V3013667,2027,Subaru,FORESTER,"Premium Hybrid","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-hybrid-suv-4s4slse75v3013667/
-"Lou Fusz Subaru St. Louis",4S4SLSE76V3016464,2027,Subaru,FORESTER,"Premium Hybrid","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-hybrid-suv-4s4slse76v3016464/
-"Lou Fusz Subaru St. Louis",4S4SLSE7XV3015768,2027,Subaru,FORESTER,"Premium Hybrid","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-hybrid-suv-4s4slse7xv3015768/
-"Lou Fusz Subaru St. Louis",4S4SLSE7XV3016080,2027,Subaru,FORESTER,"Premium Hybrid","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-hybrid-suv-4s4slse7xv3016080/
+"Lou Fusz Subaru St. Louis",4S4SLDL64V3013228,2027,Subaru,FORESTER,Wilderness,"In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-wilderness-suv-4s4sldl64v3013228/
+"Lou Fusz Subaru St. Louis",4S4SLDR6XV3016223,2027,Subaru,FORESTER,Limited,"In Transit",S27159,2026-12-23,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-limited-awd-suv-4s4sldr6xv3016223/
+"Lou Fusz Subaru St. Louis",4S4SLSE75V3013667,2027,Subaru,FORESTER,"Premium Hybrid","In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-hybrid-suv-4s4slse75v3013667/
+"Lou Fusz Subaru St. Louis",4S4SLSE76V3016464,2027,Subaru,FORESTER,"Premium Hybrid","In Transit",S27160,2026-12-23,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-hybrid-awd-suv-4s4slse76v3016464/
+"Lou Fusz Subaru St. Louis",4S4SLSE7XV3015768,2027,Subaru,FORESTER,"Premium Hybrid","In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-hybrid-suv-4s4slse7xv3015768/
+"Lou Fusz Subaru St. Louis",4S4SLSE7XV3016080,2027,Subaru,FORESTER,"Premium Hybrid","In Transit",S27158,2026-12-23,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-hybrid-awd-suv-4s4slse7xv3016080/
 "Lou Fusz Subaru St. Louis",4S4SLSL74V3013615,2027,Subaru,FORESTER,"Wilderness Hybrid","In Transit",S27145,2026-12-17,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-wilderness-hybrid-awd-suv-4s4slsl74v3013615/
-"Lou Fusz Subaru St. Louis",4S4SLSL7XV3016454,2027,Subaru,FORESTER,"Wilderness Hybrid","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-wilderness-hybrid-suv-4s4slsl7xv3016454/
-"Lou Fusz Subaru St. Louis",4S4SLST78V3013794,2027,Subaru,FORESTER,"Touring Hybrid","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-touring-hybrid-suv-4s4slst78v3013794/
-"Lou Fusz Subaru St. Louis",JF1GUHBC6V8221903,2027,Subaru,IMPREZA,Base,"In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-impreza-base-5-door-jf1guhbc6v8221903/
-"Lou Fusz Subaru St. Louis",JF1VBAH60T9820924,2026,Subaru,WRX,Premium,"In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2026-subaru-wrx-premium-4-door-jf1vbah60t9820924/
-"Lou Fusz Subaru St. Louis",JF1VBAH65T9820398,2026,Subaru,WRX,Base,"In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2026-subaru-wrx-base-4-door-jf1vbah65t9820398/
-"Lou Fusz Subaru St. Louis",JF1VBAZ61T9820218,2026,Subaru,WRX,tS,"In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2026-subaru-wrx-ts-4-door-jf1vbaz61t9820218/
-"Lou Fusz Subaru St. Louis",JF1VBAZ67T9820627,2026,Subaru,WRX,tS,"In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2026-subaru-wrx-ts-4-door-jf1vbaz67t9820627/
-"Lou Fusz Subaru St. Louis",JF2BUPBD6VY475474,2027,Subaru,OUTBACK,Premium,"In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-premium-wagon-jf2bupbd6vy475474/
-"Lou Fusz Subaru St. Louis",JF2BUPBD7VY476004,2027,Subaru,OUTBACK,Premium,"In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-premium-wagon-jf2bupbd7vy476004/
-"Lou Fusz Subaru St. Louis",JF2BUPDD1VY476349,2027,Subaru,OUTBACK,Limited,"In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-limited-wagon-jf2bupdd1vy476349/
-"Lou Fusz Subaru St. Louis",JF2BUPDD3VY480032,2027,Subaru,OUTBACK,Limited,"In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-limited-wagon-jf2bupdd3vy480032/
-"Lou Fusz Subaru St. Louis",JF2BUPDD9VY473196,2027,Subaru,OUTBACK,Limited,"In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-limited-wagon-jf2bupdd9vy473196/
-"Lou Fusz Subaru St. Louis",JF2BUPED2VY479291,2027,Subaru,OUTBACK,Touring,"In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-touring-wagon-jf2buped2vy479291/
-"Lou Fusz Subaru St. Louis",JF2BUPRDXVY468968,2027,Subaru,OUTBACK,Base,"In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-base-wagon-jf2buprdxvy468968/
-"Lou Fusz Subaru St. Louis",JF2BURJD1VY477047,2027,Subaru,OUTBACK,"Touring XT","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-touring-xt-wagon-jf2burjd1vy477047/
-"Lou Fusz Subaru St. Louis",JF2BURJD2VY476781,2027,Subaru,OUTBACK,"Touring XT","In Transit",,2026-12-22,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-touring-xt-wagon-jf2burjd2vy476781/
+"Lou Fusz Subaru St. Louis",4S4SLSL7XV3016454,2027,Subaru,FORESTER,"Wilderness Hybrid","In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-wilderness-hybrid-suv-4s4slsl7xv3016454/
+"Lou Fusz Subaru St. Louis",4S4SLST78V3013794,2027,Subaru,FORESTER,"Touring Hybrid","In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-touring-hybrid-suv-4s4slst78v3013794/
+"Lou Fusz Subaru St. Louis",JF1GUHBC6V8221903,2027,Subaru,IMPREZA,Base,"In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-impreza-base-5-door-jf1guhbc6v8221903/
+"Lou Fusz Subaru St. Louis",JF1VBAH60T9820924,2026,Subaru,WRX,Premium,"In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2026-subaru-wrx-premium-4-door-jf1vbah60t9820924/
+"Lou Fusz Subaru St. Louis",JF1VBAH65T9820398,2026,Subaru,WRX,Base,"In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2026-subaru-wrx-base-4-door-jf1vbah65t9820398/
+"Lou Fusz Subaru St. Louis",JF1VBAZ61T9820218,2026,Subaru,WRX,tS,"In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2026-subaru-wrx-ts-4-door-jf1vbaz61t9820218/
+"Lou Fusz Subaru St. Louis",JF1VBAZ67T9820627,2026,Subaru,WRX,tS,"In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2026-subaru-wrx-ts-4-door-jf1vbaz67t9820627/
+"Lou Fusz Subaru St. Louis",JF2BUPBD6VY475474,2027,Subaru,OUTBACK,Premium,"In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-premium-wagon-jf2bupbd6vy475474/
+"Lou Fusz Subaru St. Louis",JF2BUPBD7VY476004,2027,Subaru,OUTBACK,Premium,"In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-premium-wagon-jf2bupbd7vy476004/
+"Lou Fusz Subaru St. Louis",JF2BUPDD1VY476349,2027,Subaru,OUTBACK,Limited,"In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-limited-wagon-jf2bupdd1vy476349/
+"Lou Fusz Subaru St. Louis",JF2BUPDD3VY480032,2027,Subaru,OUTBACK,Limited,"In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-limited-wagon-jf2bupdd3vy480032/
+"Lou Fusz Subaru St. Louis",JF2BUPDD9VY473196,2027,Subaru,OUTBACK,Limited,"In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-limited-wagon-jf2bupdd9vy473196/
+"Lou Fusz Subaru St. Louis",JF2BUPED2VY479291,2027,Subaru,OUTBACK,Touring,"In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-touring-wagon-jf2buped2vy479291/
+"Lou Fusz Subaru St. Louis",JF2BUPRDXVY468968,2027,Subaru,OUTBACK,Base,"In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-base-wagon-jf2buprdxvy468968/
+"Lou Fusz Subaru St. Louis",JF2BURJD1VY477047,2027,Subaru,OUTBACK,"Touring XT","In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-touring-xt-wagon-jf2burjd1vy477047/
+"Lou Fusz Subaru St. Louis",JF2BURJD2VY476781,2027,Subaru,OUTBACK,"Touring XT","In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-touring-xt-wagon-jf2burjd2vy476781/
+"Lou Fusz Subaru St. Louis",JF2BURLD5VY476075,2027,Subaru,OUTBACK,Wilderness,"In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-outback-wilderness-wagon-jf2burld5vy476075/
+"Lou Fusz Subaru St. Louis",JF2GUSGD7V8217885,2027,Subaru,CROSSTREK,"Sport Hybrid","In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-sport-hybrid-5-door-jf2gusgd7v8217885/
+"Lou Fusz Subaru St. Louis",JF2GUSGD8V8222755,2027,Subaru,CROSSTREK,"Sport Hybrid","In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-sport-hybrid-5-door-jf2gusgd8v8222755/
+"Lou Fusz Subaru St. Louis",JF2GUSGD9V8222716,2027,Subaru,CROSSTREK,"Sport Hybrid","In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-sport-hybrid-5-door-jf2gusgd9v8222716/
+"Lou Fusz Subaru St. Louis",JF2GUSND0V8221196,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-5-door-jf2gusnd0v8221196/
+"Lou Fusz Subaru St. Louis",JF2GUSND4V8220861,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-5-door-jf2gusnd4v8220861/
+"Lou Fusz Subaru St. Louis",JF2GUSND4V8221377,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-5-door-jf2gusnd4v8221377/
+"Lou Fusz Subaru St. Louis",JF2GUSND4V8221976,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-5-door-jf2gusnd4v8221976/
+"Lou Fusz Subaru St. Louis",JF2GUSND4V8222397,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-5-door-jf2gusnd4v8222397/
+"Lou Fusz Subaru St. Louis",JF2GUSND5V8220948,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-5-door-jf2gusnd5v8220948/
+"Lou Fusz Subaru St. Louis",JF2GUSND5V8221209,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-5-door-jf2gusnd5v8221209/
+"Lou Fusz Subaru St. Louis",JF2GUSNDXV8217916,2027,Subaru,CROSSTREK,"Limited Hybrid","In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-crosstrek-limited-hybrid-5-door-jf2gusndxv8217916/
+"Lou Fusz Subaru St. Louis",4S4SLSE72V3008782,2027,Subaru,FORESTER,"Premium Hybrid","In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-premium-hybrid-suv-4s4slse72v3008782/
+"Lou Fusz Subaru St. Louis",4S4SLSJ73V3013513,2027,Subaru,FORESTER,"Sport Hybrid","In Transit",,2026-12-24,https://www.subaru.fusz.com/inventory/new-2027-subaru-forester-sport-hybrid-suv-4s4slsj73v3013513/
