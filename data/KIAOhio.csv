@@ -1,54 +1,4 @@
 "Dealership Name",VIN,Year,Make,Model,Trim,"Vehicle Status","Stock Number","Date In stock","VDP URLs"
-"KIA Ohio",KNDNB5KA8V6211518,2027,Kia,"Carnival MPV Hybrid",LXS,"At Dealership",L270324,2026-10-08,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-lxs-fwd-minivan-kndnb5ka8v6211518/
-"KIA Ohio",KNDCR3JEXV5397886,2027,Kia,Niro,EX,"At Dealership",L270327,2026-10-01,https://www.loufuszkia.com/inventory/new-2027-kia-niro-ex-fwd-mpv-kndcr3jexv5397886/
-"KIA Ohio",KNDNC5K32V6673085,2027,Kia,"Carnival MPV",EX,"At Dealership",L270330,2026-10-08,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k32v6673085/
-"KIA Ohio",5XYPDESA8VG058445,2027,Kia,"Telluride Hybrid","X-LINE SX","At Dealership",L270326,2026-09-29,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-awd-5dr-sport-utility-5xypdesa8vg058445/
-"KIA Ohio",5XYPCESA5VG055411,2027,Kia,"Telluride Hybrid",EX,"At Dealership",L270335,2026-09-29,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-ex-awd-5dr-sport-utility-5xypcesa5vg055411/
-"KIA Ohio",5XYK3CDF6VG475282,2027,Kia,Sportage,EX,"At Dealership",L270339,2026-09-22,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-awd-5dr-sport-utility-5xyk3cdf6vg475282/
-"KIA Ohio",5XYPDESA7VG059697,2027,Kia,"Telluride Hybrid","X-LINE SX","At Dealership",L270340,2026-09-29,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-awd-5dr-sport-utility-5xypdesa7vg059697/
-"KIA Ohio",5XYK3CDF8VG479656,2027,Kia,Sportage,EX,"At Dealership",L270343,2026-09-28,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-awd-5dr-sport-utility-5xyk3cdf8vg479656/
-"KIA Ohio",5XYPDESA8VG056758,2027,Kia,"Telluride Hybrid","X-LINE SX","At Dealership",L270344,2026-09-30,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-awd-5dr-sport-utility-5xypdesa8vg056758/
-"KIA Ohio",5XYPDESA7VG061496,2027,Kia,"Telluride Hybrid","X-LINE SX","At Dealership",L270351,2026-09-28,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-awd-5dr-sport-utility-5xypdesa7vg061496/
-"KIA Ohio",KNDELCD33V5036388,2027,Kia,Seltos,S,"At Dealership",L270350,2026-10-08,https://www.loufuszkia.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd33v5036388/
-"KIA Ohio",KNDNC5KA2V6214315,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",L270356,2026-10-21,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka2v6214315/
-"KIA Ohio",KNDNE5KA4V6225357,2027,Kia,"Carnival MPV Hybrid","SX Prestige","At Dealership",L270362,2026-10-21,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-prestige-fwd-minivan-kndne5ka4v6225357/
-"KIA Ohio",7YAPCDDG7VY011924,2027,Kia,"Sportage Hybrid",EX,"At Dealership",L270360,2026-09-30,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-hybrid-ex-awd-5dr-sport-utility-7yapcddg7vy011924/
-"KIA Ohio",KNAG64J78V5532152,2027,Kia,K5,GT-Line,"At Dealership",L270366,2026-10-16,https://www.loufuszkia.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j78v5532152/
-"KIA Ohio",KNDPV3DG0V7464445,2027,Kia,"Sportage Hybrid",EX,"At Dealership",L270369,2026-10-21,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-hybrid-ex-fwd-5dr-sport-utility-kndpv3dg0v7464445/
-"KIA Ohio",5XYK6CDF1VG487489,2027,Kia,Sportage,X-Line,"At Dealership",L270372,2026-10-07,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-x-line-awd-5dr-sport-utility-5xyk6cdf1vg487489/
-"KIA Ohio",5XYPLESA3VG063345,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270370,2026-10-05,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa3vg063345/
-"KIA Ohio",5XYPLESA8VG061591,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270375,2026-10-15,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa8vg061591/
-"KIA Ohio",KNDEECD71V7073280,2027,Kia,Seltos,"X-Line SX","At Dealership",L270371,2026-10-21,https://www.loufuszkia.com/inventory/new-2027-kia-seltos-x-line-sx-awd-5dr-sport-utility-kndeecd71v7073280/
-"KIA Ohio",KNDPV3DF8V7552649,2027,Kia,Sportage,EX,"At Dealership",L270374,2026-10-21,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-kndpv3df8v7552649/
-"KIA Ohio",KNDPVDDG1V7465268,2027,Kia,"Sportage Hybrid",EX,"At Dealership",L270373,2026-10-27,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-hybrid-ex-awd-5dr-sport-utility-kndpvddg1v7465268/
-"KIA Ohio",5XYK3CDF9VG485224,2027,Kia,Sportage,EX,"At Dealership",L270382,2026-10-15,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-awd-5dr-sport-utility-5xyk3cdf9vg485224/
-"KIA Ohio",KNDCP3JE6V5394232,2027,Kia,Niro,S,"At Dealership",L270378,2026-10-16,https://www.loufuszkia.com/inventory/new-2027-kia-niro-s-fwd-mpv-kndcp3je6v5394232/
-"KIA Ohio",KNDEDCD3XV5041472,2027,Kia,Seltos,"X-Line S","At Dealership",L270383,2026-10-16,https://www.loufuszkia.com/inventory/new-2027-kia-seltos-x-line-s-awd-5dr-sport-utility-kndedcd3xv5041472/
-"KIA Ohio",KNDEDCD3XV5041939,2027,Kia,Seltos,"X-Line S","At Dealership",L270386,2026-10-16,https://www.loufuszkia.com/inventory/new-2027-kia-seltos-x-line-s-awd-5dr-sport-utility-kndedcd3xv5041939/
-"KIA Ohio",KNDNC5KA7V6229103,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",L270387,2026-10-29,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka7v6229103/
-"KIA Ohio",3KPFW4DE8VE424207,2027,Kia,K4,GT-Line,"At Dealership",L270379,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-k4-gt-line-fwd-4-door-sedan-3kpfw4de8ve424207/
-"KIA Ohio",KNDNE5KA4V6227982,2027,Kia,"Carnival MPV Hybrid","SX Prestige","At Dealership",L270385,2026-10-29,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-prestige-fwd-minivan-kndne5ka4v6227982/
-"KIA Ohio",KNDNE5KA7V6227569,2027,Kia,"Carnival MPV Hybrid","SX Prestige","At Dealership",L270384,2026-10-29,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-prestige-fwd-minivan-kndne5ka7v6227569/
-"KIA Ohio",5XYK6CDF7VG490462,2027,Kia,Sportage,X-Line,"At Dealership",L270397,2026-10-16,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-x-line-awd-5dr-sport-utility-5xyk6cdf7vg490462/
-"KIA Ohio",5XYK6CDF7VG490929,2027,Kia,Sportage,X-Line,"At Dealership",L270395,2026-10-21,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-x-line-awd-5dr-sport-utility-5xyk6cdf7vg490929/
-"KIA Ohio",5XYPLESA0VG066624,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270402,2026-10-20,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa0vg066624/
-"KIA Ohio",5XYPLESA1VG065997,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270393,2026-10-16,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa1vg065997/
-"KIA Ohio",3KPFT4DE0VE441351,2027,Kia,K4,LXS,"At Dealership",L270403,2026-10-26,https://www.loufuszkia.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4de0ve441351/
-"KIA Ohio",3KPFT4DE2VE441383,2027,Kia,K4,LX,"At Dealership",L270404,2026-10-26,https://www.loufuszkia.com/inventory/new-2027-kia-k4-lx-fwd-4-door-sedan-3kpft4de2ve441383/
-"KIA Ohio",KNDNC5KA7V6232969,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",L270407,2026-10-06,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka7v6232969/
-"KIA Ohio",5XYPD5SA6VG066916,2027,Kia,"Telluride Hybrid",SX,"At Dealership",L270409,2026-10-20,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-sx-fwd-5dr-sport-utility-5xypd5sa6vg066916/
-"KIA Ohio",KNDCP3JE4V5405258,2027,Kia,Niro,LX,"At Dealership",L270446,2026-10-27,https://www.loufuszkia.com/inventory/new-2027-kia-niro-lx-fwd-mpv-kndcp3je4v5405258/
-"KIA Ohio",3KMDBDDC5VE007187,2027,Kia,EV3,Wind,"At Dealership",L270413,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-ev3-wind-awd-5dr-sport-utility-3kmdbddc5ve007187/
-"KIA Ohio",5XYAEFS5XVG030223,2027,Kia,EV9,GT-Line,"At Dealership",L270412,2026-10-20,https://www.loufuszkia.com/inventory/new-2027-kia-ev9-gt-line-awd-5dr-sport-utility-5xyaefs5xvg030223/
-"KIA Ohio",5XYK3CDF0VG492885,2027,Kia,Sportage,EX,"At Dealership",L270415,2026-10-21,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-awd-5dr-sport-utility-5xyk3cdf0vg492885/
-"KIA Ohio",KNDPXDDG2V7468660,2027,Kia,"Sportage Hybrid","SX Prestige","At Dealership",L270421,2026-10-29,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-hybrid-sx-prestige-awd-5dr-sport-utility-kndpxddg2v7468660/
-"KIA Ohio",5XYPDESA0VG068581,2027,Kia,"Telluride Hybrid","X-LINE SX","At Dealership",L270418,2026-10-22,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-awd-5dr-sport-utility-5xypdesa0vg068581/
-"KIA Ohio",KNDPV3DF8V7553767,2027,Kia,Sportage,EX,"At Dealership",L270429,2026-10-06,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-kndpv3df8v7553767/
-"KIA Ohio",5XYK53DF6VG493307,2027,Kia,Sportage,"SX Prestige","At Dealership",L270423,2026-10-27,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-sx-prestige-fwd-5dr-sport-utility-5xyk53df6vg493307/
-"KIA Ohio",3KPFT4DE8VE430291,2027,Kia,K4,LXS,"At Dealership",L270427,2026-10-22,https://www.loufuszkia.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4de8ve430291/
-"KIA Ohio",5XYAEFS55VG030467,2027,Kia,EV9,GT-Line,"At Dealership",L270422,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-ev9-gt-line-awd-5dr-sport-utility-5xyaefs55vg030467/
-"KIA Ohio",5XYAFFS54VG030442,2027,Kia,EV9,Wind,"At Dealership",L270426,2026-10-27,https://www.loufuszkia.com/inventory/new-2027-kia-ev9-wind-awd-5dr-sport-utility-5xyaffs54vg030442/
-"KIA Ohio",5XYPLESA4VG069560,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270425,2026-10-27,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa4vg069560/
 "KIA Ohio",5XYK33DF8VG496392,2027,Kia,Sportage,EX,"At Dealership",L270505,2026-11-16,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33df8vg496392/
 "KIA Ohio",3KPFT4DE3VE458175,2027,Kia,K4,LXS,"At Dealership",L270509,2026-12-02,https://www.loufuszkia.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4de3ve458175/
 "KIA Ohio",KNDPXDDG0V7480368,2027,Kia,"Sportage Hybrid","SX Prestige","At Dealership",L270510,2026-11-24,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-hybrid-sx-prestige-awd-5dr-sport-utility-kndpxddg0v7480368/
@@ -69,7 +19,6 @@
 "KIA Ohio",5XYPLESA2VG075650,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270527,2026-12-01,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa2vg075650/
 "KIA Ohio",5XYPCES10VG036359,2027,Kia,Telluride,"X-Line EX","At Dealership",L270120,2026-06-24,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-x-line-ex-awd-5dr-sport-utility-5xypces10vg036359/
 "KIA Ohio",5XYRG4JC3VG499252,2027,Kia,Sorento,LX,"At Dealership",L270529,2026-11-30,https://www.loufuszkia.com/inventory/new-2027-kia-sorento-lx-fwd-5dr-sport-utility-5xyrg4jc3vg499252/
-"KIA Ohio",KNAG64J72V5557838,2027,Kia,K5,GT-Line,"At Dealership",L270535,2026-12-08,https://www.loufuszkia.com/inventory/new-2027-kia-k5-gt-line-fwd-4-door-sedan-knag64j72v5557838/
 "KIA Ohio",5XYK33DFXVG500345,2027,Kia,Sportage,EX,"At Dealership",L270531,2026-11-30,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33dfxvg500345/
 "KIA Ohio",5XYRG4JC8VG500850,2027,Kia,Sorento,LX,"At Dealership",L270533,2026-11-30,https://www.loufuszkia.com/inventory/new-2027-kia-sorento-lx-fwd-5dr-sport-utility-5xyrg4jc8vg500850/
 "KIA Ohio",5XYK33DF4VG501510,2027,Kia,Sportage,EX,"At Dealership",L270530,2026-11-30,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33df4vg501510/
@@ -112,6 +61,7 @@
 "KIA Ohio",KNDRHDJG2V5583619,2027,Kia,"Sorento Hybrid","X-Line EX AWD","In Transit",L270579,2026-12-14,https://www.loufuszkia.com/inventory/new-2027-kia-sorento-hybrid-x-line-ex-awd-awd-5dr-sport-utility-kndrhdjg2v5583619/
 "KIA Ohio",KNDRKDJGXV5583031,2027,Kia,"Sorento Hybrid","X-Line SX Prestige AWD","In Transit",L270580,2026-12-14,https://www.loufuszkia.com/inventory/new-2027-kia-sorento-hybrid-x-line-sx-prestige-awd-awd-5dr-sport-utility-kndrkdjgxv5583031/
 "KIA Ohio",3KPFW4DE9VE471259,2027,Kia,K4,GT-Line,"In Transit",L270581,2026-12-10,https://www.loufuszkia.com/inventory/new-2027-kia-k4-gt-line-fwd-4-door-sedan-3kpfw4de9ve471259/
+"KIA Ohio",KNDRKDJG7V5577655,2027,Kia,"Sorento Hybrid","X-Line SX Prestige AWD","In Transit",L270586,2026-12-24,https://www.loufuszkia.com/inventory/new-2027-kia-sorento-hybrid-x-line-sx-prestige-awd-awd-5dr-sport-utility-kndrkdjg7v5577655/
 "KIA Ohio",3KPFU4DE9VE473017,2027,Kia,K4,EX,"In Transit",L270595,2026-12-14,https://www.loufuszkia.com/inventory/new-2027-kia-k4-ex-fwd-4-door-sedan-3kpfu4de9ve473017/
 "KIA Ohio",5XYK33DF2VG505071,2027,Kia,Sportage,EX,"At Dealership",L270589,2026-12-14,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33df2vg505071/
 "KIA Ohio",5XYRG4JC4VG514874,2027,Kia,Sorento,LX,"At Dealership",L270587,2026-12-14,https://www.loufuszkia.com/inventory/new-2027-kia-sorento-lx-fwd-5dr-sport-utility-5xyrg4jc4vg514874/
@@ -136,6 +86,7 @@
 "KIA Ohio",KNDEECD14V5069571,2027,Kia,"Seltos Hybrid","X-Line SX","In Transit",L270605,2026-12-16,https://www.loufuszkia.com/inventory/new-2027-kia-seltos-hybrid-x-line-sx-awd-5dr-sport-utility-kndeecd14v5069571/
 "KIA Ohio",KNDNC5K3XV6683783,2027,Kia,"Carnival MPV",EX,"In Transit",L270607,2026-12-16,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k3xv6683783/
 "KIA Ohio",KNDRKDJG4V5575670,2027,Kia,"Sorento Hybrid","X-Line SX Prestige AWD","In Transit",L270606,2026-12-16,https://www.loufuszkia.com/inventory/new-2027-kia-sorento-hybrid-x-line-sx-prestige-awd-awd-5dr-sport-utility-kndrkdjg4v5575670/
+"KIA Ohio",KNAG64J75V5568915,2027,Kia,K5,GT-Line,"In Transit",L270594,2026-12-24,https://www.loufuszkia.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j75v5568915/
 "KIA Ohio",5XYPDESA7VG083157,2027,Kia,"Telluride Hybrid","X-LINE SX","At Dealership",L270611,2026-12-21,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-awd-5dr-sport-utility-5xypdesa7vg083157/
 "KIA Ohio",KNDELCD13V5068353,2027,Kia,"Seltos Hybrid",S,"In Transit",L270612,2026-12-17,https://www.loufuszkia.com/inventory/new-2027-kia-seltos-hybrid-s-awd-5dr-sport-utility-kndelcd13v5068353/
 "KIA Ohio",3KPFU4DE3VE474664,2027,Kia,K4,EX,"In Transit",L270609,2026-12-17,https://www.loufuszkia.com/inventory/new-2027-kia-k4-ex-fwd-4-door-sedan-3kpfu4de3ve474664/
@@ -143,62 +94,11 @@
 "KIA Ohio",KNDRHDJG1V5570599,2027,Kia,"Sorento Hybrid","X-Line EX AWD","In Transit",L270613,2026-12-17,https://www.loufuszkia.com/inventory/new-2027-kia-sorento-hybrid-x-line-ex-awd-awd-5dr-sport-utility-kndrhdjg1v5570599/
 "KIA Ohio",3KPFT4DE0VE459834,2027,Kia,K4,LX,"At Dealership",L270614,2026-12-18,https://www.loufuszkia.com/inventory/new-2027-kia-k4-lx-fwd-4-door-sedan-3kpft4de0ve459834/
 "KIA Ohio",3KPFW4DE8VE475223,2027,Kia,K4,GT-Line,"In Transit",L270615,2026-12-18,https://www.loufuszkia.com/inventory/new-2027-kia-k4-gt-line-fwd-4-door-sedan-3kpfw4de8ve475223/
-"KIA Ohio",KNAG64J76V5551525,2027,Kia,K5,GT-Line,"At Dealership",L270617,2026-12-18,https://www.loufuszkia.com/inventory/new-2027-kia-k5-gt-line-fwd-4d-sedan-knag64j76v5551525/
-"KIA Ohio",5XYPC5SA5VG082592,2027,Kia,"Telluride Hybrid",EX,"At Dealership",L270618,2026-12-18,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-ex-fwd-4d-sport-utility-5xypc5sa5vg082592/
-"KIA Ohio",5XYPCES12VG074000,2027,Kia,Telluride,"X-Line EX","At Dealership",L270616,2026-12-18,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-x-line-ex-awd-4d-sport-utility-5xypces12vg074000/
+"KIA Ohio",KNAG64J76V5551525,2027,Kia,K5,GT-Line,"In Transit",L270617,2026-12-18,https://www.loufuszkia.com/inventory/new-2027-kia-k5-gt-line-fwd-4-door-sedan-knag64j76v5551525/
+"KIA Ohio",5XYPC5SA5VG082592,2027,Kia,"Telluride Hybrid",EX,"In Transit",L270618,2026-12-23,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-ex-fwd-5dr-sport-utility-5xypc5sa5vg082592/
+"KIA Ohio",5XYPCES12VG074000,2027,Kia,Telluride,"X-Line EX","In Transit",L270616,2026-12-23,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-x-line-ex-awd-5dr-sport-utility-5xypces12vg074000/
 "KIA Ohio",3KPFT4DE2VE476697,2027,Kia,K4,LXS,"In Transit",L270619,2026-12-21,https://www.loufuszkia.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4de2ve476697/
-"KIA Ohio",5XYPLES13VG070327,2027,Kia,Telluride,"X-Line SX-Prestige","At Dealership",L270620,2026-12-21,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-x-line-sx-prestige-awd-4d-sport-utility-5xyples13vg070327/
-"KIA Ohio",5XYPLESA5VG083810,2027,Kia,"Telluride Hybrid","X-Line SX Prestige","At Dealership",L270622,2026-12-21,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-4d-sport-utility-5xyplesa5vg083810/
-"KIA Ohio",5XYPLESAXVG068932,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270424,2026-10-27,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesaxvg068932/
-"KIA Ohio",KNAG24J73V5549954,2027,Kia,K5,LXS,"At Dealership",L270431,2026-10-06,https://www.loufuszkia.com/inventory/new-2027-kia-k5-lxs-fwd-4-door-sedan-knag24j73v5549954/
-"KIA Ohio",5XYPLESA2VG070397,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270434,2026-10-27,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa2vg070397/
-"KIA Ohio",KNAG64J78V5535875,2027,Kia,K5,GT-Line,"At Dealership",L270436,2026-10-23,https://www.loufuszkia.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j78v5535875/
-"KIA Ohio",3KPFW4DE4VE426097,2027,Kia,K4,GT-Line,"At Dealership",L270433,2026-11-16,https://www.loufuszkia.com/inventory/new-2027-kia-k4-gt-line-fwd-4-door-sedan-3kpfw4de4ve426097/
-"KIA Ohio",KNDRHDJG7V5568355,2027,Kia,"Sorento Hybrid","X-Line EX AWD","At Dealership",L270442,2026-10-06,https://www.loufuszkia.com/inventory/new-2027-kia-sorento-hybrid-x-line-ex-awd-awd-5dr-sport-utility-kndrhdjg7v5568355/
-"KIA Ohio",5XYK23DF5VG495011,2027,Kia,Sportage,LX,"At Dealership",L270439,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-lx-fwd-5dr-sport-utility-5xyk23df5vg495011/
-"KIA Ohio",5XYK6CDF6VG488363,2027,Kia,Sportage,X-Line,"At Dealership",L270441,2026-10-27,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-x-line-awd-5dr-sport-utility-5xyk6cdf6vg488363/
-"KIA Ohio",7YAPB3DG8VY016899,2027,Kia,"Sportage Hybrid",S,"At Dealership",L270438,2026-10-26,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-hybrid-s-fwd-5dr-sport-utility-7yapb3dg8vy016899/
-"KIA Ohio",7YAPCDDG2VY018666,2027,Kia,"Sportage Hybrid",X-Line,"At Dealership",L270437,2026-10-26,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-hybrid-x-line-awd-5dr-sport-utility-7yapcddg2vy018666/
-"KIA Ohio",5XYPCES19VG061017,2027,Kia,Telluride,"X-Line EX","At Dealership",L270448,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-x-line-ex-awd-5dr-sport-utility-5xypces19vg061017/
-"KIA Ohio",KNDPV3DF4V7553765,2027,Kia,Sportage,EX,"At Dealership",L270449,2026-11-11,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-kndpv3df4v7553765/
-"KIA Ohio",KNDPV3DF6V7553766,2027,Kia,Sportage,EX,"At Dealership",L270450,2026-11-06,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-kndpv3df6v7553766/
-"KIA Ohio",3KPFT4DE4VE449968,2027,Kia,K4,LX,"At Dealership",L270454,2026-11-16,https://www.loufuszkia.com/inventory/new-2027-kia-k4-lx-fwd-4-door-sedan-3kpft4de4ve449968/
-"KIA Ohio",5XYPLESAXVG067280,2027,Kia,"Telluride Hybrid",SX-PRESTIGE,"At Dealership",L270455,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-sx-prestige-awd-5dr-sport-utility-5xyplesaxvg067280/
-"KIA Ohio",5XYPLESAXVG071541,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270457,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesaxvg071541/
-"KIA Ohio",5XYK2CDF6VG495826,2027,Kia,Sportage,LX,"At Dealership",L270453,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-lx-awd-5dr-sport-utility-5xyk2cdf6vg495826/
-"KIA Ohio",5XYK33DF7VG495105,2027,Kia,Sportage,EX,"At Dealership",L270452,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33df7vg495105/
-"KIA Ohio",KNDNE5KA2V6237071,2027,Kia,"Carnival MPV Hybrid",SX,"At Dealership",L270459,2026-11-11,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-fwd-minivan-kndne5ka2v6237071/
-"KIA Ohio",KNDNE5KAXV6235357,2027,Kia,"Carnival MPV Hybrid",SX,"At Dealership",L270458,2026-11-11,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-fwd-minivan-kndne5kaxv6235357/
-"KIA Ohio",KNAG64J79V5543869,2027,Kia,K5,GT-Line,"At Dealership",L270462,2026-11-13,https://www.loufuszkia.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j79v5543869/
-"KIA Ohio",5XYPLESA8VG071506,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270467,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa8vg071506/
-"KIA Ohio",KNDECCD39V7079248,2027,Kia,Seltos,EX,"At Dealership",L270468,2026-11-11,https://www.loufuszkia.com/inventory/new-2027-kia-seltos-ex-awd-5dr-sport-utility-kndeccd39v7079248/
-"KIA Ohio",5XYK2CDF5VG493906,2027,Kia,Sportage,LX,"At Dealership",L270461,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-lx-awd-5dr-sport-utility-5xyk2cdf5vg493906/
-"KIA Ohio",5XYK3CDF5VG495863,2027,Kia,Sportage,EX,"At Dealership",L270463,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-awd-5dr-sport-utility-5xyk3cdf5vg495863/
-"KIA Ohio",5XYK3CDF9VG495462,2027,Kia,Sportage,EX,"At Dealership",L270464,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-awd-5dr-sport-utility-5xyk3cdf9vg495462/
-"KIA Ohio",KNDNC5KA8V6236688,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",L270465,2026-11-11,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka8v6236688/
-"KIA Ohio",3KPFW4DC8VE450661,2027,Kia,K4,"GT-Line Turbo","At Dealership",L270471,2026-11-16,https://www.loufuszkia.com/inventory/new-2027-kia-k4-gt-line-turbo-fwd-4-door-sedan-3kpfw4dc8ve450661/
-"KIA Ohio",KNAG64J75V5541021,2027,Kia,K5,GT-Line,"At Dealership",L270474,2026-11-13,https://www.loufuszkia.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j75v5541021/
-"KIA Ohio",KNDNC5KA2V6228246,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",L270473,2026-11-23,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka2v6228246/
-"KIA Ohio",KNDNE5KA2V6234168,2027,Kia,"Carnival MPV Hybrid",SX,"At Dealership",L270472,2026-11-24,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-fwd-minivan-kndne5ka2v6234168/
-"KIA Ohio",KNDNE5KA4V6235094,2027,Kia,"Carnival MPV Hybrid","SX Prestige","At Dealership",L270475,2026-11-04,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-prestige-fwd-minivan-kndne5ka4v6235094/
-"KIA Ohio",5XYPLESA7VG072730,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270478,2026-11-09,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa7vg072730/
-"KIA Ohio",KNDEDCD31V5052599,2027,Kia,Seltos,"X-Line S","At Dealership",L270488,2026-11-13,https://www.loufuszkia.com/inventory/new-2027-kia-seltos-x-line-s-awd-5dr-sport-utility-kndedcd31v5052599/
-"KIA Ohio",KNDNC5KA7V6228811,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",L270479,2026-11-23,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka7v6228811/
-"KIA Ohio",3KMDB4DA6VE008380,2027,Kia,EV3,Wind,"At Dealership",L270480,2026-11-16,https://www.loufuszkia.com/inventory/new-2027-kia-ev3-wind-fwd-5dr-sport-utility-3kmdb4da6ve008380/
-"KIA Ohio",KNDEDCD37V7082565,2027,Kia,Seltos,"X-Line S","At Dealership",L270483,2026-11-20,https://www.loufuszkia.com/inventory/new-2027-kia-seltos-x-line-s-awd-5dr-sport-utility-kndedcd37v7082565/
-"KIA Ohio",5XYAEFS59VG031217,2027,Kia,EV9,GT-Line,"At Dealership",L270484,2026-11-09,https://www.loufuszkia.com/inventory/new-2027-kia-ev9-gt-line-awd-5dr-sport-utility-5xyaefs59vg031217/
-"KIA Ohio",5XYK33DF7VG495590,2027,Kia,Sportage,EX,"At Dealership",L270485,2026-11-09,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33df7vg495590/
-"KIA Ohio",5XYPLESA7VG070900,2027,Kia,"Telluride Hybrid",SX-PRESTIGE,"At Dealership",L270487,2026-11-09,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-sx-prestige-awd-5dr-sport-utility-5xyplesa7vg070900/
-"KIA Ohio",KNAG64J73V5541082,2027,Kia,K5,GT-Line,"At Dealership",L270490,2026-11-20,https://www.loufuszkia.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j73v5541082/
-"KIA Ohio",5XYK33DF8VG491967,2027,Kia,Sportage,EX,"At Dealership",L270491,2026-11-09,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33df8vg491967/
-"KIA Ohio",3KPFU5DC3VE454127,2027,Kia,"K4 Hatchback","GT-Line Turbo","At Dealership",L270497,2026-11-09,https://www.loufuszkia.com/inventory/new-2027-kia-k4-hatchback-gt-line-turbo-fwd-5-door-sedan-3kpfu5dc3ve454127/
-"KIA Ohio",3KPFT4DE4VE455544,2027,Kia,K4,LXS,"At Dealership",L270496,2026-12-02,https://www.loufuszkia.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4de4ve455544/
-"KIA Ohio",KNAG64J77V5544454,2027,Kia,K5,GT-Line,"At Dealership",L270495,2026-11-23,https://www.loufuszkia.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j77v5544454/
-"KIA Ohio",KNDNE5KA9V6201362,2027,Kia,"Carnival MPV Hybrid",SX,"At Dealership",L270492,2026-11-09,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-fwd-minivan-kndne5ka9v6201362/
-"KIA Ohio",5XYPLESA2VG074837,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270498,2026-11-18,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa2vg074837/
-"KIA Ohio",5XYPDESA3VG071670,2027,Kia,"Telluride Hybrid","X-LINE SX","At Dealership",L270500,2026-11-16,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-awd-5dr-sport-utility-5xypdesa3vg071670/
-"KIA Ohio",5XYPLESA8VG074566,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270501,2026-11-16,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa8vg074566/
-"KIA Ohio",KNAG64J75V5558546,2027,Kia,K5,GT-Line,"At Dealership",L270503,2026-11-20,https://www.loufuszkia.com/inventory/new-2027-kia-k5-gt-line-fwd-4-door-sedan-knag64j75v5558546/
+"KIA Ohio",5XYPLES13VG070327,2027,Kia,Telluride,"X-Line SX Prestige","In Transit",L270620,2026-12-23,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-x-line-sx-prestige-awd-5dr-sport-utility-5xyples13vg070327/
 "KIA Ohio",KNDNE5K39T6570804,2026,Kia,"Carnival MPV","SX Prestige","At Dealership",L260078,2025-10-06,https://www.loufuszkia.com/inventory/new-2026-kia-carnival-mpv-sx-prestige-fwd-minivan-kndne5k39t6570804/
 "KIA Ohio",5XYK6CDF2TG375622,2026,Kia,Sportage,X-Line,"At Dealership",L260092,2025-10-06,https://www.loufuszkia.com/inventory/new-2026-kia-sportage-x-line-awd-4dr-sport-utility-5xyk6cdf2tg375622/
 "KIA Ohio",5XYPCES18VG009135,2027,Kia,Telluride,"X-Line EX","At Dealership",L270027,2026-03-02,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-x-line-ex-awd-5dr-sport-utility-5xypces18vg009135/
@@ -249,7 +149,110 @@
 "KIA Ohio",KNDPU3DG5V7445313,2027,Kia,"Sportage Hybrid",LX,"At Dealership",L270315,2026-10-08,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-hybrid-lx-fwd-5dr-sport-utility-kndpu3dg5v7445313/
 "KIA Ohio",KNDPVDDG6V7452595,2027,Kia,"Sportage Hybrid",X-Line,"At Dealership",L270328,2026-10-01,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-hybrid-x-line-awd-5dr-sport-utility-kndpvddg6v7452595/
 "KIA Ohio",KNDNB5K39V6671580,2027,Kia,"Carnival MPV",LX,"At Dealership",L270329,2026-10-08,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-lx-fwd-minivan-kndnb5k39v6671580/
-"KIA Ohio",5XYPLESAXVG084404,2027,Kia,"Telluride Hybrid","X-Line SX Prestige","At Dealership",L270621,2026-12-21,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-4d-sport-utility-5xyplesaxvg084404/
+"KIA Ohio",KNDNB5KA8V6211518,2027,Kia,"Carnival MPV Hybrid",LXS,"At Dealership",L270324,2026-10-08,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-lxs-fwd-minivan-kndnb5ka8v6211518/
+"KIA Ohio",KNDCR3JEXV5397886,2027,Kia,Niro,EX,"At Dealership",L270327,2026-10-01,https://www.loufuszkia.com/inventory/new-2027-kia-niro-ex-fwd-mpv-kndcr3jexv5397886/
+"KIA Ohio",KNDNC5K32V6673085,2027,Kia,"Carnival MPV",EX,"At Dealership",L270330,2026-10-08,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k32v6673085/
+"KIA Ohio",5XYPDESA8VG058445,2027,Kia,"Telluride Hybrid","X-LINE SX","At Dealership",L270326,2026-09-29,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-awd-5dr-sport-utility-5xypdesa8vg058445/
+"KIA Ohio",5XYPCESA5VG055411,2027,Kia,"Telluride Hybrid",EX,"At Dealership",L270335,2026-09-29,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-ex-awd-5dr-sport-utility-5xypcesa5vg055411/
+"KIA Ohio",5XYK3CDF6VG475282,2027,Kia,Sportage,EX,"At Dealership",L270339,2026-09-22,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-awd-5dr-sport-utility-5xyk3cdf6vg475282/
+"KIA Ohio",5XYPDESA7VG059697,2027,Kia,"Telluride Hybrid","X-LINE SX","At Dealership",L270340,2026-09-29,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-awd-5dr-sport-utility-5xypdesa7vg059697/
+"KIA Ohio",5XYK3CDF8VG479656,2027,Kia,Sportage,EX,"At Dealership",L270343,2026-09-28,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-awd-5dr-sport-utility-5xyk3cdf8vg479656/
+"KIA Ohio",5XYPDESA8VG056758,2027,Kia,"Telluride Hybrid","X-LINE SX","At Dealership",L270344,2026-09-30,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-awd-5dr-sport-utility-5xypdesa8vg056758/
+"KIA Ohio",5XYPDESA7VG061496,2027,Kia,"Telluride Hybrid","X-LINE SX","At Dealership",L270351,2026-09-28,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-awd-5dr-sport-utility-5xypdesa7vg061496/
+"KIA Ohio",KNDELCD33V5036388,2027,Kia,Seltos,S,"At Dealership",L270350,2026-10-08,https://www.loufuszkia.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd33v5036388/
+"KIA Ohio",KNDNC5KA2V6214315,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",L270356,2026-10-21,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka2v6214315/
+"KIA Ohio",KNDNE5KA4V6225357,2027,Kia,"Carnival MPV Hybrid","SX Prestige","At Dealership",L270362,2026-10-21,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-prestige-fwd-minivan-kndne5ka4v6225357/
+"KIA Ohio",7YAPCDDG7VY011924,2027,Kia,"Sportage Hybrid",EX,"At Dealership",L270360,2026-09-30,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-hybrid-ex-awd-5dr-sport-utility-7yapcddg7vy011924/
+"KIA Ohio",KNAG64J78V5532152,2027,Kia,K5,GT-Line,"At Dealership",L270366,2026-10-16,https://www.loufuszkia.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j78v5532152/
+"KIA Ohio",KNDPV3DG0V7464445,2027,Kia,"Sportage Hybrid",EX,"At Dealership",L270369,2026-10-21,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-hybrid-ex-fwd-5dr-sport-utility-kndpv3dg0v7464445/
+"KIA Ohio",5XYK6CDF1VG487489,2027,Kia,Sportage,X-Line,"At Dealership",L270372,2026-10-07,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-x-line-awd-5dr-sport-utility-5xyk6cdf1vg487489/
+"KIA Ohio",5XYPLESA3VG063345,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270370,2026-10-05,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa3vg063345/
+"KIA Ohio",5XYPLESA8VG061591,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270375,2026-10-15,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa8vg061591/
+"KIA Ohio",KNDEECD71V7073280,2027,Kia,Seltos,"X-Line SX","At Dealership",L270371,2026-10-21,https://www.loufuszkia.com/inventory/new-2027-kia-seltos-x-line-sx-awd-5dr-sport-utility-kndeecd71v7073280/
+"KIA Ohio",KNDPV3DF8V7552649,2027,Kia,Sportage,EX,"At Dealership",L270374,2026-10-21,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-kndpv3df8v7552649/
+"KIA Ohio",KNDPVDDG1V7465268,2027,Kia,"Sportage Hybrid",EX,"At Dealership",L270373,2026-10-27,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-hybrid-ex-awd-5dr-sport-utility-kndpvddg1v7465268/
+"KIA Ohio",5XYK3CDF9VG485224,2027,Kia,Sportage,EX,"At Dealership",L270382,2026-10-15,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-awd-5dr-sport-utility-5xyk3cdf9vg485224/
+"KIA Ohio",KNDCP3JE6V5394232,2027,Kia,Niro,S,"At Dealership",L270378,2026-10-16,https://www.loufuszkia.com/inventory/new-2027-kia-niro-s-fwd-mpv-kndcp3je6v5394232/
+"KIA Ohio",KNDEDCD3XV5041472,2027,Kia,Seltos,"X-Line S","At Dealership",L270383,2026-10-16,https://www.loufuszkia.com/inventory/new-2027-kia-seltos-x-line-s-awd-5dr-sport-utility-kndedcd3xv5041472/
+"KIA Ohio",KNDEDCD3XV5041939,2027,Kia,Seltos,"X-Line S","At Dealership",L270386,2026-10-16,https://www.loufuszkia.com/inventory/new-2027-kia-seltos-x-line-s-awd-5dr-sport-utility-kndedcd3xv5041939/
+"KIA Ohio",KNDNC5KA7V6229103,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",L270387,2026-10-29,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka7v6229103/
+"KIA Ohio",3KPFW4DE8VE424207,2027,Kia,K4,GT-Line,"At Dealership",L270379,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-k4-gt-line-fwd-4-door-sedan-3kpfw4de8ve424207/
+"KIA Ohio",KNDNE5KA4V6227982,2027,Kia,"Carnival MPV Hybrid","SX Prestige","At Dealership",L270385,2026-10-29,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-prestige-fwd-minivan-kndne5ka4v6227982/
+"KIA Ohio",KNDNE5KA7V6227569,2027,Kia,"Carnival MPV Hybrid","SX Prestige","At Dealership",L270384,2026-10-29,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-prestige-fwd-minivan-kndne5ka7v6227569/
+"KIA Ohio",5XYK6CDF7VG490462,2027,Kia,Sportage,X-Line,"At Dealership",L270397,2026-10-16,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-x-line-awd-5dr-sport-utility-5xyk6cdf7vg490462/
+"KIA Ohio",5XYK6CDF7VG490929,2027,Kia,Sportage,X-Line,"At Dealership",L270395,2026-10-21,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-x-line-awd-5dr-sport-utility-5xyk6cdf7vg490929/
+"KIA Ohio",5XYPLESA0VG066624,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270402,2026-10-20,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa0vg066624/
+"KIA Ohio",5XYPLESA1VG065997,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270393,2026-10-16,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa1vg065997/
+"KIA Ohio",3KPFT4DE0VE441351,2027,Kia,K4,LXS,"At Dealership",L270403,2026-10-26,https://www.loufuszkia.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4de0ve441351/
+"KIA Ohio",3KPFT4DE2VE441383,2027,Kia,K4,LX,"At Dealership",L270404,2026-10-26,https://www.loufuszkia.com/inventory/new-2027-kia-k4-lx-fwd-4-door-sedan-3kpft4de2ve441383/
+"KIA Ohio",KNDNC5KA7V6232969,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",L270407,2026-10-06,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka7v6232969/
+"KIA Ohio",5XYPD5SA6VG066916,2027,Kia,"Telluride Hybrid",SX,"At Dealership",L270409,2026-10-20,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-sx-fwd-5dr-sport-utility-5xypd5sa6vg066916/
+"KIA Ohio",KNDCP3JE4V5405258,2027,Kia,Niro,LX,"At Dealership",L270446,2026-10-27,https://www.loufuszkia.com/inventory/new-2027-kia-niro-lx-fwd-mpv-kndcp3je4v5405258/
+"KIA Ohio",3KMDBDDC5VE007187,2027,Kia,EV3,Wind,"At Dealership",L270413,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-ev3-wind-awd-5dr-sport-utility-3kmdbddc5ve007187/
+"KIA Ohio",5XYAEFS5XVG030223,2027,Kia,EV9,GT-Line,"At Dealership",L270412,2026-10-20,https://www.loufuszkia.com/inventory/new-2027-kia-ev9-gt-line-awd-5dr-sport-utility-5xyaefs5xvg030223/
+"KIA Ohio",5XYK3CDF0VG492885,2027,Kia,Sportage,EX,"At Dealership",L270415,2026-10-21,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-awd-5dr-sport-utility-5xyk3cdf0vg492885/
+"KIA Ohio",KNDPXDDG2V7468660,2027,Kia,"Sportage Hybrid","SX Prestige","At Dealership",L270421,2026-10-29,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-hybrid-sx-prestige-awd-5dr-sport-utility-kndpxddg2v7468660/
+"KIA Ohio",5XYPDESA0VG068581,2027,Kia,"Telluride Hybrid","X-LINE SX","At Dealership",L270418,2026-10-22,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-awd-5dr-sport-utility-5xypdesa0vg068581/
+"KIA Ohio",KNDPV3DF8V7553767,2027,Kia,Sportage,EX,"At Dealership",L270429,2026-10-06,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-kndpv3df8v7553767/
+"KIA Ohio",5XYK53DF6VG493307,2027,Kia,Sportage,"SX Prestige","At Dealership",L270423,2026-10-27,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-sx-prestige-fwd-5dr-sport-utility-5xyk53df6vg493307/
+"KIA Ohio",3KPFT4DE8VE430291,2027,Kia,K4,LXS,"At Dealership",L270427,2026-10-22,https://www.loufuszkia.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4de8ve430291/
+"KIA Ohio",5XYAEFS55VG030467,2027,Kia,EV9,GT-Line,"At Dealership",L270422,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-ev9-gt-line-awd-5dr-sport-utility-5xyaefs55vg030467/
+"KIA Ohio",5XYAFFS54VG030442,2027,Kia,EV9,Wind,"At Dealership",L270426,2026-10-27,https://www.loufuszkia.com/inventory/new-2027-kia-ev9-wind-awd-5dr-sport-utility-5xyaffs54vg030442/
+"KIA Ohio",5XYPLESA4VG069560,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270425,2026-10-27,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa4vg069560/
+"KIA Ohio",5XYPLESAXVG068932,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270424,2026-10-27,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesaxvg068932/
+"KIA Ohio",KNAG24J73V5549954,2027,Kia,K5,LXS,"At Dealership",L270431,2026-10-06,https://www.loufuszkia.com/inventory/new-2027-kia-k5-lxs-fwd-4-door-sedan-knag24j73v5549954/
+"KIA Ohio",5XYPLESA2VG070397,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270434,2026-10-27,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa2vg070397/
+"KIA Ohio",KNAG64J78V5535875,2027,Kia,K5,GT-Line,"At Dealership",L270436,2026-10-23,https://www.loufuszkia.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j78v5535875/
+"KIA Ohio",3KPFW4DE4VE426097,2027,Kia,K4,GT-Line,"At Dealership",L270433,2026-11-16,https://www.loufuszkia.com/inventory/new-2027-kia-k4-gt-line-fwd-4-door-sedan-3kpfw4de4ve426097/
+"KIA Ohio",KNDRHDJG7V5568355,2027,Kia,"Sorento Hybrid","X-Line EX AWD","At Dealership",L270442,2026-10-06,https://www.loufuszkia.com/inventory/new-2027-kia-sorento-hybrid-x-line-ex-awd-awd-5dr-sport-utility-kndrhdjg7v5568355/
+"KIA Ohio",5XYK23DF5VG495011,2027,Kia,Sportage,LX,"At Dealership",L270439,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-lx-fwd-5dr-sport-utility-5xyk23df5vg495011/
+"KIA Ohio",5XYK6CDF6VG488363,2027,Kia,Sportage,X-Line,"At Dealership",L270441,2026-10-27,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-x-line-awd-5dr-sport-utility-5xyk6cdf6vg488363/
+"KIA Ohio",7YAPB3DG8VY016899,2027,Kia,"Sportage Hybrid",S,"At Dealership",L270438,2026-10-26,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-hybrid-s-fwd-5dr-sport-utility-7yapb3dg8vy016899/
+"KIA Ohio",7YAPCDDG2VY018666,2027,Kia,"Sportage Hybrid",X-Line,"At Dealership",L270437,2026-10-26,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-hybrid-x-line-awd-5dr-sport-utility-7yapcddg2vy018666/
+"KIA Ohio",5XYPCES19VG061017,2027,Kia,Telluride,"X-Line EX","At Dealership",L270448,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-x-line-ex-awd-5dr-sport-utility-5xypces19vg061017/
+"KIA Ohio",KNDPV3DF4V7553765,2027,Kia,Sportage,EX,"At Dealership",L270449,2026-11-11,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-kndpv3df4v7553765/
+"KIA Ohio",KNDPV3DF6V7553766,2027,Kia,Sportage,EX,"At Dealership",L270450,2026-11-06,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-kndpv3df6v7553766/
+"KIA Ohio",3KPFT4DE4VE449968,2027,Kia,K4,LX,"At Dealership",L270454,2026-11-16,https://www.loufuszkia.com/inventory/new-2027-kia-k4-lx-fwd-4-door-sedan-3kpft4de4ve449968/
+"KIA Ohio",5XYPLESAXVG067280,2027,Kia,"Telluride Hybrid",SX-PRESTIGE,"At Dealership",L270455,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-sx-prestige-awd-5dr-sport-utility-5xyplesaxvg067280/
+"KIA Ohio",5XYPLESAXVG071541,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270457,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesaxvg071541/
+"KIA Ohio",5XYK2CDF6VG495826,2027,Kia,Sportage,LX,"At Dealership",L270453,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-lx-awd-5dr-sport-utility-5xyk2cdf6vg495826/
+"KIA Ohio",5XYK33DF7VG495105,2027,Kia,Sportage,EX,"At Dealership",L270452,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33df7vg495105/
+"KIA Ohio",KNDNE5KA2V6237071,2027,Kia,"Carnival MPV Hybrid",SX,"At Dealership",L270459,2026-11-11,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-fwd-minivan-kndne5ka2v6237071/
+"KIA Ohio",KNDNE5KAXV6235357,2027,Kia,"Carnival MPV Hybrid",SX,"At Dealership",L270458,2026-11-11,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-fwd-minivan-kndne5kaxv6235357/
+"KIA Ohio",KNAG64J79V5543869,2027,Kia,K5,GT-Line,"At Dealership",L270462,2026-11-13,https://www.loufuszkia.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j79v5543869/
+"KIA Ohio",5XYPLESA8VG071506,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270467,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa8vg071506/
+"KIA Ohio",KNDECCD39V7079248,2027,Kia,Seltos,EX,"At Dealership",L270468,2026-11-11,https://www.loufuszkia.com/inventory/new-2027-kia-seltos-ex-awd-5dr-sport-utility-kndeccd39v7079248/
+"KIA Ohio",5XYK2CDF5VG493906,2027,Kia,Sportage,LX,"At Dealership",L270461,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-lx-awd-5dr-sport-utility-5xyk2cdf5vg493906/
+"KIA Ohio",5XYK3CDF5VG495863,2027,Kia,Sportage,EX,"At Dealership",L270463,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-awd-5dr-sport-utility-5xyk3cdf5vg495863/
+"KIA Ohio",5XYK3CDF9VG495462,2027,Kia,Sportage,EX,"At Dealership",L270464,2026-11-02,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-awd-5dr-sport-utility-5xyk3cdf9vg495462/
+"KIA Ohio",KNDNC5KA8V6236688,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",L270465,2026-11-11,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka8v6236688/
+"KIA Ohio",3KPFW4DC8VE450661,2027,Kia,K4,"GT-Line Turbo","At Dealership",L270471,2026-11-16,https://www.loufuszkia.com/inventory/new-2027-kia-k4-gt-line-turbo-fwd-4-door-sedan-3kpfw4dc8ve450661/
+"KIA Ohio",KNAG64J75V5541021,2027,Kia,K5,GT-Line,"At Dealership",L270474,2026-11-13,https://www.loufuszkia.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j75v5541021/
+"KIA Ohio",KNDNC5KA2V6228246,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",L270473,2026-11-23,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka2v6228246/
+"KIA Ohio",KNDNE5KA2V6234168,2027,Kia,"Carnival MPV Hybrid",SX,"At Dealership",L270472,2026-11-24,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-fwd-minivan-kndne5ka2v6234168/
+"KIA Ohio",KNDNE5KA4V6235094,2027,Kia,"Carnival MPV Hybrid","SX Prestige","At Dealership",L270475,2026-11-04,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-prestige-fwd-minivan-kndne5ka4v6235094/
+"KIA Ohio",5XYPLESA7VG072730,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270478,2026-11-09,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa7vg072730/
+"KIA Ohio",KNDEDCD31V5052599,2027,Kia,Seltos,"X-Line S","At Dealership",L270488,2026-11-13,https://www.loufuszkia.com/inventory/new-2027-kia-seltos-x-line-s-awd-5dr-sport-utility-kndedcd31v5052599/
+"KIA Ohio",KNDNC5KA7V6228811,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",L270479,2026-11-23,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka7v6228811/
+"KIA Ohio",3KMDB4DA6VE008380,2027,Kia,EV3,Wind,"At Dealership",L270480,2026-11-16,https://www.loufuszkia.com/inventory/new-2027-kia-ev3-wind-fwd-5dr-sport-utility-3kmdb4da6ve008380/
+"KIA Ohio",KNDEDCD37V7082565,2027,Kia,Seltos,"X-Line S","At Dealership",L270483,2026-11-20,https://www.loufuszkia.com/inventory/new-2027-kia-seltos-x-line-s-awd-5dr-sport-utility-kndedcd37v7082565/
+"KIA Ohio",5XYAEFS59VG031217,2027,Kia,EV9,GT-Line,"At Dealership",L270484,2026-11-09,https://www.loufuszkia.com/inventory/new-2027-kia-ev9-gt-line-awd-5dr-sport-utility-5xyaefs59vg031217/
+"KIA Ohio",5XYK33DF7VG495590,2027,Kia,Sportage,EX,"At Dealership",L270485,2026-11-09,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33df7vg495590/
+"KIA Ohio",5XYPLESA7VG070900,2027,Kia,"Telluride Hybrid",SX-PRESTIGE,"At Dealership",L270487,2026-11-09,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-sx-prestige-awd-5dr-sport-utility-5xyplesa7vg070900/
+"KIA Ohio",KNAG64J73V5541082,2027,Kia,K5,GT-Line,"At Dealership",L270490,2026-11-20,https://www.loufuszkia.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j73v5541082/
+"KIA Ohio",5XYK33DF8VG491967,2027,Kia,Sportage,EX,"At Dealership",L270491,2026-11-09,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-5xyk33df8vg491967/
+"KIA Ohio",3KPFU5DC3VE454127,2027,Kia,"K4 Hatchback","GT-Line Turbo","At Dealership",L270497,2026-11-09,https://www.loufuszkia.com/inventory/new-2027-kia-k4-hatchback-gt-line-turbo-fwd-5-door-sedan-3kpfu5dc3ve454127/
+"KIA Ohio",3KPFT4DE4VE455544,2027,Kia,K4,LXS,"At Dealership",L270496,2026-12-02,https://www.loufuszkia.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4de4ve455544/
+"KIA Ohio",KNAG64J77V5544454,2027,Kia,K5,GT-Line,"At Dealership",L270495,2026-11-23,https://www.loufuszkia.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j77v5544454/
+"KIA Ohio",KNDNE5KA9V6201362,2027,Kia,"Carnival MPV Hybrid",SX,"At Dealership",L270492,2026-11-09,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-hybrid-sx-fwd-minivan-kndne5ka9v6201362/
+"KIA Ohio",5XYPLESA2VG074837,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270498,2026-11-18,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa2vg074837/
+"KIA Ohio",5XYPDESA3VG071670,2027,Kia,"Telluride Hybrid","X-LINE SX","At Dealership",L270500,2026-11-16,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-awd-5dr-sport-utility-5xypdesa3vg071670/
+"KIA Ohio",5XYPLESA8VG074566,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",L270501,2026-11-16,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa8vg074566/
+"KIA Ohio",KNAG64J75V5558546,2027,Kia,K5,GT-Line,"At Dealership",L270503,2026-11-20,https://www.loufuszkia.com/inventory/new-2027-kia-k5-gt-line-fwd-4-door-sedan-knag64j75v5558546/
+"KIA Ohio",5XYPLESA5VG083810,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","In Transit",L270622,2026-12-23,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa5vg083810/
+"KIA Ohio",5XYPLESAXVG084404,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","In Transit",L270621,2026-12-23,https://www.loufuszkia.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesaxvg084404/
 "KIA Ohio",KNDCP3JE4V5416146,2027,Kia,Niro,LX,"At Dealership",L270624,2026-12-23,https://www.loufuszkia.com/inventory/new-2027-kia-niro-lx-fwd-4d-sport-utility-kndcp3je4v5416146/
 "KIA Ohio",5XYK6CDFXVG482162,2027,Kia,Sportage,X-Line,"At Dealership",L270623,2026-12-23,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-x-line-awd-4d-sport-utility-5xyk6cdfxvg482162/
-"KIA Ohio",KNDNC5K32V6686001,2027,Kia,Carnival,EX,"At Dealership",L270625,2026-12-23,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-ex-fwd-4d-passenger-van-kndnc5k32v6686001/
+"KIA Ohio",KNDNC5K32V6686001,2027,Kia,"Carnival MPV",EX,"In Transit",L270625,2026-12-23,https://www.loufuszkia.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k32v6686001/
+"KIA Ohio",7YAPCDDG2VY019445,2027,Kia,"Sportage Hybrid",X-Line,"At Dealership",L270626,2026-12-24,https://www.loufuszkia.com/inventory/new-2027-kia-sportage-hybrid-x-line-awd-4d-sport-utility-7yapcddg2vy019445/
+"KIA Ohio",KNAG64J7XV5561801,2027,Kia,K5,GT-Line,"At Dealership",L270627,2026-12-24,https://www.loufuszkia.com/inventory/new-2027-kia-k5-gt-line-awd-4d-sedan-knag64j7xv5561801/
