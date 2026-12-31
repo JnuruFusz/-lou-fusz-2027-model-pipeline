@@ -1,6 +1,4 @@
 "Dealership Name",VIN,Year,Make,Model,Trim,"Vehicle Status","Stock Number","Date In stock","VDP URLs"
-"KIA of Moline",5XYPCES13VG058128,2027,Kia,Telluride,"X-Line EX","At Dealership",A270410,2026-11-13,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-x-line-ex-awd-5dr-sport-utility-5xypces13vg058128/
-"KIA of Moline",3KPFT4DE9VE443096,2027,Kia,K4,LX,"At Dealership",A270403,2026-10-31,https://www.loufuszkiamoline.com/inventory/new-2027-kia-k4-lx-fwd-4-door-sedan-3kpft4de9ve443096/
 "KIA of Moline",KNDNC5K36V6677267,2027,Kia,"Carnival MPV",EX,"At Dealership",A270402,2026-10-26,https://www.loufuszkiamoline.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k36v6677267/
 "KIA of Moline",7YAPCDDG0VY017211,2027,Kia,"Sportage Hybrid",EX,"At Dealership",A270404,2026-11-13,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sportage-hybrid-ex-awd-5dr-sport-utility-7yapcddg0vy017211/
 "KIA of Moline",5XYPLESA0VG067529,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","At Dealership",A270406,2026-10-29,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa0vg067529/
@@ -31,7 +29,6 @@
 "KIA of Moline",5XYPLES1XVG062502,2027,Kia,Telluride,"X-Line SX Prestige","At Dealership",A270455,2026-11-19,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-x-line-sx-prestige-awd-5dr-sport-utility-5xyples1xvg062502/
 "KIA of Moline",5XYPCES17VG062425,2027,Kia,Telluride,"X-Line EX","At Dealership",A270467,2026-11-28,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-x-line-ex-awd-5dr-sport-utility-5xypces17vg062425/
 "KIA of Moline",KNDEDCD37V7082453,2027,Kia,Seltos,"X-Line S","At Dealership",A270458,2026-11-16,https://www.loufuszkiamoline.com/inventory/new-2027-kia-seltos-x-line-s-awd-5dr-sport-utility-kndedcd37v7082453/
-"KIA of Moline",7YAPB3DG7VY005229,2027,Kia,"Sportage Hybrid",LX,"At Dealership",A270466,2026-11-19,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sportage-hybrid-lx-fwd-5dr-sport-utility-7yapb3dg7vy005229/
 "KIA of Moline",7YAPEDDG3VY020761,2027,Kia,"Sportage Hybrid","SX Prestige","At Dealership",A270461,2026-11-19,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sportage-hybrid-sx-prestige-awd-5dr-sport-utility-7yapeddg3vy020761/
 "KIA of Moline",5XYPCES19VG063432,2027,Kia,Telluride,"X-Line EX","At Dealership",A270465,2026-11-19,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-x-line-ex-awd-5dr-sport-utility-5xypces19vg063432/
 "KIA of Moline",KNDELCD33V7083179,2027,Kia,Seltos,S,"At Dealership",A270464,2026-11-16,https://www.loufuszkiamoline.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd33v7083179/
@@ -49,7 +46,9 @@
 "KIA of Moline",KNAG64J79V5558128,2027,Kia,K5,GT-Line,"At Dealership",A270488,2026-11-24,https://www.loufuszkiamoline.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j79v5558128/
 "KIA of Moline",3KPFT4DEXVE458514,2027,Kia,K4,LX,"At Dealership",A270495,2026-12-11,https://www.loufuszkiamoline.com/inventory/new-2027-kia-k4-lx-fwd-4-door-sedan-3kpft4dexve458514/
 "KIA of Moline",5XYRKDJF4VG509764,2027,Kia,Sorento,"X-Line SX Prestige AWD","At Dealership",A270483,2026-12-16,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sorento-x-line-sx-prestige-awd-awd-5dr-sport-utility-5xyrkdjf4vg509764/
-"KIA of Moline",KNDNC5K38V6669378,2027,Kia,"Carnival MPV",EX,"At Dealership",A270289,2026-09-09,https://www.loufuszkiamoline.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k38v6669378/
+"KIA of Moline",7YAPCDDG3VY021480,2027,Kia,"Sportage Hybrid",X-Line,"At Dealership",A270496,2026-12-16,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sportage-hybrid-x-line-awd-5dr-sport-utility-7yapcddg3vy021480/
+"KIA of Moline",5XYRHDJF2VG499735,2027,Kia,Sorento,EX,"At Dealership",A270494,2026-12-16,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sorento-ex-awd-5dr-sport-utility-5xyrhdjf2vg499735/
+"KIA of Moline",5XYRKDJF0VG499623,2027,Kia,Sorento,"X-Line SX Prestige AWD","At Dealership",A270492,2026-12-16,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sorento-x-line-sx-prestige-awd-awd-5dr-sport-utility-5xyrkdjf0vg499623/
 "KIA of Moline",5XYK6CDF5VG474051,2027,Kia,Sportage,X-Line,"At Dealership",A270267,2026-09-17,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sportage-x-line-awd-5dr-sport-utility-5xyk6cdf5vg474051/
 "KIA of Moline",5XYK6CDF7VG476402,2027,Kia,Sportage,X-Line,"At Dealership",A270282,2026-09-17,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sportage-x-line-awd-5dr-sport-utility-5xyk6cdf7vg476402/
 "KIA of Moline",5XYK6CDF8VG469832,2027,Kia,Sportage,X-Line,"At Dealership",A270283,2026-09-08,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sportage-x-line-awd-5dr-sport-utility-5xyk6cdf8vg469832/
@@ -87,7 +86,6 @@
 "KIA of Moline",KNDPVDDG8V7460522,2027,Kia,"Sportage Hybrid",X-Line,"At Dealership",A270368,2026-10-30,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sportage-hybrid-x-line-awd-5dr-sport-utility-kndpvddg8v7460522/
 "KIA of Moline",KNDPXDDG1V7454247,2027,Kia,"Sportage Hybrid","SX Prestige","At Dealership",A270372,2026-10-09,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sportage-hybrid-sx-prestige-awd-5dr-sport-utility-kndpxddg1v7454247/
 "KIA of Moline",KNDPV3DF5V7552897,2027,Kia,Sportage,EX,"At Dealership",A270390,2026-10-09,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sportage-ex-fwd-5dr-sport-utility-kndpv3df5v7552897/
-"KIA of Moline",KNDPXDDG2V7466472,2027,Kia,"Sportage Hybrid","SX Prestige","At Dealership",A270381,2026-10-09,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sportage-hybrid-sx-prestige-awd-5dr-sport-utility-kndpxddg2v7466472/
 "KIA of Moline",5XYPCESA1VG059133,2027,Kia,"Telluride Hybrid",EX,"At Dealership",A270373,2026-10-06,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-hybrid-ex-awd-5dr-sport-utility-5xypcesa1vg059133/
 "KIA of Moline",KNDNE5K35V6674418,2027,Kia,"Carnival MPV",SX,"At Dealership",A270378,2026-10-15,https://www.loufuszkiamoline.com/inventory/new-2027-kia-carnival-mpv-sx-fwd-minivan-kndne5k35v6674418/
 "KIA of Moline",KNAG64J76V5531176,2027,Kia,K5,GT-Line,"At Dealership",A270376,2026-10-21,https://www.loufuszkiamoline.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j76v5531176/
@@ -99,6 +97,8 @@
 "KIA of Moline",KNAG64J71V5534017,2027,Kia,K5,GT-Line,"At Dealership",A270408,2026-10-22,https://www.loufuszkiamoline.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j71v5534017/
 "KIA of Moline",KNAG64J74V5540328,2027,Kia,K5,GT-Line,"At Dealership",A270414,2026-10-22,https://www.loufuszkiamoline.com/inventory/new-2027-kia-k5-gt-line-awd-4-door-sedan-knag64j74v5540328/
 "KIA of Moline",3KPFT4DE5VE440793,2027,Kia,K4,LX,"At Dealership",A270418,2026-10-31,https://www.loufuszkiamoline.com/inventory/new-2027-kia-k4-lx-fwd-4-door-sedan-3kpft4de5ve440793/
+"KIA of Moline",5XYPCES13VG058128,2027,Kia,Telluride,"X-Line EX","At Dealership",A270410,2026-11-13,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-x-line-ex-awd-5dr-sport-utility-5xypces13vg058128/
+"KIA of Moline",3KPFT4DE9VE443096,2027,Kia,K4,LX,"At Dealership",A270403,2026-10-31,https://www.loufuszkiamoline.com/inventory/new-2027-kia-k4-lx-fwd-4-door-sedan-3kpft4de9ve443096/
 "KIA of Moline",5XYRHDJF0TG421189,2026,Kia,Sorento,EX,"At Dealership",A260180,2025-10-20,https://www.loufuszkiamoline.com/inventory/new-2026-kia-sorento-ex-awd-4dr-sport-utility-5xyrhdjf0tg421189/
 "KIA of Moline",5XYPLES1XVG013171,2027,Kia,Telluride,"X-Pro SX Prestige","At Dealership",A270016,2026-02-25,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-x-pro-sx-prestige-awd-5dr-sport-utility-5xyples1xvg013171/
 "KIA of Moline",5XYRHDJF0TG464818,2026,Kia,Sorento,"X-Line EX AWD","At Dealership",A260474,2026-04-15,https://www.loufuszkiamoline.com/inventory/new-2026-kia-sorento-x-line-ex-awd-awd-4dr-sport-utility-5xyrhdjf0tg464818/
@@ -143,15 +143,12 @@
 "KIA of Moline",3KPFU5DC3TE407970,2026,Kia,"K4 Hatchback","GT-Line Turbo","At Dealership",A260784,2026-08-28,https://www.loufuszkiamoline.com/inventory/new-2026-kia-k4-hatchback-gt-line-turbo-fwd-5-door-sedan-3kpfu5dc3te407970/
 "KIA of Moline",KNDNC5KA4V6218771,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",A270264,2026-09-02,https://www.loufuszkiamoline.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka4v6218771/
 "KIA of Moline",KNDELCD37V5017228,2027,Kia,Seltos,S,"At Dealership",A270278,2026-09-08,https://www.loufuszkiamoline.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd37v5017228/
-"KIA of Moline",KNDNC5KA6V6190004,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",A270281,2026-09-02,https://www.loufuszkiamoline.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka6v6190004/
 "KIA of Moline",KNDNC5KA8V6205960,2027,Kia,"Carnival MPV Hybrid",EX,"At Dealership",A270271,2026-09-08,https://www.loufuszkiamoline.com/inventory/new-2027-kia-carnival-mpv-hybrid-ex-fwd-minivan-kndnc5ka8v6205960/
 "KIA of Moline",KNDNE5K36V6664545,2027,Kia,"Carnival MPV","SX Prestige","At Dealership",A270274,2026-09-09,https://www.loufuszkiamoline.com/inventory/new-2027-kia-carnival-mpv-sx-prestige-fwd-minivan-kndne5k36v6664545/
 "KIA of Moline",5XYPCES12VG048819,2027,Kia,Telluride,"X-Line EX","At Dealership",A270273,2026-09-17,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-x-line-ex-awd-5dr-sport-utility-5xypces12vg048819/
 "KIA of Moline",7YAPEDDG1VY008799,2027,Kia,"Sportage Hybrid","SX Prestige","At Dealership",A270287,2026-09-17,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sportage-hybrid-sx-prestige-awd-5dr-sport-utility-7yapeddg1vy008799/
 "KIA of Moline",KNDEDCD32V7047934,2027,Kia,Seltos,"X-Line S","At Dealership",A270288,2026-09-15,https://www.loufuszkiamoline.com/inventory/new-2027-kia-seltos-x-line-s-awd-5dr-sport-utility-kndedcd32v7047934/
-"KIA of Moline",5XYPLESA6VG078454,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","In Transit",A270557,2026-12-22,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa6vg078454/
-"KIA of Moline",5XYRKDJF3VG503941,2027,Kia,Sorento,"X-Line SX AWD","In Transit",A270560,2026-12-22,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sorento-x-line-sx-awd-awd-5dr-sport-utility-5xyrkdjf3vg503941/
-"KIA of Moline",5XYK5CDF2VG504755,2027,Kia,Sportage,"SX Prestige","In Transit",A270562,2026-12-22,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sportage-sx-prestige-awd-5dr-sport-utility-5xyk5cdf2vg504755/
+"KIA of Moline",KNDNC5K38V6669378,2027,Kia,"Carnival MPV",EX,"At Dealership",A270289,2026-09-09,https://www.loufuszkiamoline.com/inventory/new-2027-kia-carnival-mpv-ex-fwd-minivan-kndnc5k38v6669378/
 "KIA of Moline",5XYPCES12VG072764,2027,Kia,Telluride,EX,"In Transit",A270559,2026-12-22,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-ex-awd-5dr-sport-utility-5xypces12vg072764/
 "KIA of Moline",5XYPEES11VG070935,2027,Kia,Telluride,S,"In Transit",A270551,2026-12-22,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-s-awd-5dr-sport-utility-5xypees11vg070935/
 "KIA of Moline",5XYPEES17VG071054,2027,Kia,Telluride,S,"In Transit",A270553,2026-12-22,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-s-awd-5dr-sport-utility-5xypees17vg071054/
@@ -189,16 +186,14 @@
 "KIA of Moline",KNAG44J80V5560008,2027,Kia,K5,GT,"In Transit",A270594,2026-12-29,https://www.loufuszkiamoline.com/inventory/new-2027-kia-k5-gt-fwd-4-door-sedan-knag44j80v5560008/
 "KIA of Moline",5XYPLESA0VG085545,2027,Kia,"Telluride Hybrid","X-Line SX Prestige","At Dealership",A270597,2026-12-29,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-4d-sport-utility-5xyplesa0vg085545/
 "KIA of Moline",5XYPLESAXVG084127,2027,Kia,"Telluride Hybrid","SX Prestige","At Dealership",A270592,2026-12-29,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-hybrid-sx-prestige-awd-4d-sport-utility-5xyplesaxvg084127/
-"KIA of Moline",7YAPCDDG2VY030025,2027,Kia,"Sportage Hybrid",EX,"At Dealership",A270593,2026-12-29,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sportage-hybrid-ex-awd-4d-sport-utility-7yapcddg2vy030025/
-"KIA of Moline",5XYAEFS54VG034915,2027,Kia,EV9,GT-Line,"At Dealership",A270601,2026-12-29,https://www.loufuszkiamoline.com/inventory/new-2027-kia-ev9-gt-line-awd-4d-sport-utility-5xyaefs54vg034915/
+"KIA of Moline",7YAPCDDG2VY030025,2027,Kia,"Sportage Hybrid",EX,"In Transit",A270593,2026-12-29,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sportage-hybrid-ex-awd-5dr-sport-utility-7yapcddg2vy030025/
+"KIA of Moline",5XYAEFS54VG034915,2027,Kia,EV9,GT-Line,"In Transit",A270601,2026-12-29,https://www.loufuszkiamoline.com/inventory/new-2027-kia-ev9-gt-line-awd-5dr-sport-utility-5xyaefs54vg034915/
 "KIA of Moline",KNDCR3JE8V5415821,2027,Kia,Niro,EX,"At Dealership",A270595,2026-12-29,https://www.loufuszkiamoline.com/inventory/new-2027-kia-niro-ex-fwd-4d-sport-utility-kndcr3je8v5415821/
 "KIA of Moline",5XYK6CDF2VG507457,2027,Kia,Sportage,X-Line,"At Dealership",A270591,2026-12-29,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sportage-x-line-awd-4d-sport-utility-5xyk6cdf2vg507457/
-"KIA of Moline",KNDELCD33V7099043,2027,Kia,Seltos,S,"At Dealership",A270596,2026-12-29,https://www.loufuszkiamoline.com/inventory/new-2027-kia-seltos-s-awd-4d-sport-utility-kndelcd33v7099043/
+"KIA of Moline",KNDELCD33V7099043,2027,Kia,Seltos,S,"In Transit",A270596,2026-12-29,https://www.loufuszkiamoline.com/inventory/new-2027-kia-seltos-s-awd-5dr-sport-utility-kndelcd33v7099043/
 "KIA of Moline",5XYPCES16VG073674,2027,Kia,Telluride,EX,"At Dealership",A270599,2026-12-29,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-ex-awd-4d-sport-utility-5xypces16vg073674/
-"KIA of Moline",5XYPCES16VG075781,2027,Kia,Telluride,"X-Line EX","At Dealership",A270590,2026-12-29,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-x-line-ex-awd-4d-sport-utility-5xypces16vg075781/
-"KIA of Moline",7YAPCDDG3VY021480,2027,Kia,"Sportage Hybrid",X-Line,"At Dealership",A270496,2026-12-16,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sportage-hybrid-x-line-awd-5dr-sport-utility-7yapcddg3vy021480/
-"KIA of Moline",5XYRHDJF2VG499735,2027,Kia,Sorento,EX,"At Dealership",A270494,2026-12-16,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sorento-ex-awd-5dr-sport-utility-5xyrhdjf2vg499735/
-"KIA of Moline",5XYRKDJF0VG499623,2027,Kia,Sorento,"X-Line SX Prestige AWD","At Dealership",A270492,2026-12-16,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sorento-x-line-sx-prestige-awd-awd-5dr-sport-utility-5xyrkdjf0vg499623/
+"KIA of Moline",5XYPCES16VG075781,2027,Kia,Telluride,"X-Line EX","In Transit",A270590,2026-12-29,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-x-line-ex-awd-5dr-sport-utility-5xypces16vg075781/
+"KIA of Moline",7YAPCDDGXVY024246,2027,Kia,"Sportage Hybrid",EX,"At Dealership",A270602,2026-12-30,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sportage-hybrid-ex-awd-4d-sport-utility-7yapcddgxvy024246/
 "KIA of Moline",5XYPLESA1VG050383,2027,Kia,"Telluride Hybrid",SX-PRESTIGE,"At Dealership",A270474,2026-11-16,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-hybrid-sx-prestige-awd-5dr-sport-utility-5xyplesa1vg050383/
 "KIA of Moline",5XYRHDJF0VG499328,2027,Kia,Sorento,"X-Line EX AWD","At Dealership",A270489,2026-12-16,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sorento-x-line-ex-awd-awd-5dr-sport-utility-5xyrhdjf0vg499328/
 "KIA of Moline",7YAPCDDG6VY023241,2027,Kia,"Sportage Hybrid",EX,"At Dealership",A270499,2026-12-22,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sportage-hybrid-ex-awd-5dr-sport-utility-7yapcddg6vy023241/
@@ -246,3 +241,6 @@
 "KIA of Moline",3KPFT4DE2VE471645,2027,Kia,K4,LXS,"In Transit",A270549,2026-12-22,https://www.loufuszkiamoline.com/inventory/new-2027-kia-k4-lxs-fwd-4-door-sedan-3kpft4de2ve471645/
 "KIA of Moline",5XYRG4JC0VG515102,2027,Kia,Sorento,LX,"In Transit",A270552,2026-12-22,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sorento-lx-fwd-5dr-sport-utility-5xyrg4jc0vg515102/
 "KIA of Moline",5XYPEES13VG070905,2027,Kia,Telluride,S,"In Transit",A270564,2026-12-22,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-s-awd-5dr-sport-utility-5xypees13vg070905/
+"KIA of Moline",5XYPLESA6VG078454,2027,Kia,"Telluride Hybrid","X-LINE SX PRESTIGE","In Transit",A270557,2026-12-22,https://www.loufuszkiamoline.com/inventory/new-2027-kia-telluride-hybrid-x-line-sx-prestige-awd-5dr-sport-utility-5xyplesa6vg078454/
+"KIA of Moline",5XYRKDJF3VG503941,2027,Kia,Sorento,"X-Line SX AWD","In Transit",A270560,2026-12-22,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sorento-x-line-sx-awd-awd-5dr-sport-utility-5xyrkdjf3vg503941/
+"KIA of Moline",5XYK5CDF2VG504755,2027,Kia,Sportage,"SX Prestige","In Transit",A270562,2026-12-22,https://www.loufuszkiamoline.com/inventory/new-2027-kia-sportage-sx-prestige-awd-5dr-sport-utility-5xyk5cdf2vg504755/
