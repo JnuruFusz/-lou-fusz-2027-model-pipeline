@@ -1,8 +1,6 @@
 "Dealership Name",VIN,Year,Make,Model,Trim,"Vehicle Status","Stock Number","Date In stock","VDP URLs"
-"Nissan of Moline",5N1DR3B58VC213345,2027,Nissan,Pathfinder,"Rock Creek®","At Dealership",H270057,2026-12-09,https://www.loufusznissanmoline.com/inventory/new-2027-nissan-pathfinder-rock-creek%c2%ae-4wd-suv-5n1dr3b58vc213345/
 "Nissan of Moline",5N1DR3B56VC219466,2027,Nissan,Pathfinder,"Rock Creek®","At Dealership",H270074,2026-12-22,https://www.loufusznissanmoline.com/inventory/new-2027-nissan-pathfinder-rock-creek%c2%ae-4wd-suv-5n1dr3b56vc219466/
-"Nissan of Moline",5N1DR3C57VC220186,2027,Nissan,Pathfinder,SL,"At Dealership",H270069,2026-12-22,https://www.loufusznissanmoline.com/inventory/new-2027-nissan-pathfinder-sl-4wd-4d-sport-utility-5n1dr3c57vc220186/
-"Nissan of Moline",1N6ED1FK1VN624387,2027,Nissan,Frontier,"Crew Cab PRO-4X® Long Bed","At Dealership",H270082,2026-12-30,https://www.loufusznissanmoline.com/inventory/new-2027-nissan-frontier-crew-cab-pro-4x%c2%ae-long-bed-4x4-truck-1n6ed1fk1vn624387/
+"Nissan of Moline",1N6ED1FK1VN624387,2027,Nissan,Frontier,"Crew Cab PRO-4X® Long Bed","At Dealership",H27F033,2026-12-30,https://www.loufusznissanmoline.com/inventory/new-2027-nissan-frontier-crew-cab-pro-4x%c2%ae-long-bed-4x4-truck-1n6ed1fk1vn624387/
 "Nissan of Moline",5N1AZ3DT8TC105139,2026,Nissan,Murano,Platinum,"At Dealership",H260048,2025-11-04,https://www.loufusznissanmoline.com/inventory/new-2026-nissan-murano-platinum-awd-crossover-5n1az3dt8tc105139/
 "Nissan of Moline",JN8BT3DD7TW491137,2026,Nissan,Rogue,Platinum,"At Dealership",H260197,2026-08-07,https://www.loufusznissanmoline.com/inventory/new-2026-nissan-rogue-platinum-awd-crossover-jn8bt3dd7tw491137/
 "Nissan of Moline",JN8BT3DD0TW430213,2026,Nissan,Rogue,Platinum,"At Dealership",H260232,2026-08-28,https://www.loufusznissanmoline.com/inventory/new-2026-nissan-rogue-platinum-awd-crossover-jn8bt3dd0tw430213/
@@ -37,7 +35,6 @@
 "Nissan of Moline",1N6ED1EK1VN601337,2027,Nissan,Frontier,"Crew Cab SV","At Dealership",H270032,2026-09-11,https://www.loufusznissanmoline.com/inventory/new-2027-nissan-frontier-crew-cab-sv-4x4-truck-1n6ed1ek1vn601337/
 "Nissan of Moline",JN8BT3DD8TW018458,2026,Nissan,Rogue,Platinum,"At Dealership",H260270,2026-10-09,https://www.loufusznissanmoline.com/inventory/new-2026-nissan-rogue-platinum-awd-crossover-jn8bt3dd8tw018458/
 "Nissan of Moline",1N6ED1CLXVN602126,2027,Nissan,Frontier,"King Cab® S","At Dealership",H270030,2026-09-20,https://www.loufusznissanmoline.com/inventory/new-2027-nissan-frontier-king-cab%c2%ae-s-4x2-truck-1n6ed1clxvn602126/
-"Nissan of Moline",1N6ED1EK0VN605797,2027,Nissan,Frontier,SV,"At Dealership",H270015,2026-09-25,https://www.loufusznissanmoline.com/inventory/new-2027-nissan-frontier-sv-4wd-4d-crew-cab-1n6ed1ek0vn605797/
 "Nissan of Moline",1N6ED1EK1VN607395,2027,Nissan,Frontier,"Crew Cab SV","At Dealership",H270028,2026-09-25,https://www.loufusznissanmoline.com/inventory/new-2027-nissan-frontier-crew-cab-sv-4x4-truck-1n6ed1ek1vn607395/
 "Nissan of Moline",5N1BT3BB4VC679188,2027,Nissan,Rogue,"Rock Creek®","At Dealership",H270041,2026-09-27,https://www.loufusznissanmoline.com/inventory/new-2027-nissan-rogue-rock-creek%c2%ae-awd-crossover-5n1bt3bb4vc679188/
 "Nissan of Moline",5N1AZ3BS1VC111748,2027,Nissan,Murano,SL,"At Dealership",H270045,2026-12-09,https://www.loufusznissanmoline.com/inventory/new-2027-nissan-murano-sl-awd-crossover-5n1az3bs1vc111748/
@@ -53,3 +50,4 @@
 "Nissan of Moline",5N1DR3B57VC212901,2027,Nissan,Pathfinder,"Rock Creek®","At Dealership",H270064,2026-12-15,https://www.loufusznissanmoline.com/inventory/new-2027-nissan-pathfinder-rock-creek%c2%ae-4wd-suv-5n1dr3b57vc212901/
 "Nissan of Moline",5N1DR3D85VC213228,2027,Nissan,Pathfinder,Platinum,"At Dealership",H270063,2026-12-15,https://www.loufusznissanmoline.com/inventory/new-2027-nissan-pathfinder-platinum-4wd-suv-5n1dr3d85vc213228/
 "Nissan of Moline",5N1AZ3DS7VC117342,2027,Nissan,Murano,Platinum,"At Dealership",H270058,2026-12-09,https://www.loufusznissanmoline.com/inventory/new-2027-nissan-murano-platinum-awd-crossover-5n1az3ds7vc117342/
+"Nissan of Moline",5N1DR3B58VC213345,2027,Nissan,Pathfinder,"Rock Creek®","At Dealership",H270057,2026-12-09,https://www.loufusznissanmoline.com/inventory/new-2027-nissan-pathfinder-rock-creek%c2%ae-4wd-suv-5n1dr3b58vc213345/
